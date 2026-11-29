@@ -1,0 +1,283 @@
+# Void
+
+Source: https://eyecannndy.com/technique/void · 264 GIFs · slug `void`
+
+## Eyecandy description
+
+Dream-like space void of everything. The ultimate goal for minimalists.
+
+## Appears alongside
+
+Spotlight (54), Close-Up (20), Duplication (18), X-Ray (15), Magical realism (14), Arc (13), Levitation (11), Trucking (10)
+
+## GIFs
+
+### Void (229)
+
+- Bound — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_75799ba459e30527828fc2966485fc77_5c7bdfb8_540/f8bc8b4b2b1a5a8e2fa203c7b6b0c2d2.gif) (#2774) · also: Close-Up
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_gOH8nnl/492521e143d6c2730cdedc0cc9e853e0.gif) (#5707) · also: Close-Up, Cut-ins, Profile
+- Ken Carson - Fighting My Demons — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Ken_Carson_-_Fighting_My_Demons_Directed_by_Cole_Bennett_h05DxCu/c0eabf644b851148a625e00e81433d61.gif) (#5501) · also: Altered state, Distortions, Echo print
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_Jo78Lxh/4a12bcf8ca8c52f5c6816d129a225c54.gif) (#5992) · also: Tableau, Video Portraits
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_5TFrowz/04a517e8629331fd3a28c77ec4236d5c.gif) (#4721) · also: Close-Up, Distortions
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_Yr4N45G/15190e6b4aca6719d3a74759299690dd.gif) (#2400) · also: Fourth Wall
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_ldG2aab/2254f9a6644a374d536cd038e618483f.gif) (#4732) · also: Transitions
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_4uRRl9J/a0f533215918f1077a8d17715035a4f6.gif) (#4734) · also: Overhead, Spotlight
+- Snipes x Nike - The Cypher — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/NIKE_SNIPES_DIRCUT_MASTER_1min01_mA7Zjmu/ac780a91f8f160d904d31a3476b37e45.gif) (#4536) · also: Arc, Motion Blur
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_si8UOv5/8ac3e782089a15e016d27fbdba4f8931.gif) (#4726) · also: Overhead, Spotlight
+- Sheck Wes, JID & Ski Mask The Slump God - Fly Away — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/Sheck_Wes_JID__Ski_Mask_The_Slump_God_-_Fly_Away_Directed_by_Cole_Bennet_0HS4QMl/a6a3c31771a7d31d7e894eaacf13b644.gif) (#4525) · also: Spotlight
+- Unknown artist — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Apr-13-202301-09-09/98698139c7b6933e0a3fd0f5f4fc71ec.gif) (#2788) · also: Arc, Close-Up
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_OPqlcvy/b61f6653a7349bde563abfa6400f06e3.gif) (#6003) · also: Lazy Susan
+- Dell XPS - Get Into Your Youniverse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Get_Into_Your_Youniverse_with_DellXPS_rgOm9Xf/d6ca721128e36413602b7d29754c851c.gif) (#2432) · also: Magical realism
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_EYGlDsp/e6224e360a4bc66bd065563d1b996ed3.gif) (#2175) · also: Close-Up
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_tjY40BH/9da6977c904f409edb6b93f194226509.gif) (#2156) · also: Spotlight
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_AjPL59J/01231a71fbf531fe3eaa48b62232b54e.gif) (#5999) · also: Arc, Speed Ramp
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_nt4nVvs/ea33c657e14e7eddc66928f5a6a38355.gif) (#2398) · also: Lazy Susan
+- Cat People — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_e274002705748cd78fe667b58e4b047d_3abd50d9_540/e999a6b1b8a9fcec2e68116578beec33.gif) (#2770) · also: Close-Up, Hard Light, Spotlight
+- Emmy Curl - Come Closer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/1417463971Untitled_1/37bddbcc7be09af3d61e96d810051196.gif) (#3045) · also: Projections
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_fckDlUr/eee3a9e36a3dae41bd1a43b6d69c9832.gif) (#2411) · also: Falling, Spotlight, Tracking
+- Pas De Deux — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/892950f863c8f007d9144774683e9731/f1f2ab8a10828dbc519c868d745df0e0.gif) (#4843) · also: Echo print
+- Latto - Sunday Service — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/Latto_-_Sunday_Service_Official_Video_oY815tF/a8e09aded8bc20a631af8896d0a5f453.gif) (#4111) · also: Typography, Zoom
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_XQVwcE0/44810a0d3efe4696de30927062a95714.gif) (#6335) · also: Choreo, Datamosh, Kaleidoscope
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_lpnXn48/2845d18f7ebff1793ac7306bef4a6aa5.gif) (#5995) · also: Spotlight
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_rFwPGo6/6e7d7b718ac2ff969b0f5ea1f405c1ef.gif) (#2396) · also: First-Person
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_DAqA9zv/4de207f1d7f361ea65255d2810400a1f.gif) (#3456) · also: Slow Motion, Spotlight
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_wJrpPkm/8ed41b807f3e88e92f29d5b0c8455486.gif) (#4258) · also: Stop Motion
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_DVFbGoE/43608d86aef45e31415be64fbf7b1c84.gif) (#6557) · also: Trucking
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Video/5230fb913eeed49fe908c731138b974f.gif) (#5546) · also: X-Ray
+- Rema - Trouble Maker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Rema_-_Trouble_Maker_Official_Music_Video_84Nsz2n/2f19caa57b9782e57d6257ef33c67d8a.gif) (#5808) · also: BTS, Spotlight, Wide shot
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_bMRvPiU/66a7046ce72e3f267a34183e409761ee.gif) (#5554) · also: X-Ray
+- Nomis Football - Boots Damn Boots — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/23/Mar-26-202323-15-25_1/611d03396698ded213175558b5f710c1.gif) (#942) · also: Arc, Bullet Time, Tilt
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_Lg2oeyH/46e297c33e99f3a5b51fece0919854e3.gif) (#5990) · also: Duplication, Floating UI
+- Ken Carson - Fighting My Demons — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Ken_Carson_-_Fighting_My_Demons_Directed_by_Cole_Bennett_gjKouLK/7d81fce6dfda4d469f47fdc16ae58b61.gif) (#5485) · also: Transitions
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_ZSmnKGs/4aa37d5fc8e4af0ca9d2f23a437437d8.gif) (#2408) · also: Falling, Spotlight
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/11/7d36c4fdca56d2ff597962f191c7240c.gif) (#1630) · also: Masking, Profile, Spotlight
+- Skepta SkAir Air Max Tailwind V — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/ezgif-5-40dde415638b/8f9b9536f1d53f7266e89f9a013f9608.gif) (#874)
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/deb3ec77325bc0cc500782690cd0e86d/dc3c1cac0bea32d9253b170814a7ff12.gif) (#4845) · also: Animation, Falling
+- A$AP Rocky - A$AP Forever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/AAP_Rocky_-_AAP_Forever_Official_Video_ft._Moby_6zjAIr5/c798b93173342c70b3f03c415f95ba1e.gif) (#2361) · also: Levitation
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_DAyqPNv/a44e5187f313df0f8d43c392b8810d3f.gif) (#2399) · also: Transitions
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_aPKZLqM/687a303f72a833b7056e5ada149d8c9f.gif) (#5551) · also: X-Ray
+- Nike - Mad Ready (DC) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/Snapinsta.app_video_431949820_929469698637310_3943417489303548447_n_EcKWzZ7/78771b6a7a4d07a93ecb3a0831f38e05.gif) (#5292) · also: Distortions
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_71xXX66/0e9cf84b30d7e0d488c17cb0b4b8b094.gif) (#2166) · also: Duplication
+- BENEE - Never Ending — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Benee_NeverEnding_DevanNarsaiRileyCoughlin/95c95f7a4337a92f513cc79c3d1af3f1.gif) (#862) · also: Light Flash
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_vACr1ya/d0a867b7dbdc31419b57debe06f82c62.gif) (#6334) · also: Choreo, Kaleidoscope
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_BU7mVr9/25e1a56eeda1f9d570ebd3c06ee688ad.gif) (#5711) · also: Choreo, Locked-On, Spotlight
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_JuJysc1/3480f586a695bd42090dc6bd99f418b5.gif) (#5077) · also: Hard Light
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_fbv218X/c9730ca7b9a341c0ada4bfca7c9b0299.gif) (#5079) · also: Hard Light
+- I Know What You Did Last Summer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/29/tumblr_f976d7e6729bbced3270b2b6e1157cbe_c25ed63c_540/1c6b9b928d6dc254f6619cbb6ff8dfee.gif) (#3236) · also: Worms-Eye
+- Johnnie Walker - The Next Step — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/Johnnie_Walker_-_The_Next_Step/935f46f266292f2c8c9cea76d8113db5.gif) (#3065) · also: Conveyor, Trucking
+- Dell XPS - Get Into Your Youniverse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Get_Into_Your_Youniverse_with_DellXPS_JBPHZOk/400a3dd82c5374343097cac9c75b166f.gif) (#2431) · also: Levitation
+- Atlanta | Season 2: Spotlight Preview — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Atlanta___Season_2_Spotlight_Preview___FX_Hl5mqO5/5f3799417b0c565c0dd5ec775bfb811e.gif) (#2391) · also: Conveyor, Spotlight
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_Eng9cB4/671f324d69209ed525872796c7402c3f.gif) (#6000) · also: Arc, Echo print
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_AUShl3P/d9ceae37ace23a176e2212e5441fd02b.gif) (#2174) · also: Screen in Screen
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/9/c312f0af2039a1d756a4be0c93dd9a7d.gif) (#1629) · also: Conveyor, Masking
+- KITKAT - Break Épico — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/3KITKATBreakEpicoLetsRocktheBreaknoTHETOWN/abb05f4f10ae30d175974e889258a285.gif) (#871)
+- Dell - Get Into Your Youniverse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Mar-29-202313-57-30/2b534391d06164cf5f672ca6ea3c3e05.gif) (#863)
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_WKYQYEn/06b1198809cec19a6fefa17267bb8ad2.gif) (#5709) · also: Choreo, Spotlight
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_tgcO5dX/748304b939cf79471f91b033a6932353.gif) (#2418) · also: Magical realism, Spotlight
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_0IjLfcq/0c188ffd44a21fea410048322e478095.gif) (#6225) · also: Spotlight
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_AqkEE40/ffc5c0697a43624be7fd394af44e1abf.gif) (#5075) · also: Double Exposure, Match Split
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_SFSzh7S/cde1027367a4f1ba8d9dfbb2f584682a.gif) (#2420) · also: Aerial, Magical realism, Spotlight
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_9ZKO2DD/1b8c669bbc4152868683e74fd634fc58.gif) (#2419) · also: Aerial, Magical realism, Spotlight
+- Exeed Rx — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/exeed_rx_1080p/aad9b0e51fe04ebfc568c7326fb234d2.gif) (#5346) · also: Wandering
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_N70UocQ/df089a8dd36e2e0dc8df8eab360173a0.gif) (#5073) · also: Double Exposure, Spotlight
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_2ei47bS/eb288cdbebfad2310fa948cedc43face.gif) (#2412) · also: Levitation
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_U7J6vUj/53ed8b6d7de07a48d89a492aed2499e6.gif) (#3445) · also: Silhouette
+- @ezco.tv / IG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Apr-15-202317-27-19/8ee2fec73ddfd1f0708556f3ca53f8d3.gif) (#872)
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_MYTV8sN/51cfe26e0017273ce5b52589e4f685f3.gif) (#2402) · also: Bullet Time, Conveyor
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_ODhjQQe/a21f4df8166c844f332713c132c2296a.gif) (#6001) · also: Arc, Speed Ramp, Spotlight
+- Get Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/tumblr_31ae9a68e6d5726c5985b28238080a24_6b014018_540_1/234ff3e0f4368f8fc7c012b5a5ff9fa3.gif) (#2377) · also: Levitation
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_J54aob4/cd1148242a41452b3a06ad5ed805bf1e.gif) (#3457) · also: Fast Motion, Handheld, Motion Blur
+- Duplication clip by Matthias Brown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/giphy-2023-04-07T024144.509/7db79c40c719cf764562a48189d00cf1.gif) (#2529) · also: Double Exposure, Duplication, Echo print
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_MErPqty/f8889fde06ab161b8555f9c64ff2e6b6.gif) (#6555) · also: Projections, Video Portraits
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_lKbJoLe/4eca5f2edf19ec8777838ca02747df3a.gif) (#2414) · also: Spotlight
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_BNnqulU/e1a023a33f328ced1110deaf47982664.gif) (#2415) · also: Spotlight
+- Sheck Wes, JID & Ski Mask The Slump God - Fly Away — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/Sheck_Wes_JID__Ski_Mask_The_Slump_God_-_Fly_Away_Directed_by_Cole_Bennet_zq341gX/3768e35cb9c5dbdcc00d76c03df90718.gif) (#4527) · also: Spotlight
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_3ZWx2M1/75a37607d3985d017ea4487860555cd4.gif) (#6564) · also: Trucking
+- :aexattack - Next Year — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/21/aexattack_-_Next_Year_Official_Video_2_15KKoVm/b1bd64789b0dcb862f1d1731ba7d1038.gif) (#4425) · also: Close-Up, Slow Motion
+- Source Unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Hennessy_-_301/b5c319ec8ae3f34cae80c11c619d2147.gif) (#877) · also: Duplication
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_5fIDqAu/7286589749a2d0f3be9284dee018e519.gif) (#6565) · also: Projections, Typography
+- Get Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/tumblr_opyjgaJda21rl12gto6_500/e53eca560e9b94fe4b6a2fdefa2ff6f5.gif) (#2379) · also: Overhead
+- adidas - Original is Never Finished (Chapter 3) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/adidas_originals___original_is_never_finished___chapter_3_Original_wcfQW95/31dc4800718c8f7db5c193c0281267e0.gif) (#5725) · also: Spotlight
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_r7qO9aV/363fdfb89605c04df74ac7088fa9fa8a.gif) (#5549) · also: Close-Up, X-Ray
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_CAKBDJU/144fc7d8bf2f0189163c53b1b8685c2c.gif) (#6218) · also: Light Flash, Quick Cuts
+- Emmy Curl - Come Closer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/1417463971Untitled_3/9edf9e9e747eea551480135594c3af86.gif) (#3046) · also: Projections
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_8t10WbP/2d1eeb55e606bb5c9e0afa1ec942c35d.gif) (#2423) · also: Hard Light
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_ZvjP6g1/a65c1a26b32f1601615bd6d7ebeeeaad.gif) (#6559) · also: Video Portraits
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_sL2k43y/354e116c971244bfbaa2014e7fbb5f25.gif) (#6563) · also: Video Portraits
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/7/a48e02c55bbc193686cd7379db8b1f96.gif) (#1335) · also: Close-Up, Slow Motion
+- Inter Alia (Short Film) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/10/Inter_Alia_Short_Film_QPsSPc3/8209ad61fce57bbec35a3892692e031b.gif) (#6024) · also: Light Flash
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_BdoAZXS/9613dff3d37a24e7db61b2237cfc58bf.gif) (#3449) · also: Spotlight
+- Unknown source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/EntireEminentHornedtoad-max-1mb/1adcacfd4c944cd36e3ae097bfbfb0a0.gif) (#5081) · also: Slow Motion
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_F3Cf0Pm/ee5df8947e2fdedc521580d6407dffa0.gif) (#2417) · also: Spotlight
+- A$AP Rocky - A$AP Forever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/Mar-29-202318-31-22/23ad4ff18e84dad3391e963a4cd7ce87.gif) (#1401) · also: Datamosh
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_1KZ7fSR/9aa47a3fe9964d25723b1482f463fced.gif) (#5552) · also: X-Ray
+- :aexattack - Next Year — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/21/aexattack_-_Next_Year_Official_Video_2_YWHlVpT/9c3493da20d419d47d2c793abf44541c.gif) (#4426) · also: Slow Motion
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_KhArOsb/3319a04485b2d1045bf82d48c3bbf6f5.gif) (#6343) · also: Morphing
+- Dell - Get Into Your Youniverse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Mar-29-202313-56-00/cde1f3e7e4470c7c5d41114e2766fcb6.gif) (#836) · also: Arc, Magical realism
+- Nomis Football - Boots Damn Boots — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Mar-26-202323-14-51/d0052d8babe3e91ae6f5dbfcf8408499.gif) (#2363)
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story_4EjxF8y/80cf2ffcaedf414c02b248b73446f3aa.gif) (#2425) · also: Falling, Slow Motion, Spotlight
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_8dm8Fqq/3777eaf6fde2d4bb000e933cb4aad6c6.gif) (#6331) · also: Close-Up, Datamosh
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_VbX7gFp/f6346b8c93194f81504c55cea4487d24.gif) (#2167) · also: Object POV
+- Ken Carson - Fighting My Demons — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Ken_Carson_-_Fighting_My_Demons_Directed_by_Cole_Bennett_CZBAUJ0/d35765493f18773573bf6b30cf8b1cff.gif) (#5484) · also: Object Portal
+- B&W Win GIF By Dyan Jong — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/giphy_24/08f58f23a24f142476b0fd1d0ea45af5.gif) (#1985) · also: Arc
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_GbkwfxW/ce1675a5bb97b981f6a5cad0ae5fcf07.gif) (#2413) · also: Spotlight, Trucking
+- BYREDO - Tall Are the Roots — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/3/4d798d17f470e450e101f5c33bcb0501.gif) (#876)
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_YQUZTV8/36d8be6f68bb6dce564b632b70d011ad.gif) (#2159)
+- Cadillac ft. RZA - Path of Arrival — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/23/EU9FOvz9kIi7RaiRWY0G_1600/d9e186773a163a7671e6fafbcc00b05f.gif) (#883) · also: Magical realism, Zoom
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_oMD8zAP/43adbb1883d511a814d1cc1dfbe41151.gif) (#6221) · also: Projections
+- Emmy Curl - Come Closer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/1417463971Untitled_2/85a9821e18065147d8b5864035fc6958.gif) (#3044) · also: Projections
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_efftgxA/707e5d2375352d30e41709c5787b66c4.gif) (#6558) · also: Trucking
+- AJR - Maybe Man — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/AJR_-_Maybe_Man_Official_Video_SHbBPOj/fc2c9c3cc02d6ac782cf70c96c570226.gif) (#4185) · also: Animation, Set Transition, Trucking
+- Unknown source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/dd19d3718bc81d2539d0cc70c27a5cde_1/66bf81d6470a541c118906b1461b498e.gif) (#5085) · also: Slow Motion
+- Downtown Kayoto - Changed it — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/14DowntownKayoto-LiteOfficialMusicVideo2/08248815b31df24adb1338f0c82938ea.gif) (#868) · also: Spotlight
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_07-43-19/80364fa78891da62dbee405dd53a8ce6.gif) (#1735) · also: Fourth Wall, Spotlight
+- A$AP Rocky - A$AP Forever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/AAP_Rocky_-_AAP_Forever_Official_Video_ft._Moby_6N1lruJ/f555b87179ad6ba9b31660beb5336604.gif) (#2360) · also: Datamosh, Levitation
+- Elderbrook - Why Do We Shake In The Cold? — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/20/3e01467b7bac3a674b2b114bf7c7b655.gif) (#1642) · also: Spotlight
+- Kyan Khojandi - Haagen-Dazs — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/24/original_9201d49510c1716aeeb3e2907c6bbff8/8c45731ce58df40b84d35cdd1ec7b93b.gif) (#1063) · also: Arc, Bolt Cam
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_I7cs8tL/888a8dc8bf5a37aba74b422a57d0d9a5.gif) (#6227) · also: Close-Up
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_JySEeAk/32a2744cda14cca6a370a4f576584c0c.gif) (#6006) · also: Arc, Tracking
+- Skepta SkAir Air Max Tailwind V — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/SkAirHero2/adfade6ec67f6f3e59194412fce64587.gif) (#873)
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_sGBwEr6/d795cec1bf12bde3d910d9b8c0a97de4.gif) (#2168) · also: Spotlight
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_hS2LeqC/e5d394356923818d7b4c484d8fb7d44f.gif) (#2401) · also: Whip Pan
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_aXe9KIi/b7b907a1a95884f393fd856074833fbb.gif) (#5556) · also: X-Ray
+- Johnnie Walker - The Next Step — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/Johnnie_Walker_-_The_Next_Step_Ubj9kNT/0cbe5a1526479f15dd6800dd10a53aea.gif) (#3070) · also: Levitation, Set Transition, Trucking
+- Get Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/tumblr_3daa25017d710a6d329a8f236b58b174_3b35c633_540/e8e46de82f8ecc968738522a7cc2de1e.gif) (#2364) · also: Falling
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_l3WA2gF/0e72c47150eb9b9e15efe19feb5f34d3.gif) (#4773) · also: Aerial
+- @coralgarvey / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/giphy-2023-04-07T032700.637/bfa2dc51f75d7b9aa2f42931cfc51c4b.gif) (#2438) · also: Projections
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_jCukpmX/7719fcb4c0491bf0da5e3fcd4fdd9669.gif) (#5072) · also: Silhouette, Spotlight
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/21/8d56af49f50bc3727eefde8a7b6fd21d.gif) (#1349) · also: Spotlight, Zoom
+- B&W Pixel GIF By Dyan Jong — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/Jan-07-2024_01-58-16/013ea146e5e48e2ab8dc6d110066f335.gif) (#1987) · also: Pixel Art
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_EFpxWag/9bc142253030201524d23bb70e6961fe.gif) (#6337) · also: Duplication, Kaleidoscope
+- Killdummies - Keine War Großartig//Fukk U — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/26/Killdummies_-_Keine_War_Gro%C3%9Fartig_Fukk_U_JZi8CVc/e45ce8a2c97165a4a1770245f43d6bfb.gif) (#5956)
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_343Nmo1/2880b019656334c798680f955d4fd632.gif) (#6561) · also: Projections
+- Willy Wonka and the Chocolate Factory — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/1_AT1Rpeg/0b0aa788535e720c8e051e8f8825bd30.gif) (#1935) · also: Scale Shift
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_pPM1KMr/062fec1745e09b83dd5dad9f88fbc162.gif) (#5562) · also: Close-Up, X-Ray
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_FnhzeGr/fb968a11d5d4158ea3e5b0ca10f8ba1d.gif) (#2410) · also: Falling, Spotlight, Tracking
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_17EKQry/109a4b04b9df24106b1a50cdfa408cec.gif) (#5561) · also: X-Ray
+- Rema - Trouble Maker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Rema_-_Trouble_Maker_Official_Music_Video_FPfb9F5/93c5651421e1931944f89b98e812b6f1.gif) (#5807) · also: Dolly, Spotlight
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_TrxzCcs/6af21badbd3620524f9614ca2af2b100.gif) (#6338) · also: Echo print, Kaleidoscope
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_XQIUZg5/5ac3b6ef7975b70dac4d7e3582e2433e.gif) (#6553) · also: Trucking
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_A3GAHTZ/7e9234e87b07432b819b7a9e09cd5af1.gif) (#5558) · also: X-Ray
+- Kevin Burg & Jamie Beck for Chanel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/INDIA-980/4f6db2a9600dbd00ba54438adec135fb.gif) (#1353) · also: Cinemagraph
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_93NnNs0/c0235ab37e0f3f38489cbd9b43079b5d.gif) (#5071) · also: Spotlight
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_u5XRpm3/dbc1e55d82e0c3f6796e7af1ad6ad26c.gif) (#2176) · also: Typography
+- AJR - Maybe Man — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/AJR_-_Maybe_Man_Official_Video_vYHNaZq/6b7cbb5819fb861b06833110eb51d822.gif) (#4183) · also: Animation
+- Souce unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/dior_/87432307478f06de6964472299ead026.gif) (#2574) · also: Duplication, Echo print
+- Get Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/tumblr_p0zcm4vrW71vyvg1co3_540/fe848520789110abc8270aacac635cfd.gif) (#2378) · also: Falling
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_G7ATzlI/66bd3aab78f51c57e96be3e18284f6a5.gif) (#5553) · also: X-Ray
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_xXfRw5B/4bfa331d5c5e7f9fd791194343f12542.gif) (#5710) · also: Choreo, Handheld, Spotlight
+- Atlanta | Season 2: Spotlight Preview — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Atlanta___Season_2_Spotlight_Preview___FX/74a2c0a14f4273eb7c1638834168a1bd.gif) (#2389) · also: Conveyor, Spotlight
+- Kevin McGloughlin for Max Cooper 'Repetition' — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/21/Repetition_-_Max_Cooper_ifA1wnv/f4131ec8bdfcb42c43cf496aa5c57c74.gif) (#2643) · also: Duplication
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_2ssExTn/268adcfb21f48eafe27183fe8889ac1a.gif) (#5078) · also: Hard Light
+- Carly Gibert - Dropping Seeds — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/15/6a2dd18dc46332fcd7ae2afb10cf545e.gif) (#1872) · also: Duplication
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti/4d1e10dbe546c0c32f47e6293b40b606.gif) (#5997) · also: Arc, Fast Motion
+- Willy Wonka and the Chocolate Factory — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/2_dBfDR3O/33d7e10812c8e0515ef0c1c60831ee9b.gif) (#1925) · also: Hard Light, Spotlight
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_7zjNg3N/9369e0144d0a00ac8c6f9c8b7e3ad491.gif) (#2171) · also: Double Exposure, Duplication, Echo print
+- adidas Originals - Original Is Never Finished — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/24/adidas_originals___original_is_never_finished___ss18_1080p_XKEWDhp/9f842a914bbc35898631788522e9c347.gif) (#1005) · also: Duplication, Magical realism, Trucking
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_iFzQA6l/2dda0a62b42dc670de8ae191bdd4d213.gif) (#2157) · also: Duplication
+- George Maple Spinning GIF By Dyan Jong — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/giphy_27/6b7b463c04d5bb0c55f034239f77a4c1.gif) (#1988) · also: Lazy Susan
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_4FSB1XX/3922fbe957fa54ee2492b321eef6f4fe.gif) (#4250) · also: Stop Motion
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_3v4RHn4/1dc052aaa06db44bc9d51e8cb2fc6588.gif) (#6236) · also: Light Flash
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_2AwR6Bn/b221f3713e3b3ce81b8965173d0051bb.gif) (#2397)
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_LFHPs7W/3e9205021e440ed83ecbbe839dbdc10d.gif) (#2158) · also: Duplication
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_6Wtuzmw/912f13c3c5b154ab18ea56551c035c34.gif) (#6234) · also: Central Framing, Light Flash
+- Rema - Trouble Maker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Rema_-_Trouble_Maker_Official_Music_Video_bk5w5OG/83c86ae82cde6498d37979bc818a268c.gif) (#5803) · also: Central Framing, Spotlight
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_QwwKF5I/46416242e6ddcc55506f8a4207fe2269.gif) (#5547) · also: Wandering, X-Ray
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_FdNcVxF/b24a592a6931a83202992ce0e8ec8010.gif) (#5076) · also: Collage, Double Exposure
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_JvKj32d/e340caab52d074bfcfaf39ca230da0b5.gif) (#2170) · also: Double Exposure, Echo print, Light Flash
+- adidas - Imagination — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/adidas__Imagination__30_8bSbt64/f353dbc4e546389c61acd3a55cdd591c.gif) (#4498)
+- Scott Pilgrim vs. the World — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Mar-27-202300-07-20/d43715be9b0c9a7447b2fdd82a2e52ad.gif) (#2433) · also: Levitation, Magical realism
+- AJR - Maybe Man — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/AJR_-_Maybe_Man_Official_Video_XrR9vWH/96a93ca92dca50214cb46b0a4286162b.gif) (#4184) · also: Animation
+- KITKAT - Break Épico — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/5KITKATBreakEpicoLetsRocktheBreaknoTHETOWN/947fd71a8e41031c51974074d6fb9a3d.gif) (#1503) · also: Dolly, Pass Through, Probe
+- Unknown Source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/24/original_559362d2976ba1c92d20037d365b8d87/44e14c6da6e9f72d2d6c3da7590e0eb7.gif) (#1062) · also: Arc
+- Rema - Trouble Maker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Rema_-_Trouble_Maker_Official_Music_Video_Yszs7qZ/ebf24e832a3e24e466acaa1f7895fa94.gif) (#5804) · also: Central Framing, Spotlight
+- University of Oregon - Create The Future — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Oregon_Football_Create_the_Future/ee179ef2ee0ad2a86e188969688ec83c.gif) (#3343) · also: Zoom
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/8/87cde7631152a28a7db3af3c98670b16.gif) (#1336)
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_A6rmXzm/73cc08180681b8fdeb270590a099a129.gif) (#6336) · also: Duplication
+- Skims - Lab — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/SKIMS_Lab/04047f8957deb4437c46bde202279837.gif) (#5284) · also: Close-Up, Shallow Focus
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_34a5LNk/61a89dee53005bd9d9fd483330a61740.gif) (#5716) · also: Close-Up, Profile
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021/8d8223da745ad84be3a3f3234cdfa6ed.gif) (#2394) · also: Gesture
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow/4029e882c75f29648dd2e0de8af44378.gif) (#2406) · also: Spotlight, Wide shot
+- Fantastic Planet — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/be9d4a130fa9f4c70901e68afc080e9b/0593917e0f0e8a62cc860a37bb85c5b0.gif) (#4841) · also: Animation, Close-Up
+- Flume feat. MAY-A - Say Nothing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/Flume_Mz98Aiu/f3bc436664201fc757f77db0514f000a.gif) (#6219) · also: Light Flash
+- It's a Wimbledon Thing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/1_T6eMYv6/219af41fbf7f175433954db66069f531.gif) (#1652)
+- Ken Carson - Fighting My Demons — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Ken_Carson_-_Fighting_My_Demons_Directed_by_Cole_Bennett/7ac2b692e08eab1837544db9f1c54288.gif) (#5483) · also: Close-Up
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_n0AdeT3/71608f8ec9e20b0fcb11843eef711fbf.gif) (#2404) · also: Pedestal, Spotlight
+- Adidas - Hello Tomorrow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Adidas___Hello_Tomorrow_eMH1Aar/997622be09ede06004465aa0d04f44d1.gif) (#2407) · also: Low Angle, Wide shot
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_4Dcc2w3/7f1026ca396e6f2c87efb9b5b98ef78a.gif) (#5557) · also: X-Ray
+- @thechemicalbrothers / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/giphy-2023-04-07T031851.460/5ed3051e0880515b6096cfb3c4992d2f.gif) (#2437) · also: Duplication
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_rJkzj9D/c59fde75bc9db1960080746bc4cdaff3.gif) (#4743)
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_07-40-59/51a1c23d276f8ce11bab1205a4a9598c.gif) (#1733) · also: Fourth Wall, Set Transition, Spotlight · feeling: Intensity
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay/550489d682ff2f18d3db0afc08574914.gif) (#5069) · also: Hard Light
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_QQqrhcp/de55dc70989e50acfd15eef4375643f8.gif) (#3278) · also: Set Transition
+- @amythystkiah / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/giphy-2023-04-06T231717.416/2ba9ada2781e3b783a71e345d26b4cf7.gif) (#2435)
+- Mercedes-Benz x Heron Preston — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/original_b9b4b4144478e7660165f6bc46145e37/d714e46dadba764c5da941506ac96287.gif) (#2528) · also: Duplication, Step-print
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_0cGu6G9/176b70b5c784f15febf2cd55bbe5dc19.gif) (#5550) · also: Slow Motion, X-Ray
+- Willy Wonka and the Chocolate Factory — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/Mike_gets_Shrunk_-_Willy_Wonka_and_the_Chocolate_Factory_1971_Sd9LB6s/0b7d68078aad085063516df36a082f7e.gif) (#1936) · also: Scale Shift
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/met1/31d9e4b1f5bc6e904510c2552f5b0756.gif) (#1623)
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/9/90152e09f3b3e27b923e930f0cee2b1f.gif) (#1337)
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_7VV6988/9f6a28173aacbc214090b33ce9e0cdda.gif) (#3453) · also: Spotlight, Two Shot
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_kCnaaNd/46cff24a111accb95491b199a4b892f5.gif) (#5074) · also: Double Exposure
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_07-42-51/aec3ee783186058187c7983327853881.gif) (#1734) · also: Dolly, Spotlight
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_FWfdovH/2a21fefc7e36f88929680df7fe8349c8.gif) (#2169) · also: Double Exposure, Echo print
+- Apple Music - Stay — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/Apple_Music_-_Stay_G1PWUNl/264ef7f3071d852e66ffb8b7ecc8dbe0.gif) (#5070) · also: Spotlight
+- KITKAT - Break Épico — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/3KITKATBreakEpicoLetsRocktheBreaknoTHETOWN/524c5c0e1237e4d02fac4b7e77980c69.gif) (#3062) · also: Set Transition
+- 750 MPH for IKEA — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/750_mph_278997313_334571655330143_3871626900921504584_n/a913b38c611ecaf77fe6d5c8a62416bd.gif) (#2436)
+- Nike - Never Settle. Never Done — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/A5S25fvklPmVmgQoOoUN_1600/9af19cb1c06b1258206d5bd4883b1144.gif) (#870) · also: Spotlight
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_EMVcrkK/b2dec0845f9022ab281b2717705eb21b.gif) (#3448)
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/18a21742b3a074a8a6f00134a1ebdb76/013e1bd8de1a1481ec826bda2b71164c.gif) (#4838) · also: Magical realism, Silhouette
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_7vSdpBv/c62b26749ffa1aceb14ac25691d00b5e.gif) (#2403) · also: Spotlight, Transitions
+- Canon - Live for the Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Canon_-_Live_for_The_Story/aef9340842828a947be6554ff8d85ea2.gif) (#2416) · also: Spotlight
+- João Borsch - Apaz — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Joao_Borsch_-_Apaz_lZfAaEC/d35b0e5740112e7340bce9c986a36c36.gif) (#2164) · also: Projections
+- Snipes x Nike - The Cypher — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/NIKE_SNIPES_DIRCUT_MASTER_1min01_JZBkSxg/b2767edafd2a836bb413a59ad56c8990.gif) (#4538) · also: Light Flash, Slow Motion
+- A$AP Rocky - A$AP Forever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/AAP_Rocky_-_AAP_Forever_Official_Video_ft._Moby_PhD4HFP/54e8ba2adfbdfc721f142c2a71c17554.gif) (#2359) · also: Object Portal
+- Atlanta | Season 2: Spotlight Preview — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Atlanta___Season_2_Spotlight_Preview___FX_m1L0yOz/67fe57bae99971e40db2ef3bad2b979c.gif) (#2390) · also: Conveyor, Spotlight
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_M6zqTOu/a7a9961ffaf83e17b0e4f8c06cf22f67.gif) (#5989) · also: Color Shift
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_2wY98Je/e00b35ca45faf0e494e7f412b97f37fe.gif) (#6560) · also: Two Shot, Video Portraits
+- Get Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/tumblr_opyjgaJda21rl12gto4_500/a83059ff91d8e7252e099306ec777cb9.gif) (#2380) · also: Levitation, Wide shot
+- Duda Beat feat. Trevo - Nem Um Pouquinho — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Mar-29-202319-08-09/a560d07b15af843064657de5337611f6.gif) (#864) · also: Low Angle, Magical realism
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_cPuPB86/52ce52337740363e49e6ac117d362b3d.gif) (#3281) · also: Color Shift, Trucking
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_tqSR6hu/4d3abfeafe8f41fe970e40f97d877e76.gif) (#5548) · also: X-Ray
+- Flatbush ZOMBiES - Afterlife — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/17/Flatbush_ZOMBiES_-__Afterlife__Produced_by_jamesblake__Official_Music_Vi_d59b8BZ/842a6ee22141570023a58866a78f32a6.gif) (#5555) · also: X-Ray
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/2_EbxI0bB/595a7f6b285cf50c44c282fb105fbf5a.gif) (#1624) · also: Stylistic Suck, Two Shot
+- Duda Beat feat. Trevo - Nem Um Pouquinho — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/22/Mar-29-202319-05-31/3e9ba0b08ffc27511188e5ffeba368da.gif) (#866) · also: Levitation, Magical realism, Spotlight
+- Travis Scott - FE!N — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/Travis_Scott_-_FEN_ft._Playboi_Carti_Cgeg7m6/1e5f1b00e6954b627f4e5d3d242716fb.gif) (#6002) · also: Overhead, Spotlight
+- Instagram - Yours to Make — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/instagram___yours_to_make_campaign_2021_2xXI4FY/a5ad0ac4b710636455c7c26d112d825f.gif) (#2395) · also: Pass Through, Reflections
+
+### Light Void (35)
+
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_ITOMwI8/35f22eb954df32b815805c77d36cc1db.gif) (#5045) · also: Transitions
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/6/f9e3f52e5e1b05ca01a2dd097e1a5028.gif) (#1334) · also: Two Shot
+- Latto - Sunday Service — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/Latto_-_Sunday_Service_Official_Video_Z02q4cE/d68c17261a606302cddfa9630ad24997.gif) (#4113) · also: Tableau
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_BKhM8nF/35ad8fef3242fff409364e10f82554ce.gif) (#5044) · also: Pass Through, Scale Shift, Speed Ramp
+- Saint Levant - Nails — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/Saint_Levant_-_Nails_Official_Video_sQXebLj/3709a8288d703df18705260aec67e56c.gif) (#4896) · also: Magical realism, Zoom
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_dFKG9gl/a305b60e1ef2b403fe5ebaab5b17cf3a.gif) (#5040) · also: Transitions
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_IUYNCz8/ec9c246d9c4fbaee957a976e945f98ae.gif) (#6329) · also: Datamosh, Duplication
+- ASD - Legendär / Populär — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/06/17/0c54eb22e7ce434a69a5109feb68f1af.gif) (#1824) · also: Match Cut
+- Moncler x Will Smith - Genius is Born Crazy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/Apr-13-202301-21-46/45f2a248a13a7b08f9f1d7dfe224a1ed.gif) (#2578) · also: Duplication
+- Dell XPS - Get Into Your Youniverse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Get_Into_Your_Youniverse_with_DellXPS_UiBZNgP/8cf9e3efe9821e54b258b25223b16862.gif) (#2430) · also: Zoom
+- Sampha - Sampha - Can't Go Back — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/21/Sampha_-_Cant_Go_Back_Official_Video_yi22fd5/9b86864b9879ca6fad3db2a701a1688c.gif) (#803) · also: Magical realism, Wide shot
+- Busta Rhymes - BIG EVERYTHING — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Busta_Rhymes_-_BIG_EVERYTHING_Official_Music_Video_ft._DaBaby_T-Pain/ccddab825084725585462a2033948310.gif) (#5510) · also: Close-Up, Profile
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_3JPWFWV/cfd06faff96780888b68dd58426763e2.gif) (#5994) · also: Lazy Susan
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/12/ad88c6c1423481dae10cbec50600cbdb.gif) (#1341) · also: Jump cut
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_SpHmN39/0cf56d58f234fa7f5e4c46db489f076d.gif) (#5043) · also: Scale Shift
+- The Dare - Perfume — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/08/The_Dare_-_Perfume_Official_Music_Video_5h7jmUK/995c4fd82b2d66a3e513d5d567aae0b3.gif) (#6404)
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_s2tfHU0/7622c6f8729a4ac51b5ad7cf3c9b9c7d.gif) (#5042) · also: Scale Shift
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_UJeryHQ/a926cac1212f6f6fae6958d2854a54d6.gif) (#5987) · also: Close-Up, Split Screen
+- Moncler x Will Smith - Genius is Born Crazy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/WILL_SMITH_for_Genius_is_Born_Crazy_Hr0ihjQ/209f24b662e14a940d19044560217b77.gif) (#2580) · also: Silhouette
+- Moncler x Will Smith - Genius is Born Crazy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/WILL_SMITH_for_Genius_is_Born_Crazy/5c7d241d918525992f87ceedbb344122.gif) (#2579) · also: Arc, Levitation
+- Manga Saint Hilare, MoreNight - Alarm Bells (Feat. P Money & JME) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Manga_Saint_Hilare_MoreNight_-_Alarm_Bells_Feat._P_Money__JME_Official_V_HvP7CuU/8d9e08b1a141d477d003b1fdb98a5e52.gif) (#4731)
+- Latto - Sunday Service — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/Latto_-_Sunday_Service_Official_Video_QWwZ8wI/00fc5ad5ef1d246ad57f111bbeeda97a.gif) (#4112) · also: Cut-ins
+- Face — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/04/01/FACE_CME0yvo/47aab1d18dc94c9011869149d217520b.gif) (#5986) · also: Close-Up
+- Busta Rhymes - BIG EVERYTHING — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Busta_Rhymes_-_BIG_EVERYTHING_Official_Music_Video_ft._DaBaby_T-Pain_TiusacL/a6e76615ffcf015aba91066afe359f16.gif) (#5511) · also: Magical realism, Scale Shift
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_ML1nHtd/470035170d14d2b8f445be62c63283c2.gif) (#5048) · also: Scale Shift
+- Kevin McGloughlin for Max Cooper 'Repetition' — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/Apr-17-202301-38-59/8ecedfe6b0f1f078221c9401762d6cb0.gif) (#2585)
+- Moncler x Will Smith - Genius is Born Crazy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/WILL_SMITH_for_Genius_is_Born_Crazy_eCrPXRv/23baf45af683db82513aa32f10d9f493.gif) (#2581) · also: First-Person
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_Hwf5xkD/dd6fcf4d76b36290083ee37fca64be5c.gif) (#5046) · also: Scale Shift, Transitions
+- Ken Carson - Fighting My Demons — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/Ken_Carson_-_Fighting_My_Demons_Directed_by_Cole_Bennett_sb0bPgc/3d4277fd3d654424c5975c487a0d1339.gif) (#5506) · also: Levitation, Light Flash, Silhouette
+- Emporio Armani SS24 Campaign — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/emporio_armani_ss24_global_campaign_1080p_JwHHjgE/6b24c7ce959ad6744a777230d8caabd0.gif) (#5047) · also: Scale Shift
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/11/0ad2b138776ef60761ef1cd8d28197ce.gif) (#1339) · also: Speed Ramp
+- Shifts — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/shifts_2021/0ff92aa5824ab1d45f798d1cbed01d98.gif) (#4852) · also: Mixed Media, Silhouette, Stop Motion
+- Bree Runway - Just Like That — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/05/hello_ySiACa8/739b534b1b695ba345e36b73cc1aacf6.gif) (#6330) · also: Datamosh, Duplication
+- The Dare - Perfume — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/08/The_Dare_-_Perfume_Official_Music_Video_W211jkD/410567af2bdab1abb1781c49d699edd2.gif) (#6409) · also: Close-Up · feeling: Suggestive
+- Offset - CODE ft. Moneybagg Yo — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/14/Offset_-_CODE_ft._Moneybagg_Yo_Official_Video_mz7I8XR/131f0efc86ca549570128af3f56a7d37.gif) (#6078)

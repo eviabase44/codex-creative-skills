@@ -1,0 +1,31 @@
+{
+  "preferenceDate": "2026-11-01",
+  "selection": "automatic",
+  "allowSynthesizedFallback": false,
+  "tracks": [
+    {
+      "songId": "109820",
+      "kind": "sfx",
+      "title": "Qwerty - Computer Keyboard, Quick Soft Typing",
+      "artist": "Vadi Sound",
+      "durationSeconds": 13,
+      "trackUrl": "https://artlist.io/sfx/track/qwerty---computer-keyboard-quick-soft-typing-/109820"
+    },
+    {
+      "songId": "67753",
+      "kind": "sfx",
+      "title": "Typing - Computer Keyboard, Short Sentences, Pressing Enter",
+      "artist": "Adam Pietruszko",
+      "durationSeconds": 9,
+      "trackUrl": "https://artlist.io/sfx/track/typing---computer-keyboard-short-sentences-pressing-enter-/67753"
+    },
+    {
+      "songId": "36210",
+      "kind": "sfx",
+      "title": "Push the Button - Computer Keyboard, Typing, Slow then Fast",
+      "artist": "Fly Sound",
+      "durationSeconds": 47,
+      "trackUrl": "https://artlist.io/sfx/track/push-the-button---computer-keyboard-typing-slow-then-fast/36210"
+    }
+  ]
+}

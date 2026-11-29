@@ -1,0 +1,57 @@
+{
+  "skill_name": "eye-candy",
+  "evals": [
+    {
+      "id": 0,
+      "name": "sneaker-ad-dynamic-cuts",
+      "prompt": "i have a 20 second vertical ad for a running shoe. a runner laces up at dawn, runs through the city, jumps a puddle, and we end on the shoe. it feels flat right now, i want it way more dynamic with cool transitions but it still has to make sense as a story. prompts for veo please",
+      "expected_output": "A one-sentence visual thesis with a restraint budget; a Cut Map table with a named Eyecandy technique per shot, a named join type per cut, durations summing to about 20 s, and a story reason per row; per-shot Veo prompts with mechanics-first camera descriptions and matched end/start frames; JOIN blocks stating match element, edit action, and render tier; two or three GIF references per signature and join type with URLs; edit notes including rhythm and the one lever.",
+      "files": [],
+      "assertions": [
+        "Output states a single visual thesis sentence naming one signature technique, a story reason, a transition grammar, and a world/look",
+        "Output contains a Cut Map table where every shot names a specific technique using Eyecandy vocabulary (e.g. Fixed Cam, Match Cut, Speed Ramp, Whip Transition, Object Portal, Arc, Crash Zoom) and every row has a story reason",
+        "Every cut between shots names a join type (match cut, match motion, whip transition, speed ramp, crash cut, object portal, set transition, conveyor, seamless wipe, freeze frame, etc.) and the element that matches across the join",
+        "Shot durations are stated and sum to approximately 20 seconds (18 to 22)",
+        "For at least one join, the end frame of shot N and the start frame of shot N+1 are described so the matched element is in the same screen position and direction of motion",
+        "Prompts describe camera mechanics with quantities (degrees, seconds, slow-motion ratio, height, zoom duration) rather than only naming the technique",
+        "Output distinguishes what the engine renders in-shot from what is done in the edit (an explicit edit note or render tier per join)",
+        "Output cites at least two reference GIFs with source titles and URLs from the Eyecandy library",
+        "Output uses one repeated transition grammar (or an escalation of one device) rather than a different transition family on every cut",
+        "Prompts are phrased for Veo (prose sentences, 9:16, 'camera does not cut' or equivalent, a kill list)"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "music-video-chorus-review",
+      "prompt": "here are my shot prompts for the chorus of a music video (kling, 16:9). can you make the cuts more dynamic and story driven? the song is about someone realizing their friends are fake.\n\n1. Wide shot of a house party, the singer stands in the middle holding a red cup, people dance around her. Camera static.\n2. Medium shot of the singer looking at her friends laughing. Camera static.\n3. Close up of her face, she looks sad. Camera slowly pushes in.\n4. Wide shot of the party again, now she is alone in the room. Camera static.\n5. Close up of the red cup falling and spilling on the floor. Slow motion.",
+      "expected_output": "A review that keeps the five beats, proposes a visual thesis tied to the 'fake friends realization' story, rewrites the Cut Map with Eyecandy techniques (e.g. dolly zoom or slow zoom for the realization, duplication or echo print for the friends, match cut between the cup and something, set transition or seamless wipe to the empty room), names join types with matched frames, explains each change as beat → technique → reason, provides Kling-phrased prompts only for the shots that change, includes GIF references, and gives edit notes.",
+      "files": [],
+      "assertions": [
+        "Output keeps the user's five beats (party, looking at friends, her face, alone in the room, the cup spilling) rather than inventing an unrelated sequence",
+        "Output proposes a visual thesis that connects the techniques to the 'realizing friends are fake' story",
+        "The realization beat (shot 3) is given a specific technique justified by the story, such as dolly zoom, slow zoom, epiphany shot, or crash zoom, with the mechanics described",
+        "The transition from the crowded party to the empty room is designed as a specific join (e.g. set transition, seamless wipe, match cut, arc transition, whip, or jump cut on the same framing) with a matched element stated",
+        "Each proposed change is explained as beat, technique, and story reason (not just a list of effects)",
+        "Prompts use Kling-friendly camera vocabulary (push in, pull out, static shot, tracking shot, orbit) and include a negative prompt list",
+        "Output states which techniques are rendered in-shot and which are done in the edit",
+        "Output cites reference GIFs with titles and URLs from the Eyecandy library for at least two techniques used",
+        "Output does not stack more than one loud technique on a single cut and keeps one dominant transition grammar across the chorus"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "technique-lookup-spike-lee",
+      "prompt": "whats that shot spike lee always does where the character kind of floats toward the camera without walking? and what else could i use like it for a scene where a guy walks into his ex's wedding in a daze. show me some examples i can watch",
+      "expected_output": "Identifies the Double Dolly (subject and camera on the same dolly), explains how it differs from a dolly zoom and a tracking shot, gives a mechanics-first prompt phrase, suggests related techniques for a dazed entrance (snorricam, slow zoom, echo print, altered state, dolly zoom, tracking toward camera) with when to prefer each, and lists several reference GIFs with titles and URLs from the library.",
+      "files": [],
+      "assertions": [
+        "Identifies the technique as the Double Dolly (Spike Lee), described as the subject and camera moving together so the subject glides without walking",
+        "Distinguishes it from the dolly zoom and from a standard tracking shot",
+        "Gives a prompt phrase that describes the mechanics (subject stands still on a moving platform with the camera, feet do not move, background slides past)",
+        "Suggests at least three related techniques for a dazed entrance (e.g. snorricam, slow zoom, echo print, altered state, dolly zoom, tracking toward camera) with a reason to pick each",
+        "Lists reference GIFs with source titles and direct URLs from the Eyecandy library, including at least one Double Dolly example",
+        "Does not produce a full shot list or continuity bible; the answer is a focused lookup"
+      ]
+    }
+  ]
+}

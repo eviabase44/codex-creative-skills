@@ -7,7 +7,7 @@ description: Default image workflow using a relevant Image Bible character refer
 
 This is the public, portable edition of the saved skill. Paths inside this folder are relative to the skill root unless stated otherwise. Historical approvals describe reference choices, not a new user's permission to spend money, publish, or access private services. Preserve the current user's brief and authorization.
 
-Read [the portable workflow notes](references/portable-workflow.md) for tool requirements and optional supporting skills. The three skills can be installed separately; install all three for the combined workflow. Missing tools or source media must be reported accurately, never treated as already connected or inspected.
+Read [the portable workflow notes](references/portable-workflow.md) for tool requirements and optional supporting skills. Each skill can be installed separately; install its relevant companion skills for the combined workflow. Missing tools or source media must be reported accurately, never treated as already connected or inspected.
 
 # Image Bible
 

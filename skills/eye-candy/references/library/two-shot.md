@@ -1,0 +1,174 @@
+# Two Shot
+
+Source: https://eyecannndy.com/technique/two-shot · 160 GIFs · slug `two-shot`
+
+## Eyecandy description
+
+A two shot is a type of shot in which the frame encompasses two people. The subjects do not have to be next to each other, and there are many common two shots which have one subject in the foreground and the other subject in the background.
+
+## Appears alongside
+
+Central Framing (20), Profile (17), Close-Up (14), Overhead (9), Wide shot (8), Low Angle (6), Fixed Cam (6), Scale Shift (5)
+
+## GIFs
+
+- Oblé Reed - WESTON. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/14/Oble_Reed_-_WESTON._Official_Music_Video_IlPY080/8089ba6ddb9a81ddf22f82518c55b391.gif) (#6120) · also: Step-print
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_BHSKNIf/210a0db1188790b70f2d89f5f138c630.gif) (#5765) · also: Central Framing, Magical realism, Scale Shift
+- The Handmaiden — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_8090cb89abb04b0529d9c4c22377050a_fe9abcdd_540/3f3c8c0ba6fffb73d62b9a7dd5205a07.gif) (#181) · also: Profile · feeling: Sadness
+- Beethoven — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/28/Beethoven_1992_-_Leash_Training_Scene_6_10___Movieclips_2bqyG78/063279378acd3306c98bb6d7332395ad.gif) (#4591)
+- Beethoven — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/28/2_FF4yurz/26f01ec18476ca4ccf710c246ce1eeed.gif) (#4603) · also: Dolly, Handheld · feeling: Fear
+- The Lighthouse — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/tumblr_389ecfbaaa44af46f1fa3e0f4aeb2717_450df0e0_540/cf37dc9b4c0cbca32731e23962bbca79.gif) (#3129)
+- Fargo (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/Fargo___Splitting_the_Screen_bdOr3em/c36d97018b0e53f69ea6e5366699a213.gif) (#1145) · also: Match Split, Split Screen
+- The Peasants — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/14/tumblr_51a2bba99abd2b4443056c7baff65cb8_78581b03_540/26e130c07706ee80b8a735f974e815d6.gif) (#6451) · also: Animation
+- Static - Federer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/%D7%A1%D7%98%D7%98%D7%99%D7%A7_-_%D7%A4%D7%93%D7%A8%D7%A8_Prod._by_Yinon_Yahel_1_I3L0Qge/d336d57449e1b1eb3d9d3df0fe20a0ae.gif) (#6598) · also: Low Angle, Ultra Wide
+- Jennifer's Body — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/tumblr_25f799ead782e91fecf447883a9ab819_5d46f996_1280/28b3e2db616fab453009e87f8dae7874.gif) (#1227) · also: Close-Up
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_c3cf076143c732a0c771f484812d3b94_9874d3e7_540/7676385f4d0b1ec6d733a9ef1fac3a2e.gif) (#3300) · also: Close-Up, Fixed Cam · feeling: Indifference
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/1_PQeQjpN/53be1ee1cde376ca8275b11e9811d4a5.gif) (#5109) · also: Tracking
+- Aminé - Charmander — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Amine_-_Charmander_Official_Music_Video_n32TEav/287ac5fff0c758a2a23f627c8d4abc98.gif) (#5696) · also: Fast Motion, Fisheye
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/3_DH89Uf4/afa875ec0c8c65c571b9431200e71677.gif) (#5852) · also: Anthropo, Diorama, Stop Motion, Tracking
+- Mulholland Drive — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_a8252085cb3a6e93a9ea228b834f808b_c57b5695_540/f4452bf90e22aa9ad3924d1cf6da2bde.gif) (#785) · also: Profile · feeling: Intensity
+- Jhula - Manish Khushalani — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/13/Independent_Song___Jhula___New_Music_Video_2024___Manish_Khushalani_s5drdM2/f42fb84421b5ab254636114d15b0bb9e.gif) (#6416) · also: Levitation, Match Cut, Overhead
+- Memories of Murder — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/tumblr_dd9d382f4cf15ce9022aa0d59d28dc40_151d4e75_1280/3eb9c8333d623e22aa5c81fb698bab06.gif) (#1377) · also: Cinemagraph
+- Better Call Saul (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/Apr-15-202323-44-35/684addc3a5d380d35f00f20bd31fa72f.gif) (#734) · also: Wide shot
+- Peter Pan — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_5825b0bccf66c411a6c1fe79619c7bc9_9aa6184f_540/e9e197099f6fa3e4f7b069e7f16b1d5f.gif) (#789)
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/2_EbxI0bB/595a7f6b285cf50c44c282fb105fbf5a.gif) (#1624) · also: Stylistic Suck, Void
+- Passing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_477e8eb1b4c32367825f8bcf205a0035_60959f33_540/11e3bc2c18c1a2a84de46e54f765260b.gif) (#178) · also: Profile · feeling: Happiness
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_d21624c5f6e855c753d324cd4838acfd_cab97cb0_540/3ece5eda066e6787ced16dddd927a0a8.gif) (#3551) · also: Central Framing · feeling: Awkwardness
+- GIVĒON - TWENTIES — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/GIVEON_-_TWENTIES_Official_Music_Video_copy_2wY98Je/e00b35ca45faf0e494e7f412b97f37fe.gif) (#6560) · also: Video Portraits, Void
+- Lawrence of Arabia — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/tumblr_b8534091326fee930e6a9808743e6c44_a8587d91_640/0fc1b31073958fc1ff0508378790a413.gif) (#2943) · also: Silhouette
+- Sex Education (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/tumblr_8b52da3db7c3481de4b607d7ee058a02_1658f16c_540/93cf4d74cb52136fec6b17ade63bb7b9.gif) (#4125) · also: Central Framing
+- Severance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/tumblr_74b542b30ab8812676cf211e3736fc6e_d3d19af6_540/11e83369b45096ce9fc05488f4a2ad57.gif) (#1123) · also: Light Flash
+- The Andromeda Strain — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_d48ea284418ea5e3e9b6d1a89368216d_32dd8e3d_1280/2414c03690d6ff41effd12e8760f25d8.gif) (#3269) · also: Low Angle
+- Killdummies - Keine War Großartig//Fukk U — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/26/Killdummies_-_Keine_War_Gro%C3%9Fartig_Fukk_U_wx3bFWb/ea83813f040e23f22fe9d7f3255482c7.gif) (#5955) · also: Central Framing
+- Sabrina Carpenter Ft. Jenna Ortega - Taste — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_aiJoUuj/348aa97c750fe204c8310483b931de64.gif) (#6511)
+- The Shining — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_888762f580420eabe3efa059098c9d22_25938b67_540/1e9a9ee350c6bc5db57d294467546221.gif) (#788)
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_07-50-23/68b65d21e8f89118248e0c157eac6148.gif) (#1739) · also: Wide shot
+- Talk To Me — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/ezgif-5-7c88b80a73/dd3e19f33e1324d28e8355b8a08596ce.gif) (#3839) · also: Overhead · feeling: Happiness
+- Severance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/tumblr_67158e13affccf477ab5350ab2dd77b9_cd9c8882_540/8742f2295da31ecc8366132763bd0c07.gif) (#1101) · also: Tableau
+- Everything Everywhere All at Once — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_e94be2626b81ecd77743a70cfc0a8108_6ca2aefd_540/a3216f1c88a417d77035d73df640835a.gif) (#3594) · also: Color Shift, Hard Light
+- Burberry x POP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_7VV6988/9f6a28173aacbc214090b33ce9e0cdda.gif) (#3453) · also: Spotlight, Void
+- Broker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_0c585821133503c85fdb381e085b0845_19e2fdb3_540/75e0aec872fe3655eef55eb7a5bf96c4.gif) (#708) · also: Silhouette
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/6/f9e3f52e5e1b05ca01a2dd097e1a5028.gif) (#1334) · also: Void
+- Jennifer's Body — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/tumblr_02a082d56ecb17908540a33257a8ac2e_1b0c5367_540/259611af9b90ed68209a051b494689ed.gif) (#1217) · also: Close-Up
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_45S8GXU/c88437d0adbe7448f53af8dfa80d31c1.gif) (#5763) · also: Central Framing, Magical realism, Scale Shift
+- BENEE - Never Ending — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/15/Benee_NeverEnding_Cloning2_DevanNarsaiRileyCoughlin/bdbbeaa44ffd700219bd7473a1fd9cb9.gif) (#2577) · also: Duplication
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/6_WYbCXzj/192c8a742a7a80841a458f70374bed8d.gif) (#1627) · also: Profile
+- Breaking Bad (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_fb85709d01709886705aa60c6a49b21b_1d5934ec_540/5df7ed777767ef84dbe34c40e27be538.gif) (#3374) · also: Shallow Focus · feeling: Intensity
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/Apr-09-202320-09-56/6bc2e220651d6860ab7ccff5827d773a.gif) (#3107) · also: Low Angle
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_0ctARGa/40874c663a06588614fdb5b7c83b00a1.gif) (#5853) · also: Stop Motion, Tilt
+- Nowness - Sister Cities — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/ezgif-4-ed2ea4314a/f939aa19f979efa5c24d41b041cd183e.gif) (#1126) · also: Split Screen
+- Top Gun: Maverick — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_d221c7e10a841af2eb62a0b5c783a602_126f7559_540/5cf5ec3b713d3273a8b55f45c317d23e.gif) (#3571) · also: Close-Up
+- Napoleon Dynamite — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_325e3bb14fd22eeb6ea1cd3673f5866a_398a05bd_540/66ed69bd5667b80a68338121e3f6f5d1.gif) (#644) · feeling: Awkwardness
+- Honey, I Shrunk the Kids — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/tumblr_dc35a904e3572e0659ec36da339c69a8_077cad40_540/75e37ccff40d62e7eef7a258fdad3727.gif) (#3413) · also: Scale Shift, Vintage
+- Collage Clip by iosonof — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/giphy-2023-04-07T022739.647/0ef2f60c2fa63e51c1c0a2ffb507ab80.gif) (#1612) · also: Collage, Masking
+- Little Simz - Point And Kill feat. Obongjayar — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/LittleSimz_PointAndKill_MatchCutZoom_EbenezaBlanche/aadceeb897105a2b282acefb459281f0.gif) (#2949) · also: Match Cut
+- The Fabelmans — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_86f7f311d75f303d0436b94ed39e8ab9_407ff1ee_540/789a571e6d6607cc21634f1716356398.gif) (#684)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/12/4_HnC8Tsh/52a91a71e34b164a257a0eea514169f3.gif) (#5218) · also: Central Framing, Low Angle
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_5931a0dc2160170ecab75cda7e336933_921da9c3_540/892e9d6fb7377a586cb03b8e32eba6ac.gif) (#3295)
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/tumblr_5593a7b6a4010108e4e802afbc1a0d43_4514b3ef_540/0d00872e8a32eea5075008654051d628.gif) (#3800) · also: Overhead
+- Freaky Friday (Movie) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/tumblr_00e998f897d88275e8ca0872f686e5d9_61bd7a0c_540/e680d7034def6f512cd0dcfac25b8b8b.gif) (#4357) · also: Epiphany · feeling: Surprise
+- Persona — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_e5588b911e74b25061e1b57b434aef5d_b7e0c1e3_540/91e541d42862fcd6951e0747660ae259.gif) (#183) · also: Profile
+- Pirates of the Caribbean — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/tumblr_a2df661f62d86a7d0dfe81d617ce6617_2cb2aaab_540/88513f21c1307e107210dbec18d79872.gif) (#2928) · also: Underwater
+- Quavo x Takeoff - Hotel Lobby — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/30/18/b6f546c2eb463eaec1bea7b7c5854b9f.gif) (#1278)
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_3fb4b74fd98eea3de431f5a0247720bd_544a9e79_540/dcaa5e6821f2da7b841edee8d9712743.gif) (#3554) · also: Central Framing, Fixed Cam · feeling: Happiness
+- Moving Image Fashion GIF By Dyan Jong — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/giphy_28/1899e79ca435654f51c3173263895a2c.gif) (#1989) · also: Projections
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_1838a7c4f9e2e747e6391865a78b9f39_6dd3f1f7_540/a502b8409dd040428771360fe90021a1.gif) (#782)
+- In the Mood for Love — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_a2cc473bbf616881c4ee3bdb3d8176f4_c32f256b_540/b58493474d2f46aad0533c29d56ab207.gif) (#180) · also: Profile · feeling: Sadness
+- Beethoven — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/28/Beethoven_1992_-_Leash_Training_Scene_6_10___Movieclips_UbZZDKH/37617e79d2e4b62017f8d6a1af41499e.gif) (#4590)
+- The Quiet Girl — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_21c0349eef14ae9976c17a655ad488ca_2ce3b45f_540/93e5e4e23834cb015cef920182b96882.gif) (#718) · also: Wide shot
+- Close Encounters of the Third Kind — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/CloseEncounters/d9614bb1f50ec68cbe690c30d4e8e3d0.gif) (#1231) · also: Split Diopter
+- La Haine — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/16/tumblr_47f8de3d8423d99ef2c5aeeeb95b69cb_5d872e65_540/246d38f88822869a0047c8ff2960da8f.gif) (#2589) · also: Shallow Focus · feeling: Intensity
+- Freaky Friday (Movie) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/tumblr_69e97e602741c5a5ae8e1763d61c6900_3fc1a008_540/2b47bc9f29f0195b3432fbdce8f24e38.gif) (#4358) · also: Split Screen
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_GKXv3gC/8728a8cd6b448ea0dce04035b691255d.gif) (#5760) · also: Central Framing, Magical realism
+- Sabrina Carpenter Ft. Jenna Ortega - Taste — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_Tp4l74M/08b5f4f54a0a205f2f1950a1493d73c3.gif) (#6514) · also: Central Framing, Tracking
+- Leap Year — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/tumblr_eca621f4911d5c39ff92b7cde423ca56_1839c6fa_540/3c2fc80342c13062239304d409c2e41c.gif) (#4235) · also: Silhouette
+- Top Gun: Maverick — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_d5d882b818ea4483c86a6024d687284e_8091a900_540/2b5f121880479c01480eff92494036d3.gif) (#3570) · also: Close-Up
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_H20wiTE/c76354eceb646813bf9ecf3794ca9c0b.gif) (#5842) · also: Anthropo, Stop Motion
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_27c4b2dd310767bd0f3c8896f043495d_d7e1c6c5_540/7b9a03a9523b3adf9964edc701d269a2.gif) (#783)
+- YUNGBLUD - When We Die [feat. Lil Yachty] — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/YUNGBLUD_x_Lil_Yachty_-__When_We_Die__Directors_Cut_FstShoJ/eb3295084d6770720481746b9fd9e50d.gif) (#4092) · also: Close-Up, Profile, Shallow Focus
+- NIKE x SIZE? - Content De Te Revoir — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/NIKE_x_SIZE_-_Content_De_Te_Revoir_7NljuJN/e7a479de3c38cfe65d7242612466c473.gif) (#5366) · also: Object POV, Worms-Eye
+- Severance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/tumblr_715c9b68f6bcd548f0621893b80d02f7_b6a53030_540/6c938e647c26460454dc507a7d3632a8.gif) (#1119) · also: Close-Up, Split Screen · feeling: Unsettling
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_4d831b573ffdf0166be2c3792e8bdd61_10c06218_540/1fc2f849a0572403efe1fe63a5951f85.gif) (#3555) · also: Central Framing, Fixed Cam · feeling: Intensity
+- She's Gotta Have It — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_29715a22c259d67acd15323d6d563b00_0e09296e_540/b51ccf662421814438f5b8552935714a.gif) (#715) · also: Wide shot
+- Jhula - Manish Khushalani — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/13/Independent_Song___Jhula___New_Music_Video_2024___Manish_Khushalani_FTThCx1/7031e20fd60313bdc2fba719000df544.gif) (#6420) · also: Arc, Choreo
+- Apple Arcade - A New World to Play In — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/9/f07c232537dd15260dc9ab38c0dfa3ce.gif) (#1468) · also: Slow Motion, Speed Ramp
+- Static - Federer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/%D7%A1%D7%98%D7%98%D7%99%D7%A7_-_%D7%A4%D7%93%D7%A8%D7%A8_Prod._by_Yinon_Yahel_1_fK56Gq5/2e30532686621e1d5f7c64ade9359913.gif) (#6599) · also: Low Angle
+- A League of Their Own (Movie) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_2cdf2aaf5fdfe64481c1842be789b267_a1ea6564_540/b0ca78fc03c3d3931ff1ec54b4b1c640.gif) (#3538) · feeling: Humorous
+- Quavo x Takeoff - Hotel Lobby — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/30/11/10d49376dc66c157df243d45882506a3.gif) (#1271) · also: Altered state
+- Szamanka — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/24/tumblr_lfy331h0Df1qe0eclo1_r10_500/6acda4150cd0fe355e9bd78724b61ae8.gif) (#2730) · also: Close-Up, Profile
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_DH60yOv/4bba74ca3c97d2cf72f5cbd6e8dba497.gif) (#3279) · also: Central Framing, Profile
+- She's Gotta Have It — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/14/tumblr_d166c6589fd1f2bfbef09948b3e1f4e3_60e3831b_540/40d0067f75a29f39e575172533b82be9.gif) (#3936) · also: Overhead
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_08-32-06/068c866577039861d0153b0b588ad498.gif) (#1786) · also: Object POV, Worms-Eye
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_6xlJocN/7d7728c0b1a8fcf837ea05693e35ebb9.gif) (#3276) · also: Central Framing
+- Perspectiva de Suelo — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/27/perspectiva_dior_fy3/98d9ca6e7a52eec458f3aefb53178177.jpg) (#5962) · also: Worms-Eye
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_gIXjja4/932d3ddd64b37c9ba8e62e2394542972.gif) (#5233) · also: Dolly
+- The Talented Mr. Ripley — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_8e87ec8a14b505dbfac2d103194d6dac_10307b60_540/ad9c7e23281221f0e608bd3825b299e3.gif) (#179) · also: Profile
+- Flashbulb — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/14/6348755_orig/a998b4b8c1773b6ec12ad6ea676d9f70.gif) (#2520) · also: Handheld
+- In Bruges — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_20cd230ac5afd4e90e66ea9ce9e9cf5a_f1fc99a5_540/8dadd9cb6e8c1fa8f6afa683f6fff7af.gif) (#787)
+- Cocaine Bear — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_b8d93c6a50f209c455a32f652e9ebad9_2cdf4b11_540_1/ece56a1b023e8750af548ce761225bbe.gif) (#636) · also: Wide shot
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_0560c7597d3cd9fb71eb13162b6c6f86_a84545ef_540_1/fbeb63ccc4b07a3ac6b178011a56f184.gif) (#780)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_B9jZmvI/e3d4dec33c169e3b2a025a3038c35843.gif) (#5236) · also: Central Framing
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_QB3RBMj/9790d60ae8adf56f34d3d4d38c50f569.gif) (#3286) · also: Central Framing, Dolly
+- Festival of Slaps — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/FESTIVAL_OF_SLAPS_QklMDmQ/d86baee97cf7bfdc1878dcedca20a5f2.gif) (#4556) · also: Worms-Eye
+- IDLE by Jonah Primiano — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/giphy_35/d7643f940701deccbea9d17e648f997a.gif) (#2196) · also: Animation
+- La Pointe Courte — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_e661494d4771e3cdb581eb4b1d5be233_127bd2ce_540/8517d5a5e2be9cc49c0c020c7aa43759.gif) (#177) · also: Profile
+- A League of Their Own (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_96c5aaec538ee8a105d2947a2421d7d1_7176b2b9_540/49b214e63efe84fadae145d3f0baf0f9.gif) (#3533) · feeling: Suggestive
+- Broker — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_cbfee663c85cc0bafd40d127246dad69_3ee871ca_540/747b49b417f6473c8f0d9fca730da01c.gif) (#704) · also: Wide shot
+- Full Metal Jacket — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_6962613d0ea09c92297df4c38998e2fe_bcb0c2fd_540/369950e1a893fd379ba5795b32a19f6a.gif) (#656) · also: High Angle
+- Sabrina Carpenter Ft. Jenna Ortega - Taste — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_Dj03cnq/2780c7505f6c7d96e994dd22b1f6e817.gif) (#6512) · also: Central Framing
+- Aminé - Charmander — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/21/Amine_-_Charmander_Official_Music_Video_53fZODh/a5b4208bfc59c75a4cc295c2936c9b6e.gif) (#5685) · also: Fast Motion, Speed Ramp
+- Full Metal Jacket — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_430009bf8f690c3877c2b26d197aa29b_12222621_540/9af4c24e9a8579439bfc4012b5a64fea.gif) (#655) · also: Close-Up · feeling: Humorous
+- Mean Streets — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/tumblr_5b760bd865aa3c301fd608a7798c3df5_30904fb8_540/332319df5ac96d15da79bc7b23c0e63b.gif) (#4351)
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_c9e5df74ae4ee5f86b1cc89374af551d_e04f44b7_540/fc40499f7d7a78bc796a61cf1c234539.gif) (#3291) · also: Central Framing, Overhead
+- Older Brother - Talk to Your Plants — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/original_796cd09dbdc99b4f32e95f0af1df233f/f8e476eacdd68aaf0b29b9771396fd5f.gif) (#1369) · also: Cinemagraph
+- Jennifer's Body — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/tumblr_e0f5df909c91771f985af49d1d3ec459_1b5c154f_540/e065902738987b16f48fd02ce081d5f5.gif) (#1212) · also: Profile, Silhouette
+- Jhula - Manish Khushalani — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/13/Independent_Song___Jhula___New_Music_Video_2024___Manish_Khushalani_UgMCavr/4ac28e67181fe052e092d45340b9721f.gif) (#6415) · also: Levitation
+- The Cabin in the Woods — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/2r6T/f750bb58686bb7b48b6882071288f3ae.gif) (#756) · also: Typography
+- Drake, 21 Savage - Spin Bout U — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Drake_21_Savage_-_Spin_Bout_U_r8JZOsx/85b238a38bb429330f4bdf024b896e8e.gif) (#3768) · also: First-Person
+- In Bruges — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_5d4f73aad6a1060c7390447d648b2f69_1ff2694f_540/09aa23b26478ad70334f2c90b00f7f64.gif) (#711) · also: Close-Up · feeling: Concern
+- The Silence — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_0a09c95fa1e58dc47cf93c41a75f0b12_35597416_540/314c51ddb5d6f69881004c8c35fea8b3.gif) (#182) · also: Profile · feeling: Sadness
+- Better Call Saul (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Apr-15-202323-41-53/57003657214572ea17e3d43164524ed5.gif) (#3816) · also: High Angle
+- Lil Uzi Vert - Just Wanna Rock — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Lil_Uzi_Vert_-_Just_Wanna_Rock_Official_Music_Video_v0SHzTc/12fae6aa29eee461c672e2a0462bc7ae.gif) (#3741) · also: Fixed Cam · feeling: Happiness
+- Everything Everywhere All at Once — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_c4f677b5a821ba7203b2468f1ce17e99_f1a87ee3_540/21096df1ff69bca95f04b2a017a7b668.gif) (#3582)
+- Static - Federer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2025/02/10/%D7%A1%D7%98%D7%98%D7%99%D7%A7_-_%D7%A4%D7%93%D7%A8%D7%A8_Prod._by_Yinon_Yahel_1_aJrlhAo/f916c3bc6bed125f0ca1e3f08b24fe85.gif) (#6600) · also: Low Angle
+- Pride & Prejudice — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_eee8617ddeed0f9eba316eeffe2f69c8_084e2f17_540/15471060f062d7bbeca56f8ca981f54a.gif) (#714) · also: Wide shot
+- Lady on Fire — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_928db6a4100a9adc8a9a90fa8ec51231_46ee78c9_540/8a6cc99ed106c6ebb69fce4f6acfadec.gif) (#184) · also: Profile
+- Sampha - Sampha - Can't Go Back — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/21/Sampha_-_Cant_Go_Back_Official_Video/b917e843f5061d9c0bfc7278764f0ced.gif) (#792) · also: Silhouette
+- Collage Clip by iosonof — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/giphy-2023-04-07T022827.431/8f3cb7f403d319a0d679af4ef0f817a5.gif) (#1613) · also: Collage, Masking
+- Jennifer's Body — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/tumblr_d56a5ad7769bfe58688c4add65b0658a_89a9c8c2_540/f2467aecad56b0aecc689b2ca644c619.gif) (#1224) · also: Shallow Focus · feeling: Happiness
+- Dead Ringers S1E1 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/17/tumblr_e2cc4a8f62a9130241d587192650b02c_c7a38c94_540/4f413b3765152a4462aeafe08df9326f.gif) (#185) · also: Profile
+- Peter Pan — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/24/tumblr_61021f62725f4ea806e6791a7e2bc67e_be6992f6_540/69b84a13386148d3511750544aa733da.gif) (#2731) · also: Close-Up, Profile
+- Moonrise Kingdom — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_db4e721562a6538a18ab59504fdf937f_0cf49209_540/86296a950e8674235d6eee02cc86d9d8.gif) (#786) · also: Wide shot · feeling: Happiness
+- Boy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/14/tumblr_8d7aac6470e3aa37e12c1ae1efb4df13_2d864b45_540/aca50ae4635e9a319b0c68525558b4c4.gif) (#3927)
+- Evil Dead Rise — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/28/tumblr_6e46f361a61da8dac379bdf7bd8e14a7_f1a1bf8e_540/13b40fda9674a3dc7ca4a6cc20db56a8.gif) (#1207) · also: Split Diopter
+- Nu Genea - Marechià (with Célia Kameni) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Nu_Genea_-_Marechia_with_Celia_Kameni_Official_Video_QarDlXk/989891e41b2819dff5d30da23a2069d2.gif) (#3835) · also: Falling, Stylistic Suck
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_PWLSnoo/919072ae15befc1f38d0f8cf6b492eb2.gif) (#3282) · also: Central Framing, Overhead, Tableau
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_07-53-25/e3305b0b7d42d76ef37544d0345e442b.gif) (#1743) · also: Dolly
+- A League of Their Own (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_9714006a56ae18e79382a08279d237fa_c22b151d_540/e94e2d096dff91adb5a51b4882f337ad.gif) (#3534) · feeling: Suggestive
+- Sampha - Sampha - Can't Go Back — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/21/Sampha_-_Cant_Go_Back_Official_Video_dwZYRnK/a14bcc0cac2be96044cb6b63a7a0535c.gif) (#800) · also: Magical realism
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_Ovxn8HK/aa9a35527271ab4437b84293379be1b1.gif) (#5234) · also: Voyeur
+- Nomadland — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_5edc32c71da1f1802da47a9276ca2a93_0fcb5468_640/747294863f984285d398dfebb5d4b105.gif) (#623) · also: Tableau
+- Nu Genea - Marechià (with Célia Kameni) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Nu_Genea_-_Marechia_with_Celia_Kameni_Official_Video_OBIsfS0/ab9845bb43406efc555d83b8af997ba8.gif) (#3833) · also: Falling, Overhead, Stylistic Suck
+- Yung Jake - Unfollow — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/26/Yung_Jake_-_Unfollow_-_Art__Music_-_MOCAtv_YD7cmGs/1143e577f9f3de2150fbffa5b0e6284f.gif) (#5930) · also: BTS
+- Monster: The Jeffrey Dahmer Story — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/tumblr_5c82fef090b62f8056bdc28692ed6346_e22f24d6_540/5e7ec4277e848f5e218f46dacbec0b96.gif) (#4804) · also: Close-Up · feeling: Suggestive
+- Severance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/tumblr_afa44703c21afe5c40c06471ce5c6206_c486cbf5_540/45bfff00c0ae367e3d66157be288c09c.gif) (#1118) · also: Double Exposure
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_537ebf1f2b0de40eeb31828a14eff208_19d0699b_540/fdb0fe58beb0d84d576637fdcc17d2fc.gif) (#781)
+- Valentino Khan - Deep Down Low — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/valentino_khan_-_deep_down_low_official_video_1080p_1_BRYTApy/78e0a991794c969c447b40a7e30b2857.gif) (#3793) · also: Altered state
+- Unknown T - Hocus Pocus Feat. Loyle Carner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Unknown_T_-_Hocus_Pocus_Feat._Loyle_Carner_Official_Video_OmnXBZt/b5096db28c15ff0494e714fa272f3148.gif) (#2309) · also: Close-Up
+- Majimbo - Aiza — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/16/majimbo_-_aiza_1080p_cbvWz8D/1da36d9880409423db854674d7e867cc.gif) (#6166) · also: Choreo
+- Sex Education (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/tumblr_8582ece6399496a2055fe14d5402eba4_02b0b38d_540/ae0872370e2fb884faffff8c520693ea.gif) (#4126) · also: Overhead
+- Freaky Friday (Movie) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/tumblr_20f647f325cfe7c1962e3c93625ab22b_e1f9c097_540/d2ccd13831b4f14dded93f340744fbb0.gif) (#4356) · also: Close-Up, Split Screen
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_0c317b3450b84a3eb8cbd53dfe783a6b_5ec1e181_540/70e673fe74306f75827ed2b1052fa42a.gif) (#3297) · also: Central Framing, Overhead
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_DXy5X3i/371c236ffaadc8bbc097bdf4e5cd5c87.gif) (#5759) · also: Central Framing, Scale Shift
+- Honey, I Shrunk the Kids — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/tumblr_f3fac469ffd9a993df1d4a03033f04de_802b9210_540/7cc9796b5e8d8400129df72e69b3a249.gif) (#3418) · also: Scale Shift
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_ef967996a2f892738c84042ffb0de4b6_683c3011_540/741e3edd0b502226369058002820914c.gif) (#3553) · also: Central Framing, Fixed Cam · feeling: Awkwardness, Intensity
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_5bf796f549e9a3de610289c7abdcc89e_24ffe25e_540/b5abd89875d214138ef7ec4001e74be3.gif) (#778)
+- Metronomy & Katy J Pearson's - Love Factory (2022) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/4_Xx2U3Zq/3867ad1c6e7d8d2ca766cbce65d77190.gif) (#1626) · also: Profile
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_d997054b736d6d563395e366260195f7_681c939d_540/a01a3af9c24a254c1fbffe770de32193.gif) (#779)
+- Nu Genea - Marechià (with Célia Kameni) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Nu_Genea_-_Marechia_with_Celia_Kameni_Official_Video_OoKSl21/51c7fb17c976d6143c183f2e055d2163.gif) (#3834) · also: Falling, Stylistic Suck
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_573875da4f70fc917fd2d3acd371dd6c_ff8efba7_540/684b1dad3740ee31fb8a7ea9981baa1a.gif) (#3559) · also: Fixed Cam · feeling: Happiness
+- Somebody I Used to Know — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_502eb07678199cca6728eee6aeb6ad08_f75a0db9_540/e714a9ac8820ad5accd637e7ea5a1fea.gif) (#784)
+- Dillon Francis, Good Times Ahead - LA On Acid — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/19/la_on_acid_1080p_P5uyKr5/8d38c9dad7bc9ebd4f745d8a4cc3f5c4.gif) (#5588) · also: High Angle
+- Kid Culture - KEEP IT — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/Kid_Culture_-_KEEP_IT_Official_Music_Video_WQZxIm3/11c4fa805004bc3bdbdb93ae28754d28.gif) (#3434) · also: Omnidirectional
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_4GfggHD/e537e1f1addb2309fd7da9247cd067b2.gif) (#5851) · also: Anthropo, Stop Motion
+- Live Action Song GIF By Dyan Jong — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/giphy_23/97073d2d98f6e3409670411daadfa2d2.gif) (#1984)

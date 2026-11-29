@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Finishing & Handoff"
+  short_description: "Assemble, verify, and package reproducible video edits"
+  default_prompt: "Use $video-finishing-handoff to assemble my selected clips and soundtrack, verify the export, and package a reproducible handoff."

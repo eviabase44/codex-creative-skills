@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance & Lip-Sync Director"
+  short_description: "Direct movement and align performances to audio"
+  default_prompt: "Use $performance-lipsync-director to plan singing and dance coverage and prepare exact lip-sync windows for my recording."

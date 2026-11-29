@@ -1,0 +1,265 @@
+# Stop Motion
+
+Source: https://eyecannndy.com/technique/stop-motion · 239 GIFs · slug `stop-motion`
+
+## Eyecandy description
+
+A technique in which objects are physically manipulated in small increments between individually photographed frames so that they will appear to exhibit independent motion or change when the series of frames is played back. Don't leave me! Don't leave me! I'll die without you! a method of animation in which clay figures are filmed using stop-motion photography. Pixilation is a stop motion technique in which live actors are used as a frame-by-frame subject in an animated film, by repeatedly posing while one or more frame is taken and changing pose slightly before the next frame or frames. The actor becomes a kind of living stop-motion puppet.
+
+## Appears alongside
+
+Overhead (21), Anthropo (19), Diorama (18), Scale Shift (14), Mixed Media (12), Zoetrope (11), Vintage (11), Weirdcore (10)
+
+## GIFs
+
+### Stop Motion (158)
+
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_FJ4xp8k/7caad07484d8c5fbf80f3b1f6faf87ba.gif) (#5866) · also: Diorama, Interview
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/3_DH89Uf4/afa875ec0c8c65c571b9431200e71677.gif) (#5852) · also: Anthropo, Diorama, Tracking, Two Shot
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_pQPhEYc/f07f58886449a6e89dd5105a16f1f7b0.gif) (#5751)
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/3PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/430e5b8e6ddd502dc185ee452fe1dc6c.gif) (#268) · also: Animation, Scale Shift, Zoetrope
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_dXALpaP/3747620199343d2e9f458dca7e61e1d3.gif) (#3630)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_K7MZ2It/704d9c7dd39eeecfc773ddaafd8ff8e4.gif) (#5745) · also: Scale Shift
+- Shifts — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/shifts_2021_pQGBAmj/3c3712efbf16dd56e914ab202d74085d.gif) (#4855) · also: Animation
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_xmcrWaR/ced6da4d56d3df86dc9c3b7651994aa5.gif) (#5882) · also: Fixed Cam
+- Stop motion arc shot by Johannes Höhn — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/Apr-05-202321-18-18/570b33b0695c3323b1b8818a365249ac.gif) (#1310) · also: Arc
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_wJrpPkm/8ed41b807f3e88e92f29d5b0c8455486.gif) (#4258) · also: Void
+- Shifts — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/shifts_2021/0ff92aa5824ab1d45f798d1cbed01d98.gif) (#4852) · also: Mixed Media, Silhouette, Void
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_FymOdyi/1bb03051d97f8b5efe0469d470e2c357.gif) (#5861) · also: Typography
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_jDqfakA/7947f0492adae54656bb3ab6f9cab462.gif) (#5753) · also: Shallow Focus
+- This Wild Life - Falling Down — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/giphy_16/2f066a4c891a5a4b67a9aa85d8d13177.gif) (#3651)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_lO59XFC/5b59599b0eb71815c7f9750396632c84.gif) (#5865) · also: Diorama, Pedestal, Typography
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_f5KODA1/5469b3032d4422b51650f6d54ec535f3.gif) (#4274)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_4DGvzg7/5ab3090be02c650e49a2cfe6d142d7be.gif) (#5876) · also: Animation, Light Flash
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_KwaSQKx/523d1e538597a7ca60795783b6b5560e.gif) (#5879) · also: First-Person, Fixed Cam
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/The_Electric_Hotel_1908_Silent_Film_Segundo_de_Chomon_RdmenqY/e67e386e2fa717009b89a1ad4572c6a9.gif) (#4291) · also: Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_yfOXZHd/2d2288d3cc5e6eab9e656ae16f8e9dc9.gif) (#4253)
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-05-202321-25-15/0778421b5a2a6561e2350f1b07e5dc1b.gif) (#4285)
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/14PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/65a783b8428d0f96fa59dbbf2c56f836.gif) (#264) · also: Duplication, Magical realism, Zoetrope
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_zmXPRWb/f757863737c49004f56ccb5beb857d84.gif) (#3641) · also: Overhead
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_B2PqJZN/37159f7a458463222fabe212cf99d969.gif) (#4757)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_JYjdR3F/4031d793a57785a699cf0454b8984382.gif) (#4760)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_9sS3piW/95cc059c38d0a7221c6c81a59f45dc94.gif) (#5881) · also: Anthropo, Tracking
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_nP9Aoo1/0c69d97c77f994d2a93c38ae046ef9d2.gif) (#5844) · also: Diorama, Pan
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_cy08ncy/91acacf046e705939c0e0571ddf8de32.gif) (#5875) · also: Light Flash
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_AcYaH2N/ecbd88825f0bf513580ed05ed2219468.gif) (#4245)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_PxBWBNa/f0f3e8405229f6833cf17c7eb3008936.gif) (#3645) · also: Overhead
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_ld7zm2ASyz1qej0m1o1_500/e42e681e3bf762e77e9d280adf107f84.gif) (#3653)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_RC0cGDc/da245fd7fbe023140fde49906288a06c.gif) (#5873) · also: Anthropo, Focal shift
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_BMcR34h/41d419f27059789dae541f5f43335356.gif) (#5872) · also: Anthropo, Trucking
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_sjc3Fyq/4d46ef905029a176d84c1865c790f7b8.gif) (#4249)
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_QLfL4eP/9dd599fbadbdf0f567712f06568dd545.gif) (#4263) · also: Fisheye
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_7KbrLyI/2f07d9e48144c0d34dcbffeb53ebb069.gif) (#4754)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_IMyYmnc/1bea80b4d3ffcccec3955322ea8c822a.gif) (#3643) · also: Overhead
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_ulaZ1r6/76bbc0afc1bb8f0528e2e2d1d36c32f9.gif) (#5870) · feeling: Anger
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_9BMsknE/36495d39567664e7f292aeae73c2c2bb.gif) (#4247)
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_7172OH6/d40a13ee0b355a4d362fdedd49e4e995.gif) (#3634) · also: Mixed Media, Typography
+- @blancavinas / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/giphy-2023-04-07T225937.723/ee1024a9edc1a5ad3c0c646ebcfdf960.gif) (#4229) · also: Collage, Feedback, Vintage
+- Shifts — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/shifts_2021_GoDArV5/5bef2226d61093923afebd28bc2e2571.gif) (#4853) · also: Animation, Mixed Media, Silhouette
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_F6c1Feb/903bd2776f489760248865d13288ffdf.gif) (#6471) · also: Tracking
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_NKEAP3n/d9f716ee1b896aa522f2325d78ae9f6b.gif) (#5750)
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_Al248xL/d0ec54b7438d5a9868ab8beda0223bdc.gif) (#4277) · also: Photography, Quick Cuts, Vintage
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_vdSvEez/8ce7dd3ec9641a1d74c6062c45b42a7b.gif) (#5856) · also: Anthropo, Trucking
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_Ts8RaQM/e2e264e9ee4784bb01c2fcbc44845567.gif) (#4270) · also: Aerial, Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_4FSB1XX/3922fbe957fa54ee2492b321eef6f4fe.gif) (#4250) · also: Void
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_FCnK5u3/0a44ed82c19ca3f226e52b067176b4dc.gif) (#4246)
+- Wallace & Gromit: A Grand Day Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/aba9d647ee252592b105de05c2966db6/54db2b7aa9eaa614ac0ce9d09bf1bca6.gif) (#5895) · also: Anthropo · feeling: Annoyance
+- Litterbug S1E7 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Litterbug_a_Stop_Motion_animation/9ca4f5124cec413063e881c733f27737.gif) (#3656) · also: Weirdcore
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_KGvDWAK/86a749a4d1c04636da43a15e87d7fe33.gif) (#6469) · also: Dolly Zoom, Fast Motion
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_NP6dduy/97426be27823577c492ff1ab7443d072.gif) (#4755)
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_QUTM9vb/dd64f7ba0d1fc12aed71b1324bf7afb3.gif) (#4256)
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/The_Electric_Hotel_1908_Silent_Film_Segundo_de_Chomon_Tbi3V4o/f99d0c84e79dda4487d305525c99db2f.gif) (#4288) · also: Vintage
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/The_Electric_Hotel_1908_Silent_Film_Segundo_de_Chomon_rQZuDZR/f1080e823f5fb60af39cd84d6e2b96d8.gif) (#4290) · also: Vintage
+- Wallace & Gromit: A Grand Day Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/b288a4f665f5e8247de6276a90fb19c7/85625fb9b5b8f1cfa077390438e2c5da.gif) (#5896) · also: Anthropo · feeling: Annoyance
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_2M0IePv/1f5e9dfdacd819853bf10c92c026147f.gif) (#4761)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_oPlCUex/3ba2ac325c08403ad65dbf1d331c3b75.gif) (#5846) · also: Dolly
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_PDfAmfN/77fcea0462bba4751e78782ac6fe799d.gif) (#3644) · also: Overhead
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_uhiyZZi/c408ecea86a5daa07c8684f1d6ef3bea.gif) (#4762)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_HDg1otN/d8b8ffee8cffdbab1f42366fe25e8a4a.gif) (#5869) · also: Diorama, Typography
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_ZBMIPiS/d12172962ba0fb6a13b44824c04b8c60.gif) (#4252)
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/2PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/5f24ffb186a9b4b77eaea5c73a62f451.gif) (#266) · also: Animation, Scale Shift, Zoetrope, Zoom
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_fGUnrr3/e9e0d1341f1b356a4b0ba0aadcba583b.gif) (#5880) · also: Pedestal
+- @GIF-ITI / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/giphy-2023-04-07T000014.725/a6a2840807e5a4d47ee4df883dd600f3.gif) (#291) · also: Zoetrope
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_Iu5lgEm/6071c3ab385c19a3daa49ca1c3348b73.gif) (#6470) · also: Step-print
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_JUtBupw/71168b030d3ddc1e8c92d9b6c13f6a7e.gif) (#5877) · also: Conveyor, Diorama
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_UAZ9lx4/ca4de22e0a133ec44786255b8f94d8bb.gif) (#3647) · also: Falling, Overhead
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_OnuN7bx/8ebefcf5a36ed9ac2b1259a795dc4d5c.gif) (#5863) · also: Pedestal, Trucking
+- Xerox Experiments — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/SKATEwide/abbd5a9beec8ceb18993c50a981e7015.gif) (#4833) · also: Mixed Media
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_C5qJOa8/50d6c40d2db631f1ab3ea90917239655.gif) (#5871) · also: Conveyor, Set Transition
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_hyzOuAY/25c336f30bf4dcf0cb596a50ffe803e0.gif) (#4758) · also: Tilt
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/3_quAx37Q/98037201798aa22a559675d27e5133be.gif) (#5850) · also: Trucking
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_oiMILny/98205ce28dae362dd1c94604be6d7ca1.gif) (#5756) · also: Diorama, Fixed Cam, Scale Shift
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_EN35LkQ/44259e1b43085f8d447fc822a13a9db9.gif) (#6489)
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_Ib7E2sW/4b0b6e938bb24b9f3920e95d2be849c6.gif) (#6490) · also: Dolly
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_ZnNlKo0/a7172c4a80681e38e9b80b24e119935c.gif) (#5862) · also: Overhead
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_HfUbUxv/be246c80f1d2dedcc699bf2de553914d.gif) (#4251)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_rQfSxyG/ce1eea68f0c4627c3b903cb864ae608f.gif) (#5867) · also: Diorama, Pedestal
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_PE3z0dF/5175257b85d2a6f35eb2efe67a8f79ab.gif) (#5858) · also: Anthropo, Zoom
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_ypaIyrx/8db9d0533c2571daa906f1ddc513478f.gif) (#5841) · also: Diorama, Trucking
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_FF7QcIx/12c03fe2a6d07f926abdba452f748c6a.gif) (#4254)
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/13PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/57dbac8ee758b27abebf42d708f456c9.gif) (#265) · also: Animation, Scale Shift, Tracking, Zoetrope
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_5b784e4a1c6832ac9dc517582db08326_f744c206_540/6827acf15ab4c95bc9e99eb960bd73f6.gif) (#3654)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_4aU9pg8/92e0f93315f6c9b5d5e0dae7cc69d0a7.gif) (#4766) · also: Silhouette
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_BGyP03D/d8e8a4749e8fcbdeb0c74fcf42032bbe.gif) (#3628)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_xePTaHm/b4235e985193d81c286a07f38a9da86b.gif) (#5747) · also: Shallow Focus
+- Xerox Experiments — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/runflip1/0a7c6803c8f6c093f4d3a518292af4bc.gif) (#4834) · also: Mixed Media
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_S5gmBbz/4a5bdc0f35c19db6e8240d08f1e0a89a.gif) (#5849) · also: Diorama, Tracking
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_rtunmrb/17b86f43d3b9ff76fdfacf0d47a9bf20.gif) (#4763)
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_ld7kj7vMOT1qej0m1o1_500/b123d854b4bb4f802aa1eb324a2b44e2.gif) (#3652)
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_2qob56W/8346ae6501368bf28a88870175940341.gif) (#3631) · also: Anthropo
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_DYqnRKw/ce9fbe7d0cfaf4dd87b983c595267a5d.gif) (#3642) · also: Overhead
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_QSQUiNt/7ead9d2797485eb5c51a2d20aa537ec4.gif) (#5874) · also: Anthropo, Light Flash · feeling: Surprise
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Video/c0280a88601adc2f13625b9e2e07e665.gif) (#4751)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_tPLMWQ9/4d1b617c82dd6435e0e6e6dbd119fc62.gif) (#4756)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_ihmK2wR/8b4795b4e89923f3138e072fb0702a60.gif) (#5754)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_H20wiTE/c76354eceb646813bf9ecf3794ca9c0b.gif) (#5842) · also: Anthropo, Two Shot
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/giphy-2023-06-06T201957.617_RspzOe2/2ac6ea59923f8b964647f32ecb14a989.gif) (#2903) · also: Mixed Media
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_JSbblyD/9f82d0ee2017dcd9fa8dede97c13eaa4.gif) (#5854) · also: Diorama, Trucking
+- Black And White Animation GIF — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/giphy_6/ab3c1ddc90ab576a72338a489ec48d64.gif) (#1071)
+- Volkswagen - The Wheel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/8VWTheWheel/bbf7965f356b270e5bd6ef0d5d89a857.gif) (#275) · also: Zoetrope
+- The Animator 2 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/The_Animator_2_a_Stop_Motion_animation_1/a5ab7dd53a6c47b959b2ecfb24c1a3c1.gif) (#3657) · also: Infinite Loop, Weirdcore
+- This Wild Life - Falling Down — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/giphy_17/a7fce2e24d32afefb5ed96d31923b9a8.gif) (#3650)
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_85LLIqB/c54dcd9b1e726b1c70cedd2ba057090b.gif) (#6488) · also: Wandering
+- Bellroy Recycled Collection — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-17-202323-21-00/4d89019c48e559284e837614a201b23a.gif) (#4281)
+- Waveform — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/Mar-31-202301-22-40/2cdd918afa721646300378a5d44de091.gif) (#276) · also: Duplication, Zoetrope
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_J6VNrMy/1aeacbb8577f63c7c015e077d9896a51.gif) (#5749) · also: Mixed Media
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_EccNXn0/13859e69e430ee05fed9c2f7da6b90bb.gif) (#4248)
+- Animation Spin by CraigInTheBox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/giphy77/fb02d41e8dcef5beb4d700da26ff6992.gif) (#300) · also: Zoetrope
+- A Trip to the Moon — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/srtx5dwbj6l91/3a998706f06cd733c0c3b41d940f85ad.gif) (#3681) · also: Anthropo, Feedback, Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_y40IayK/c1f63c3a971e56dc6e09de1422d3e9ea.gif) (#4255) · also: Weirdcore
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_HFb5rAd/95cdf028fe43fe203e1839b28bc7be31.gif) (#4764)
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_CBnSH0d/ae1088e2e70294450786edf07fb11ef2.gif) (#3629)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_ENTH3li/04d09688a6b16f2f104bc677fb409607.gif) (#5748) · also: Focal shift, Shallow Focus
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/30_2/2e685ad77777d25cc5483f62f5188750.gif) (#3655)
+- Shifts — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/shifts_2021_3IlG0p3/11220d3610971b5a32c47f0e2999b41a.gif) (#4854) · also: Masking, Mixed Media, Profile
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_REKg0FL/b4c6d1312fc6ce9f8637352b9127378a.gif) (#5864) · also: Diorama, Jump cut
+- Stop Motion Clay GIF — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/source/f02dda9cfbeef162151f2ad55b65ed48.gif) (#3658) · also: Weirdcore
+- Animation by Matthias Brown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/giphy-2023-04-14T235417.313/6d65385dd61041082c87b1bf96807bfb.gif) (#295) · also: Zoetrope
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_uO6aOEQ/5e26d04da3920309b07c97442c028c0e.gif) (#4276)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_uLaaQkP/e9840f45558f294e7977b5496b139f2e.gif) (#5878) · also: Diorama, Tracking
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_nbJmkse/bac6aa02d54015d4af8b4de60f42dd7e.gif) (#3648) · also: Levitation, Overhead, Underwater
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/1PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/2e58b2a9c1d9d2db4fa3209531c27d94.gif) (#269) · also: Animation, Scale Shift, Zoetrope
+- Downtown Kayoto - Lite — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/25/3DowntownKayoto-LiteOfficialMusicVideo2/b0ef56d37e00038e2a784f44f39cb921.gif) (#1079) · also: Dolly Zoom
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_4GfggHD/e537e1f1addb2309fd7da9247cd067b2.gif) (#5851) · also: Anthropo, Two Shot
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_rgup2Ga/8b62876b9f50d505be1940ee773f40d7.gif) (#5868) · also: Conveyor, Diorama
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_gXZAINL/d1a4d689f564184b030a037211f180e7.gif) (#5744) · also: Scale Shift
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_6FjhivH/03be7e2f0356288647e42566a52bbfe9.gif) (#4273)
+- Artist: Sankalp Pandey / IG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-17-202323-50-37/7108309e7200e8da52c42ce0bfa98853.gif) (#4284)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_tTaTAyO/84a5287e9874a0552942bf4c770e71c7.gif) (#5843) · also: Match Cut
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/1909_electric_hotel_007/538a79b06320f7ca224acf7e21531914.gif) (#4286) · also: Feedback, Vintage
+- Xerox Experiments — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/f265fd90a3e423af2ad7442f21af2522/11b2034c4251ff502eea62d4565d92f3.gif) (#4832)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_Hw6v46F/6b643465303de877283843f25e154e08.gif) (#4759)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_ybx8LhM/0bc0cebda5ff58bc52869d622d8c0212.gif) (#5848) · also: Tracking
+- This Wild Life - Falling Down — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/giphy_15/9a012c93cecb6b2575498b21a04a93df.gif) (#3649)
+- Carly Gibert - Dropping Seeds — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/07/22/89d3f566670583a872474bf56db585a1.gif) (#1878) · also: Jump cut
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_dbNSsAH/dd0d9009fc9d4a37087edbb40a089d6a.gif) (#4753)
+- @mcafee.design / IG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-14-202319-50-47/815fe2278aad0fa5adb431e1399dec18.gif) (#4283)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_y1v8WTg/d878a780fec065f0fdee95c569bbcdae.gif) (#5757) · also: Diorama, Scale Shift
+- Art by We're Not Really Strangers — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/Apr-05-202321-58-06/466d01c6ca2ca834709c975c32fd92f7.gif) (#2953) · also: Typography
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_aZLxcpm/0d2fbf569721dbfa44d2591e89fefcf6.gif) (#5755)
+- Latto - Sunday Service — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/Latto_-_Sunday_Service_Official_Video_B6qPOgD/f0bede85709367a637b39a1f95dfcaea.gif) (#4115) · also: Shadow Box
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_YyMmeUm/dc309a5b33bbfd869c184337fdaf80bb.gif) (#5746)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_0ctARGa/40874c663a06588614fdb5b7c83b00a1.gif) (#5853) · also: Tilt, Two Shot
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_BxZj38S/9aaa41a322174c0e762a3657645dd153.gif) (#3632) · also: Collage, Mixed Media
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_9yeeR9x/ab278251045480b6de8fff00d45404b4.gif) (#4765)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_TEMl6JO/ee9558fc1b0d7ce3f9b5930c11e87830.gif) (#3646) · also: Overhead
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_T2j5RQb/491d55c08f68ff8a32553c0e4733887b.gif) (#4752)
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/18/6PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/d1ec509a8b46f3b80ae1bee963df1d39.gif) (#267) · also: Animation, Low Angle, Scale Shift, Zoetrope
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_rEJY2Kj/5dd7b4d7fdc08d87622b06f76225643e.gif) (#5859) · also: Anthropo, Overhead · feeling: Surprise
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_kSiUUxi/721eda388fa768d73496f6217cc411f8.gif) (#5752) · also: Mixed Media
+- Bellroy Recycled Collection — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-17-202323-20-32/263f3037f26983f2c514e1933c6e1fdc.gif) (#4282)
+- adidas Originals - Original Is Never Finished — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/24/adidas_originals___original_is_never_finished___ss18_1080p_RlWzos2/21b52219ea472e6ae70a106029e9f908.gif) (#1007) · also: Conveyor, Cut-ins, Overhead
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_Vzao6E7/7988ae488c52f584fef93d8966a0d392.gif) (#5857) · also: Anthropo
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1/63650be8ffcc72347790dfc7ccb8f69e.gif) (#3640) · also: Overhead
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_d8HjKAp/0705034514c1816f9e5bf4155b6b67a1.gif) (#5860) · also: Diorama
+
+### Claymation (48)
+
+a method of animation in which clay figures are filmed using stop-motion photography.
+
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_Hw6v46F/6b643465303de877283843f25e154e08.gif) (#4759)
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/30_2/2e685ad77777d25cc5483f62f5188750.gif) (#3655)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_y1v8WTg/d878a780fec065f0fdee95c569bbcdae.gif) (#5757) · also: Diorama, Scale Shift
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_9yeeR9x/ab278251045480b6de8fff00d45404b4.gif) (#4765)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_JYjdR3F/4031d793a57785a699cf0454b8984382.gif) (#4760)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_aZLxcpm/0d2fbf569721dbfa44d2591e89fefcf6.gif) (#5755)
+- Litterbug S1E7 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Litterbug_a_Stop_Motion_animation/9ca4f5124cec413063e881c733f27737.gif) (#3656) · also: Weirdcore
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_ihmK2wR/8b4795b4e89923f3138e072fb0702a60.gif) (#5754)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_tPLMWQ9/4d1b617c82dd6435e0e6e6dbd119fc62.gif) (#4756)
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_yfOXZHd/2d2288d3cc5e6eab9e656ae16f8e9dc9.gif) (#4253)
+- Stone Head — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Stone_head_-_GIPHY_Clips/58a579265a9e29976362d61b6e2b5a1a.gif) (#3664) · also: Anthropo, Weirdcore
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_B2PqJZN/37159f7a458463222fabe212cf99d969.gif) (#4757)
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_CBnSH0d/ae1088e2e70294450786edf07fb11ef2.gif) (#3629)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_4aU9pg8/92e0f93315f6c9b5d5e0dae7cc69d0a7.gif) (#4766) · also: Silhouette
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_YyMmeUm/dc309a5b33bbfd869c184337fdaf80bb.gif) (#5746)
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_rtunmrb/17b86f43d3b9ff76fdfacf0d47a9bf20.gif) (#4763)
+- Crypto Bitcoin GIF — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/giphy_18/c4754036da730de831b7649b7d62fb52.gif) (#3659) · also: Weirdcore
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_K7MZ2It/704d9c7dd39eeecfc773ddaafd8ff8e4.gif) (#5745) · also: Scale Shift
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_ld7kj7vMOT1qej0m1o1_500/b123d854b4bb4f802aa1eb324a2b44e2.gif) (#3652)
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_2qob56W/8346ae6501368bf28a88870175940341.gif) (#3631) · also: Anthropo
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_ld7zm2ASyz1qej0m1o1_500/e42e681e3bf762e77e9d280adf107f84.gif) (#3653)
+- Stop Motion Clay GIF — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/source/f02dda9cfbeef162151f2ad55b65ed48.gif) (#3658) · also: Weirdcore
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_xePTaHm/b4235e985193d81c286a07f38a9da86b.gif) (#5747) · also: Shallow Focus
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_2M0IePv/1f5e9dfdacd819853bf10c92c026147f.gif) (#4761)
+- Wallace & Gromit: A Grand Day Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/b288a4f665f5e8247de6276a90fb19c7/85625fb9b5b8f1cfa077390438e2c5da.gif) (#5896) · also: Anthropo · feeling: Annoyance
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_pQPhEYc/f07f58886449a6e89dd5105a16f1f7b0.gif) (#5751)
+- Community S2E11 (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/tumblr_5b784e4a1c6832ac9dc517582db08326_f744c206_540/6827acf15ab4c95bc9e99eb960bd73f6.gif) (#3654)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_gXZAINL/d1a4d689f564184b030a037211f180e7.gif) (#5744) · also: Scale Shift
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_HFb5rAd/95cdf028fe43fe203e1839b28bc7be31.gif) (#4764)
+- Honey, I Shrunk the Kids — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/tumblr_f18d31f11c579718002a01c15cd2304a_a29ab4c1_540/eb79700612c98bded0bfe5a9e041f47a.gif) (#3415) · also: Ground Level, Scale Shift
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_NKEAP3n/d9f716ee1b896aa522f2325d78ae9f6b.gif) (#5750)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_J6VNrMy/1aeacbb8577f63c7c015e077d9896a51.gif) (#5749) · also: Mixed Media
+- Nike - Nothing Beats a Londoner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/nike___nothing_beats_a_londoner___1080p_a1rLTq6/a3dedff1c21c4aa1b56f2636d7216963.gif) (#2060) · also: Transformation
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_ZBMIPiS/d12172962ba0fb6a13b44824c04b8c60.gif) (#4252)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_jDqfakA/7947f0492adae54656bb3ab6f9cab462.gif) (#5753) · also: Shallow Focus
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_dbNSsAH/dd0d9009fc9d4a37087edbb40a089d6a.gif) (#4753)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_oiMILny/98205ce28dae362dd1c94604be6d7ca1.gif) (#5756) · also: Diorama, Fixed Cam, Scale Shift
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_7KbrLyI/2f07d9e48144c0d34dcbffeb53ebb069.gif) (#4754)
+- Wallace & Gromit: A Grand Day Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/aba9d647ee252592b105de05c2966db6/54db2b7aa9eaa614ac0ce9d09bf1bca6.gif) (#5895) · also: Anthropo · feeling: Annoyance
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_FF7QcIx/12c03fe2a6d07f926abdba452f748c6a.gif) (#4254)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_kSiUUxi/721eda388fa768d73496f6217cc411f8.gif) (#5752) · also: Mixed Media
+- The Animator 2 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/The_Animator_2_a_Stop_Motion_animation_1/a5ab7dd53a6c47b959b2ecfb24c1a3c1.gif) (#3657) · also: Infinite Loop, Weirdcore
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_hyzOuAY/25c336f30bf4dcf0cb596a50ffe803e0.gif) (#4758) · also: Tilt
+- Chinese Man - Too Late feat. Stogie T, KT Gorique & FP — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Chinese_Man_-_Too_Late_feat._Stogie_T_KT_Gorique__FP_Official_Music_Vide_NP6dduy/97426be27823577c492ff1ab7443d072.gif) (#4755)
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_y40IayK/c1f63c3a971e56dc6e09de1422d3e9ea.gif) (#4255) · also: Weirdcore
+- Ashley Gum GIF — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/giphy_14/81d412e7ce13876b411f9c768dbafaa4.gif) (#3639)
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_ENTH3li/04d09688a6b16f2f104bc677fb409607.gif) (#5748) · also: Focal shift, Shallow Focus
+- Tierra Whack - SHOWER SONG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/Tierra_Whack_-_SHOWER_SONG_Official_Music_Video_BGyP03D/d8e8a4749e8fcbdeb0c74fcf42032bbe.gif) (#3628)
+
+### Pixilation (33)
+
+Pixilation is a stop motion technique in which live actors are used as a frame-by-frame subject in an animated film, by repeatedly posing while one or more frame is taken and changing pose slightly before the next frame or frames. The actor becomes a kind of living stop-motion puppet.
+
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/The_Electric_Hotel_1908_Silent_Film_Segundo_de_Chomon_Tbi3V4o/f99d0c84e79dda4487d305525c99db2f.gif) (#4288) · also: Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_AcYaH2N/ecbd88825f0bf513580ed05ed2219468.gif) (#4245)
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_HfUbUxv/be246c80f1d2dedcc699bf2de553914d.gif) (#4251)
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_KGvDWAK/86a749a4d1c04636da43a15e87d7fe33.gif) (#6469) · also: Dolly Zoom, Fast Motion
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_UAZ9lx4/ca4de22e0a133ec44786255b8f94d8bb.gif) (#3647) · also: Falling, Overhead
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_Iu5lgEm/6071c3ab385c19a3daa49ca1c3348b73.gif) (#6470) · also: Step-print
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_nbJmkse/bac6aa02d54015d4af8b4de60f42dd7e.gif) (#3648) · also: Levitation, Overhead, Underwater
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_PxBWBNa/f0f3e8405229f6833cf17c7eb3008936.gif) (#3645) · also: Overhead
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_F6c1Feb/903bd2776f489760248865d13288ffdf.gif) (#6471) · also: Tracking
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1/63650be8ffcc72347790dfc7ccb8f69e.gif) (#3640) · also: Overhead
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_6FjhivH/03be7e2f0356288647e42566a52bbfe9.gif) (#4273)
+- Bellroy Recycled Collection — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-17-202323-21-00/4d89019c48e559284e837614a201b23a.gif) (#4281)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_zmXPRWb/f757863737c49004f56ccb5beb857d84.gif) (#3641) · also: Overhead
+- Oblé Reed - WESTON. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/14/Oble_Reed_-_WESTON._Official_Music_Video_gJNqCnB/47d85eb4e36ee5c33d11219d23039b19.gif) (#6126) · also: Locked-On, Pixel Art
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_EN35LkQ/44259e1b43085f8d447fc822a13a9db9.gif) (#6489)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_PDfAmfN/77fcea0462bba4751e78782ac6fe799d.gif) (#3644) · also: Overhead
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_JgDicyQ/640d636b1e57effc0a051d6ed598536e.gif) (#6486) · also: Wigglegram
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_HH4b73i/41a5c61433ef3485f046e6a54c82deeb.gif) (#4244) · also: Close-Up
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/The_Electric_Hotel_1908_Silent_Film_Segundo_de_Chomon_RdmenqY/e67e386e2fa717009b89a1ad4572c6a9.gif) (#4291) · also: Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_9BMsknE/36495d39567664e7f292aeae73c2c2bb.gif) (#4247)
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_f5KODA1/5469b3032d4422b51650f6d54ec535f3.gif) (#4274)
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_85LLIqB/c54dcd9b1e726b1c70cedd2ba057090b.gif) (#6488) · also: Wandering
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_DYqnRKw/ce9fbe7d0cfaf4dd87b983c595267a5d.gif) (#3642) · also: Overhead
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_Ib7E2sW/4b0b6e938bb24b9f3920e95d2be849c6.gif) (#6490) · also: Dolly
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_IMyYmnc/1bea80b4d3ffcccec3955322ea8c822a.gif) (#3643) · also: Overhead
+- Bellroy Recycled Collection — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Apr-17-202323-20-32/263f3037f26983f2c514e1933c6e1fdc.gif) (#4282)
+- Her Morning Elegance — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/08/her_morning_elegance__oren_lavie_480p_1_TEMl6JO/ee9558fc1b0d7ce3f9b5930c11e87830.gif) (#3646) · also: Overhead
+- ScHoolboy Q - Floating — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_v4FoEKk/8bb9fffc928718e09e8d16d32c493dfd.gif) (#6493) · also: Fast Motion, Tracking
+- The Electric Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/1909_electric_hotel_007/538a79b06320f7ca224acf7e21531914.gif) (#4286) · also: Feedback, Vintage
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_sjc3Fyq/4d46ef905029a176d84c1865c790f7b8.gif) (#4249)
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_QLfL4eP/9dd599fbadbdf0f567712f06568dd545.gif) (#4263) · also: Fisheye
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_uO6aOEQ/5e26d04da3920309b07c97442c028c0e.gif) (#4276)
+- Peter Gabriel - Sledgehammer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Peter_Gabriel_-_Sledgehammer_HD_version_EccNXn0/13859e69e430ee05fed9c2f7da6b90bb.gif) (#4248)

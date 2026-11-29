@@ -1,0 +1,281 @@
+{
+  "schema": "ugc-engine-flow-v5",
+  "date": "2026-11-01",
+  "status": "saved_by_user_as_current_ugc_engine",
+  "production_unit": {
+    "source_target_seconds": 30,
+    "source_actual_seconds": 30.08,
+    "primary_story_target_seconds": 24,
+    "alternate_hook_count": 2,
+    "final_count": 3,
+    "final_durations": [
+      22.625,
+      19.583333333333332,
+      19.666666666666668
+    ],
+    "capacity_claim": "Observed in this test; not a guaranteed model maximum or yield.",
+    "pre_outro_story_durations": [
+      24,
+      20.958333333333332,
+      21.041666666666668
+    ],
+    "logo_animation_seconds": 2
+  },
+  "script_modules": {
+    "primary_opening": "Ugh, I hate thinking about dinner. You can build a dinner app on Base44.",
+    "alternate_openings": [
+      "Let's build a dinner app on Base44.",
+      "Build around your ingredients with Base44."
+    ],
+    "shared_body": "Tell it you want dinner ideas using what's already in your fridge. Chickpeas, tomatoes and lemon juice? Okay, yum. Go build your own dinner app on Base44.",
+    "onscreen_first_prompt": "Build a cooking app that suggests dinner ideas using what\u2019s already in my fridge.",
+    "engineering_build_brief": "work/test02-paired/demo/original-build-message.txt",
+    "authorship": "No invented personal build/use history for the fictional presenter."
+  },
+  "generation": {
+    "route": "BaseStudio MCP-directed UGC factory UI",
+    "preset": "Selfie",
+    "model_observed": "seedance_2_5",
+    "settings": {
+      "seconds": 30,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "generate_audio": true,
+      "seed": 1729,
+      "emotion": "Auto",
+      "language": "English"
+    },
+    "text_fields": [
+      "scene",
+      "action",
+      "dialogue"
+    ],
+    "attached_visuals": [
+      "actual_app_static_screenshot"
+    ],
+    "forbidden_visual_inputs": [
+      "character_photo",
+      "location_photo",
+      "bible_photo",
+      "prior_presenter_frame"
+    ],
+    "reference_video_count": 0,
+    "voice_file_count": 0,
+    "voice_backend_requested": "ElevenLabs v4",
+    "voice_backend_verified": false,
+    "one_submission_only": true,
+    "historical_quote": 41.6,
+    "historical_cap": 45,
+    "exact_job_charge_verified": false,
+    "future_capabilities_and_quote": "Inspect current provider controls before a future execution."
+  },
+  "asset_roles": {
+    "seedance": "person, scene, natural delivery and native device action",
+    "promptcapture": "fresh first-time demo prompt typed in local recreated UI",
+    "actual_app_recordings": "exact product behavior in full-screen cutaways",
+    "artlist": "Story-fitting catalog music and action-specific SFX for local sound finishing",
+    "finishing": "Geist speech captions and actual referenced Base44 outro, locally applied after hook assembly."
+  },
+  "assembly": {
+    "main": "primary opening + shared body; picture cuts during final CTA to original logo while voice continues",
+    "alternate": "alternate opening + same shared body and CTA-over-logo ending",
+    "never_append_original_hook_to_alternate": true,
+    "main_prompt_seconds": 6,
+    "alternate_prompt_seconds": [
+      2.9583333333333335,
+      3.0416666666666665
+    ],
+    "timing_policy": "Alternates cut directly to prompt; their opening lengths determine prompt time.",
+    "shared_body_seconds": 16.625,
+    "body_pixel_identical": false,
+    "body_audio": "Native CTA preserved through the picture cut; later eating tail omitted; music continues and ends after CTA.",
+    "body_pixel_identical_note": "Decoded identity was verified on the pre-caption variants. Captioned versions share the same source frames/cue timing but are re-encoded."
+  },
+  "stages": [
+    {
+      "id": "brief",
+      "depends_on": [],
+      "output": "brief"
+    },
+    {
+      "id": "app_proof",
+      "depends_on": [
+        "brief"
+      ],
+      "output": "verified_actions_and_source_assets"
+    },
+    {
+      "id": "story",
+      "depends_on": [
+        "app_proof"
+      ],
+      "output": "modular_story_and_three_openings"
+    },
+    {
+      "id": "direction",
+      "depends_on": [
+        "story"
+      ],
+      "output": "one_camera_performance_continuity_plan"
+    },
+    {
+      "id": "assets",
+      "depends_on": [
+        "app_proof",
+        "story",
+        "direction"
+      ],
+      "output": "static_app_image_promptcapture_walkthrough"
+    },
+    {
+      "id": "preflight",
+      "depends_on": [
+        "assets"
+      ],
+      "output": "prepared_payload_and_applicable_authorization"
+    },
+    {
+      "id": "generation",
+      "depends_on": [
+        "preflight"
+      ],
+      "output": "immutable_raw_render"
+    },
+    {
+      "id": "assembly",
+      "depends_on": [
+        "generation",
+        "assets"
+      ],
+      "output": "master_and_reusable_body"
+    },
+    {
+      "id": "sound",
+      "depends_on": [
+        "assembly",
+        "story"
+      ],
+      "output": "selected_catalog_assets_cue_sheet_and_dialogue_led_mix"
+    },
+    {
+      "id": "variants",
+      "depends_on": [
+        "assembly",
+        "sound"
+      ],
+      "output": "three_standalone_ads"
+    },
+    {
+      "id": "captions_outro",
+      "depends_on": [
+        "variants",
+        "sound"
+      ],
+      "output": "Geist_caption_cues_SRT_reference_outro_and_finished_ads"
+    },
+    {
+      "id": "qa_delivery",
+      "depends_on": [
+        "captions_outro"
+      ],
+      "output": "checked_files_review_and_zip"
+    }
+  ],
+  "remaining_gaps": [
+    "Real full-screen app recordings not inserted into Test16 outputs",
+    "Full audible performance and lip-sync review not independently certified",
+    "Underlying ElevenLabs v4 engine not exposed",
+    "First main Base44 ends around5.14s by ASR"
+  ],
+  "repair_routing": {
+    "prompt_text_or_timing": "local PromptCapture rerender",
+    "wrong_hook_join": "local edit ranges",
+    "incorrect_product_response": "real app/capture stage",
+    "unusable_acting_or_generated_words": "direction/generation within applicable new authorization",
+    "codec_or_decode": "local export",
+    "music_fit_or_sfx_or_mix": "Artlist selection/local sound finishing; no automatic performance rerender",
+    "caption_or_outro": "Local caption timing/placement or source-trim finishing; no new performance generation."
+  },
+  "source_artifacts": [
+    "Test-16-run.json",
+    "Test-16B-edit-manifest.json",
+    "Test-16-PromptCapture-v2.take.json",
+    "Test-16-variants/variants-manifest.json",
+    "Test-16-variants/alternate-corrections-v2.json",
+    "ugc-current-story/master.md",
+    "ugc-artlist-sound-step.md",
+    "ugc-captions-outro-step.md",
+    "Test-16-Captioned/finishing-manifest.json",
+    "Test-16-Beddall/sound-manifest.json",
+    "Test-16-Lcut/finishing-manifest.json"
+  ],
+  "audit_actions": {
+    "new_generation_submissions": 0,
+    "new_provider_credit_spend": 0,
+    "installed_skills_modified": true
+  },
+  "sound": {
+    "provider": "Connected Artlist MCP catalog",
+    "position": "After picture/product assembly; before final variant exports and playback QA",
+    "music": "Story-fitting instrumental melody, mood, pace and instrumentation; audition under actual dialogue",
+    "sfx": "Only relevant visible actions and materials; preserve useful native audio",
+    "handoff": "Selected production files, exact sources/versions, cue sheet, mixed body and conformed variant intros",
+    "download_policy": "Only selected assets for authorized project placement; do not download for comparison",
+    "search_verified": true,
+    "auditioned": false,
+    "downloaded": true,
+    "mixed_into_test16": true,
+    "reference": "ugc-artlist-sound-step.md",
+    "artist_restriction": "Steven Beddall only for now",
+    "current_track": "Loosen Up"
+  },
+  "captions_outro": {
+    "reference": "ugc-captions-outro-step.md",
+    "font": "Geist Medium",
+    "outro_url": "https://www.instagram.com/p/Deo54hJIrgv/",
+    "outro_source_frames": [
+      675,
+      723
+    ],
+    "fps": "24/1",
+    "duration_seconds": 2,
+    "applied_to_all_three": true,
+    "ending": "L-cut during final CTA; native voice continues over the original logo",
+    "default_for_every_ugc_version": true,
+    "main_logo_start_seconds": 20.625,
+    "source_reference": "Test-16-Centered-captions/finishing-manifest.json",
+    "caption_layout": {
+      "font": "Geist Medium",
+      "alignment": "visible glyph block centered horizontally and vertically inside dark box",
+      "inner_padding_at_720p": 20,
+      "line_gap_at_720p": 12,
+      "minimum_frame_margin_at_720p": 40,
+      "scale_with_resolution": true
+    }
+  },
+  "saved_date": "2026-11-01",
+  "acceptance_scope": "Workflow saved; historical per-file QA limits remain and unseen new videos are not creatively approved.",
+  "example_only": true,
+  "new_run_defaults": {
+    "source_duration_seconds": 30,
+    "main_story_target_seconds": 24,
+    "alternate_hook_count": 2,
+    "hook_count": 3,
+    "final_count": 3,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "device_reveal": "after_prompt_build_cutaway",
+    "spoken_brand_deadline_seconds": 5,
+    "main_product_cut_seconds": 6,
+    "alternate_product_cut": "immediately_after_own_opening",
+    "presenter_age_range": [
+      26,
+      38
+    ],
+    "devices": [
+      "MacBook",
+      "iPhone 17"
+    ],
+    "extra_voice_file_count": 0
+  }
+}

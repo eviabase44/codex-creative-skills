@@ -20,7 +20,7 @@ Keep measured values separate from inferred values and manual estimates. Use mul
 
 ## Motion Study validation
 
-If a Motion Study skill and audited source study are installed or supplied, read their applicable source-specific guidance and later corrections. They are optional external resources, not included in this three-skill repository. Without them, use the measurement and validation procedure in this file and the portable workflow notes, and state that no external Motion Study audit was applied. A measured specification is not a validated renderer. Preserve the active brief over historical defaults.
+If a Motion Study skill and audited source study are installed or supplied, read their applicable source-specific guidance and later corrections. They are optional external resources, not included in this repository. Without them, use the measurement and validation procedure in this file and the portable workflow notes, and state that no external Motion Study audit was applied. A measured specification is not a validated renderer. Preserve the active brief over historical defaults.
 
 The user's approved Present Flow kit is now bundled with Copycatv3. For text reveals, phased titles, authored word offsets and elliptical collages, read [Present Flow](present-flow.md) during this validation step. Select a matching approved comp, retain exact controls/expressions and native clock semantics, and obtain evaluated motion evidence before porting to Codex. Its authored AEP behavior takes precedence over generic older summaries for that mechanism. Keep unrelated source-specific motion authoritative. The bridge excludes the broken title and flags incomplete extraction; neither package checks nor still previews certify motion fidelity.
 

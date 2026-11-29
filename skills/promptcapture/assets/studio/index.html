@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An editable prompt composer and deterministic typing-video studio. Works locally.">
+  <title>PromptCapture</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header class="studio-header chrome">
+    <div class="brand"><span class="brand-mark">p<span>_</span></span><div>PromptCapture <span class="edition">COMPOSER / 01</span></div></div>
+    <div class="header-actions"><span class="local-badge"><i></i> Local prototype</span><button id="importBtn" class="quiet">Import</button><button id="saveBtn" class="quiet">Save take</button><button id="cleanBtn" class="dark">Clean preview <span>↗</span></button></div>
+  </header>
+  <main class="workspace">
+    <section class="preview-column">
+      <div class="preview-heading chrome"><div><span class="eyebrow">YOUR CANVAS</span><h1 id="takeTitle">Pantry — first prompt</h1></div><div class="view-switch"><button id="referenceBtn" class="selected">Reference</button><button id="frameBtn">Video frame</button></div></div>
+      <div class="preview-well" id="previewWell">
+        <div id="sceneFit"><div id="scene">
+          <div id="composition">
+            <div class="brand-heading" id="brandHeading"><img id="base44Logo" src="base44-logo.svg" alt="Base44"></div>
+            <section class="composer" id="composer" aria-label="Prompt composer">
+              <div id="attachments" class="attachments" hidden></div>
+              <div class="prompt-line" id="promptLine"><span id="editablePrompt" role="textbox" aria-label="Prompt" aria-multiline="true" contenteditable="true" spellcheck="false"></span><span id="playbackText" hidden></span><span id="typingCaret" class="typing-caret" hidden></span><span id="ghostText" class="ghost"></span><kbd id="tabHint">Tab</kbd><span id="placeholder" class="placeholder" hidden></span></div>
+              <div class="composer-toolbar">
+                <button class="icon-button" id="attachBtn" title="Attach a local file" aria-label="Attach a local file" data-icon="plus"></button>
+                <div class="model-group"><button id="modelBtn" class="model-button" aria-haspopup="menu" aria-expanded="false"><span id="modelLogo"></span><span id="modelText">Astra 6</span></button><button id="reasoningBtn" class="reasoning-button" title="Reasoning effort" aria-label="Reasoning effort" aria-haspopup="menu" aria-expanded="false" data-icon="gauge"></button></div>
+                <button id="modeBtn" class="mode-button" aria-haspopup="menu" aria-expanded="false"><span id="modeText">Build</span><span data-icon="chevron"></span></button>
+                <div class="toolbar-spacer"></div>
+                <button class="icon-button" id="moreBtn" title="More options" aria-label="More options" aria-haspopup="menu" aria-expanded="false" data-icon="more"></button>
+                <button class="icon-button" id="micBtn" title="Preview dictation (simulated)" aria-label="Preview dictation (simulated)" data-icon="mic"></button>
+                <button class="send-button" id="sendBtn" title="Submit demo prompt" aria-label="Submit demo prompt" data-icon="send"></button>
+              </div>
+              <div class="composer-menu" id="composerMenu" role="menu" hidden></div>
+            </section>
+          </div>
+        </div></div>
+      </div>
+      <div class="transport chrome">
+        <div class="transport-top"><div class="transport-buttons"><button id="restartBtn" title="Restart" aria-label="Restart">↺</button><button id="playBtn" class="play-button"><span>▶</span> Play take</button><button id="stillBtn" title="Return to editable still">Edit still</button></div><span class="timecode" id="timecode">00:00.00 / 00:00.00</span></div>
+        <input id="scrubber" type="range" min="0" max="100" value="0" step="1" aria-label="Timeline position">
+        <div class="timeline-labels"><span id="phaseLabel">Ready to preview</span><span id="durationLabel">Deterministic timing · 30 fps</span></div>
+      </div>
+      <div class="preview-footer chrome"><span><i class="small-dot"></i><span id="saveStatus">Changes stay on this device</span></span><span>Click the composer to edit · <kbd>Tab</kbd> accepts a suggestion</span></div>
+      <div id="submission" class="submission chrome" hidden><div><span class="eyebrow">LOCAL SUBMISSION</span><strong id="submissionTitle"></strong><p id="submissionText"></p></div><button id="closeSubmission" aria-label="Close submission">×</button></div>
+    </section>
+    <aside class="inspector chrome">
+      <div class="inspector-top"><span class="eyebrow">TAKE SETTINGS</span><button id="resetBtn" class="text-button">Reset</button></div>
+      <nav class="tabs" aria-label="Settings"><button data-tab="content" class="active">Content</button><button data-tab="motion">Motion</button><button data-tab="style">Style</button></nav>
+      <section class="tab-panel" data-panel="content">
+        <details class="agent-input"><summary>Claude / Codex input <span>+</span></summary><p class="help">Paste a prompt or an agent JSON handoff. Your agent authors the text; PromptCapture renders it.</p><textarea id="agentInput" rows="6" placeholder='{"source":"claude","prompt":"Build a recipe app.","model":"Claude Sonnet","video":{"aspectRatio":"9:16","durationSeconds":8}}'></textarea><button id="applyAgentInput" class="wide-button">Apply agent input</button><p id="agentInputStatus" class="help"></p></details><label>Take name<input data-field="title" type="text"></label>
+        <label>Prompt <span class="field-note" id="charCount"></span><textarea data-field="prompt" rows="4"></textarea></label>
+        <label>Inline suggestion<textarea data-field="suggestion" rows="3"></textarea></label>
+        <div class="field-row"><label>Model label<input data-field="model" type="text"></label><label>Mode label<input data-field="mode" type="text"></label></div>
+        <label>Model icon<select data-field="logo"><option value="auto">Auto · match model</option><option value="openai">OpenAI knot</option><option value="claude">Claude</option><option value="spark">Spark</option><option value="monogram">Model initial</option><option value="none">None</option><option value="custom">Custom image</option></select></label>
+        <button id="logoUploadBtn" class="wide-button" hidden>Upload PNG / JPG / WebP</button>
+        <details><summary>Labels & menus <span>+</span></summary><label>Placeholder<input data-field="placeholder" type="text"></label><label>Suggestion shortcut label<input data-field="tabLabel" type="text"></label><label>Models <span class="field-note">one per line</span><textarea data-field="models" data-list rows="3"></textarea></label><label>Modes <span class="field-note">one per line</span><textarea data-field="modes" data-list rows="3"></textarea></label><label>Reasoning options<textarea data-field="reasoningOptions" data-list rows="3"></textarea></label><label>Selected reasoning<input data-field="reasoning" type="text"></label></details>
+        <details><summary>Visible controls <span>+</span></summary><div id="visibilityFields"></div></details>
+      </section>
+      <section class="tab-panel" data-panel="motion" hidden>
+        <div class="info-box">The same timeline powers preview and MP4 export. Scrub to any frame.</div>
+        <div class="sound-settings"><span class="eyebrow">TYPING SOUND</span><label class="toggle"><input data-field="audio.enabled" type="checkbox"><span>Enable typing sounds</span></label><div class="field-row"><label>Sound style<select data-field="audio.style"><option value="soft">Soft keys</option><option value="laptop">Laptop</option><option value="mechanical">Mechanical</option></select></label><label>Volume (0–1)<input data-field="audio.volume" type="number" min="0" max="1" step="0.05"></label></div><label class="toggle"><input data-field="audio.actions" type="checkbox"><span>Tab & submit clicks</span></label><button id="previewSound" class="wide-button">Preview sound</button><p class="help">Included in playback and exported videos. Scrubbing stays silent.</p></div>
+        <div class="field-row"><label>Characters / sec<input data-field="timing.cps" type="number" min="1" max="120"></label><label>Variation (0–0.9)<input data-field="timing.variation" type="number" min="0" max="0.9" step="0.05"></label></div>
+        <div class="field-row"><label>Opening hold, ms<input data-field="timing.startDelay" type="number" min="0" step="100"></label><label>Ending hold, ms<input data-field="timing.endHold" type="number" min="0" step="100"></label></div>
+        <div class="field-row"><label>Punctuation, ms<input data-field="timing.punctuationPause" type="number" min="0" step="50"></label><label>Suggestion delay, ms<input data-field="timing.suggestionDelay" type="number" min="0" step="50"></label></div>
+        <label class="toggle"><input data-field="timing.caret" type="checkbox"><span>Show blinking caret</span></label>
+        <label class="toggle"><input data-field="timing.acceptSuggestion" type="checkbox"><span>Accept suggestion at the end</span></label>
+        <label>Wait before accepting, ms<input data-field="timing.acceptDelay" type="number" min="0" step="100"></label>
+        <label class="toggle"><input data-field="timing.submit" type="checkbox"><span>Animate submit</span></label>
+        <div class="field-row"><label>Submit delay, ms<input data-field="timing.submitDelay" type="number" min="0" step="100"></label><label>Timing seed<input data-field="timing.seed" type="number" min="0"></label></div>
+        <details><summary>Scripted sequence <span>+</span></summary><p class="help">Optional JSON actions replace the simple typing sequence. Supports type, pause, delete, model, mode, reasoning, suggestion, accept, clear and submit.</p><textarea id="stepsEditor" rows="12" spellcheck="false" placeholder='[{"type":"type","text":"Build a cooking app.","duration":2500}]'></textarea><button id="applySteps" class="wide-button">Apply sequence</button><button id="clearSteps" class="text-button">Use simple sequence</button><p id="stepsStatus" class="help"></p></details>
+      </section>
+      <section class="tab-panel" data-panel="style" hidden>
+        <label>Typeface<select data-field="font"><option value="Arial">Arial · reference match</option><option value="Inter">Inter</option><option value="Studio">Geist</option><option value="Georgia">Georgia</option></select></label>
+        <div class="field-row"><label>Background<input data-field="appearance.background" type="color"></label><label>Card surface<input data-field="appearance.surface" type="color"></label></div>
+        <div class="field-row"><label>Text<input data-field="appearance.text" type="color"></label><label>Suggestion<input data-field="appearance.muted" type="color"></label></div>
+        <div class="field-row"><label>Border<input data-field="appearance.border" type="color"></label><label>Send button<input data-field="appearance.accent" type="color"></label></div>
+        <div class="field-row"><label>Prompt size<input data-field="appearance.fontSize" type="number" min="12" max="60"></label><label>Corner radius<input data-field="appearance.radius" type="number" min="0" max="60"></label></div>
+        <div class="field-row"><label>Base44 logo width<input data-field="branding.width" type="number" min="60" max="400"></label><label>Control type size<input data-field="appearance.buttonSize" type="number" min="16" max="44"></label></div>
+        <div class="field-row"><label>Card width<input data-field="appearance.cardWidth" type="number" min="320" max="2000"></label><label>Minimum height<input data-field="appearance.cardMinHeight" type="number" min="150" max="1800"></label></div>
+        <div class="field-row"><label>Card left<input data-field="appearance.cardX" type="number" min="0"></label><label>Card top<input data-field="appearance.cardY" type="number" min="0"></label></div>
+        <label>Inner padding<input data-field="appearance.padding" type="number" min="8" max="90"></label><label class="toggle"><input data-field="appearance.shadow" type="checkbox"><span>Soft card shadow</span></label>
+        <details><summary>Canvas & placement <span>+</span></summary><div class="field-row"><label>Canvas width<input data-field="canvas.width" type="number" min="240" max="3840"></label><label>Canvas height<input data-field="canvas.height" type="number" min="240" max="3840"></label></div><label>Composition scale<input data-field="canvas.scale" type="number" min="0.25" max="2" step="0.05"></label><label>Layout<select data-field="canvas.layout"><option value="responsive">Responsive · reflow for video</option><option value="reference">Reference · preserve proportions</option></select></label><div class="preset-row"><button data-preset="reference">Reference</button><button data-preset="landscape">16:9</button><button data-preset="portrait">9:16</button><button data-preset="square">1:1</button></div></details>
+      </section>
+      <div class="export-panel"><div class="export-title"><span class="eyebrow">RENDER</span><span class="small-label">H.264 · MP4</span></div><div class="export-grid"><label>Width<input data-field="export.width" type="number" min="240" max="3840" step="2"></label><label>Height<input data-field="export.height" type="number" min="240" max="3840" step="2"></label><label>FPS<select data-field="export.fps" data-number><option>24</option><option>25</option><option>30</option><option>60</option></select></label></div><button id="exportBtn" class="export-button">Export video <span>↓</span></button><p id="exportStatus">Local rendering · no upload required</p><div id="offlineHelp" class="help" hidden>To export MP4, launch the included studio server:<code>node scripts/serve.mjs</code>Or save this take and use the skill’s renderer.</div></div>
+    </aside>
+  </main>
+  <button id="exitClean" hidden>← Back to studio</button><div id="toast" role="status" hidden></div>
+  <input id="importFile" type="file" accept="application/json,.json" hidden><input id="attachmentFile" type="file" multiple hidden><input id="logoFile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+  <script src="engine.js"></script><script src="intake.js"></script><script src="sound.js"></script><script src="studio.js"></script>
+</body>
+</html>

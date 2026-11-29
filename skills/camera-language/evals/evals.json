@@ -1,0 +1,59 @@
+{
+  "skill_name": "camera-language",
+  "evals": [
+    {
+      "id": 0,
+      "name": "coffee-shop-veo-vertical",
+      "prompt": "a guy walks into a coffee shop, orders, sits by the window and looks out sadly. write me the prompts for veo, vertical for reels",
+      "expected_output": "A continuity bible, a shot list table with size/angle/move/lens/duration per shot, and one copy-paste prompt block per shot phrased for Veo in 9:16, with consistent character description, light direction, and screen direction across shots.",
+      "files": [],
+      "assertions": [
+        "Output contains a continuity/style block defined once and applied across all shots (character description, light source and side, lens family, aspect ratio, line of action)",
+        "Output breaks the scene into at least 4 distinct shots, each with an explicit standard shot size (e.g. WS, MS, MCU, CU, INS)",
+        "Every shot specifies a camera angle or height, a single camera movement (or 'static'), and a lens or focal length",
+        "Screen direction or line-of-action side is stated and consistent across shots (e.g. travel left-to-right, camera on one side of the axis)",
+        "The character's physical description is repeated verbatim or near-verbatim in every shot prompt",
+        "Light source direction and time of day are restated in every shot prompt and do not change between shots",
+        "Prompts are phrased for Veo (9:16, prose sentences, 'camera does not cut' or equivalent, kill list / negatives such as no text or subtitles)",
+        "Shot sizes progress meaningfully (wide to establish, tighter for the sad beat, a close-up on the 'looks out sadly' moment)",
+        "Each shot has a stated duration"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "plumber-invoice-app-kling",
+      "prompt": "need a 20 second vertical video for kling: a plumber in his van between jobs uses our invoicing app on his phone to send an invoice, then gets a 'paid' notification and grins. give me the shot prompts",
+      "expected_output": "A continuity bible, a shot list with roughly 4-6 shots summing to ~20s, per-shot prompts for Kling (moderate length, subject-first, camera terms Kling follows, negative prompt list), with consistent van interior light, phone screen state, wardrobe, and eyeline toward the phone.",
+      "files": [],
+      "assertions": [
+        "Output contains a continuity/style block defined once and applied across all shots (character description, light source and side, lens family, aspect ratio, line of action)",
+        "Shot durations are stated and sum to approximately 20 seconds (18-22s)",
+        "Every shot specifies a standard shot size, an angle or height, a single camera movement (or 'static'), and a lens or depth-of-field description",
+        "There is at least one insert or over-the-shoulder shot of the phone screen, with the on-screen state described (invoice being sent, then 'paid' notification)",
+        "The plumber's eyeline direction toward the phone and the phone's position in frame are consistent across shots",
+        "The character's wardrobe and physical description are repeated in every shot prompt",
+        "Prompts use Kling-friendly camera vocabulary (push in, pull out, static shot, tracking shot, tilt) and provide a negative prompt list",
+        "Light source (van window, phone screen glow) direction is stated and consistent across shots",
+        "The grin/reaction beat is given a close-up or medium close-up and the emotion is described as behavior, not as an adjective like 'happy'"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "review-diner-shots-for-continuity",
+      "prompt": "can you review these shot prompts for continuity problems before i render them?\n\nShot 1: Wide shot, two friends Dana and Leo sit across from each other at a diner booth, Dana on the left, Leo on the right, window behind Leo, morning sun through the window. Camera static, 35mm.\n\nShot 2: Close up on Dana, 24mm, she looks frame-left at Leo, warm sun on the right side of her face. Camera pushes in then pans down to the coffee.\n\nShot 3: Close up on Leo, 135mm, he looks frame-left, sun on the left side of his face, golden evening light.\n\nShot 4: Medium shot, Dana stands and walks out of frame to the left.\n\nShot 5: Wide exterior, handheld, Dana comes out of the diner door walking to the right.",
+      "expected_output": "A structured review naming each continuity violation (eyeline direction wrong for Dana, both characters looking the same way, lens mismatch 24mm vs 135mm on paired close-ups, two camera moves in one shot, light side/time of day inconsistency, screen direction flip between shots 4 and 5, handheld introduced in a static sequence), what the viewer will perceive, and a concrete fix per issue.",
+      "files": [],
+      "assertions": [
+        "Identifies that Dana looking frame-left in shot 2 contradicts her being on the left of the two-shot with Leo on the right (she should look frame-right), i.e. an eyeline / 180-degree problem",
+        "Identifies that Dana and Leo both looking frame-left in shots 2 and 3 breaks the eyeline match (they should look opposite directions)",
+        "Identifies the lens mismatch between the paired close-ups (24mm vs 135mm) and recommends matching lenses",
+        "Identifies that shot 2 contains two camera moves (push in then pan) and recommends a single move",
+        "Identifies the time-of-day / light inconsistency (morning sun vs golden evening light) and/or light side inconsistency with the window behind Leo",
+        "Identifies the screen-direction flip between shot 4 (exits left) and shot 5 (walks right) and gives a fix (exit right, or add a neutral shot)",
+        "Identifies that handheld in shot 5 breaks the static camera grammar established in shots 1-4",
+        "For each issue, states the fix concretely (which shot to change and how), not just the rule",
+        "Output is organized per issue or per shot pair rather than as a single paragraph"
+      ]
+    }
+  ]
+}

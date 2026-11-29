@@ -1,0 +1,6 @@
+interface:
+  display_name: "Copycat"
+  short_description: "Replace reference frames while preserving their style"
+  default_prompt: "Use $copycat to export and edit this reference animation frame by frame with my content, preserving its layout, textures, material details, and timing."
+policy:
+  allow_implicit_invocation: true

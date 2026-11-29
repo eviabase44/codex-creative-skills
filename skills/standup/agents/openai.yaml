@@ -1,0 +1,4 @@
+interface:
+  display_name: "Standup"
+  short_description: "Write and direct original stand-up comedy spots"
+  default_prompt: "Use $standup to create an original 30-second comedy spot with a timed script, performance direction, camera plan, stage look, sound brief, and generation prompts."

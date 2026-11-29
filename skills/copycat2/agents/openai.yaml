@@ -1,0 +1,6 @@
+interface:
+  display_name: "Copycat2"
+  short_description: "Reference-faithful motion with tested production checks"
+  default_prompt: "Use $copycat2 to replace this reference animation's content while preserving its design and motion, proving difficult shots before full production and verifying fidelity before delivery."
+policy:
+  allow_implicit_invocation: true

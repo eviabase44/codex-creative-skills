@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "profiles": [
+    {
+      "id": "base44-broad-builder-brand",
+      "scope": {
+        "audience": "Prospective Base44 builders with a personal or business app idea",
+        "promise": "Turn your own description or existing idea into an app",
+        "genre": "Broad Base44 brand film; short YouTube opening",
+        "source": "https://www.youtube.com/watch?v=GLEJ1O7TzSE"
+      },
+      "approved_examples": [
+        {
+          "id": "user-2026-10-23-01",
+          "copy": "Turn your own words into a working app with Base44.",
+          "approval": "User explicitly selected option 1 when asked which hooks were good.",
+          "approved_at": "2026-10-23"
+        },
+        {
+          "id": "user-2026-10-23-02",
+          "copy": "Build the app you keep describing. Start with Base44.",
+          "approval": "User explicitly selected option 2 when asked which hooks were good.",
+          "approved_at": "2026-10-23"
+        }
+      ],
+      "user_feedback": "The user said only 2–3 of the ten were good, requested stricter hands-off curation and then selected 1 and 2. No individual reasons were provided.",
+      "assistant_inferences": [
+        "For this profile, direct app-building copy connected to the viewer's own words or intention is a useful anchor.",
+        "The accepted lines communicate their value without an accompanying visual rationale."
+      ],
+      "limitations": "Two approved examples, one brief. Other options were not selected; no claim is made that the user rejects their families in all contexts. No measured performance evidence.",
+      "later_rule_notice": "Historical approvals. Use the latest October 26 branded-models profile for the current task; historical wording is not a general length exception."
+    },
+    {
+      "id": "base44-presenter-action-intent-2026-10-26",
+      "scope": {
+        "audience": "Prospective builders with a personal or business app, website or tool idea",
+        "promise": "A person announces an obvious, concrete build intent that the following demonstration begins to fulfill.",
+        "genre": "Creator/presenter direct-to-camera opening line",
+        "source": "Direct user rulings in Codex chat 01a1746d-9eb9-7271-845f-8db11f886bc0 on 2026-10-26"
+      },
+      "approved_examples": [
+        {
+          "id": "user-2026-10-26-01",
+          "original_number": 1,
+          "copy": "I’m making AI build my entire app.",
+          "kind": "exact",
+          "approval": "Approved in the user’s final numbered ruling; wording preserved exactly.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-02",
+          "original_number": 2,
+          "copy": "I’m turning my idea into an app.",
+          "kind": "exact",
+          "approval": "Approved in the user’s final numbered ruling; wording preserved exactly.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-03",
+          "original_number": 3,
+          "copy": "I’m building this [build-type name] without writing any code.",
+          "kind": "template",
+          "placeholder": "build-type name",
+          "realization": "Replace the bracketed placeholder with the actual build-type name.",
+          "length_exception": true,
+          "approval": "Approved in the user’s final numbered ruling; wording preserved exactly.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-05",
+          "original_number": 5,
+          "copy": "I’m building an app/website/tool exactly how I want.",
+          "kind": "alternatives",
+          "approved_realizations": [
+            "I’m building an app exactly how I want.",
+            "I’m building a website exactly how I want.",
+            "I’m building a tool exactly how I want."
+          ],
+          "length_exception": true,
+          "approval": "Approved in the user’s final numbered ruling; wording preserved exactly.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-09",
+          "original_number": 9,
+          "copy": "I’m turning my lowkey hobby into an app.",
+          "kind": "exact",
+          "length_exception": true,
+          "approval": "Approved in the user’s final numbered ruling; wording preserved exactly.",
+          "approved_at": "2026-10-26"
+        }
+      ],
+      "rejected_examples": [
+        {
+          "id": "user-2026-10-26-04",
+          "original_number": 4,
+          "copy": "I’m building something I’ll actually use.",
+          "rejected_at": "2026-10-26",
+          "feedback": "not approved",
+          "reason_provided": false
+        },
+        {
+          "id": "user-2026-10-26-06",
+          "original_number": 6,
+          "copy": "I’m testing this idea before going further.",
+          "rejected_at": "2026-10-26",
+          "feedback": "not approved",
+          "reason_provided": false
+        },
+        {
+          "id": "user-2026-10-26-07",
+          "original_number": 7,
+          "copy": "I’m building around how I actually work.",
+          "rejected_at": "2026-10-26",
+          "feedback": "not approved",
+          "reason_provided": false
+        },
+        {
+          "id": "user-2026-10-26-08",
+          "original_number": 8,
+          "copy": "I’m building something other people can use.",
+          "rejected_at": "2026-10-26",
+          "feedback": "not approved",
+          "reason_provided": false
+        },
+        {
+          "id": "user-2026-10-26-10",
+          "original_number": 10,
+          "copy": "I’m building this without hiring a developer.",
+          "rejected_at": "2026-10-26",
+          "feedback": "not approved",
+          "reason_provided": false
+        }
+      ],
+      "user_feedback": "No questions. Ever. Action. Intent. Blunt and obvious. First line spoken to camera. New hooks max seven words; preserve the later approved longer wording.",
+      "limitations": "Creative approval only. No measured audience performance and no independent verification of product claims or completed personal results. Template slots must be resolved against the brief. No generation or publication authorized by these approvals.",
+      "status": "historical_brand_neutral_mode",
+      "rules": {
+        "required_platform_name": null,
+        "promoted_platform_names_excluded_from_hook": [
+          "Base44"
+        ]
+      },
+      "later_rule_notice": "Later same-day branded models supersede the brand-neutral and first-person-only restrictions. Earlier rejections remain taste evidence. Select this earlier mode only for a new explicit brand-neutral brief."
+    },
+    {
+      "id": "base44-branded-models-2026-10-26",
+      "status": "current_user_supplied_models",
+      "scope": {
+        "audience": "Prospective builders with an app, website or tool idea",
+        "promise": "Turn a stated idea or concrete build intention into the app or website shown next.",
+        "genre": "Short spoken opener, including first-person intent, direct imperative, declarative or Let’s build invitation",
+        "source": "Later direct user message in Codex chat 01a1746d-9eb9-7271-845f-8db11f886bc0 on 2026-10-26, supplying four models and asking for 100 more."
+      },
+      "rules": {
+        "required_platform_name": "Base44",
+        "promoted_platform_names_excluded_from_hook": []
+      },
+      "approved_examples": [
+        {
+          "id": "user-2026-10-26-branded-01",
+          "copy": "I’m turning my lowkey hobby into an app with Base44",
+          "kind": "exact",
+          "length_exception": true,
+          "approval": "User-supplied generation model, preserved from the later four-line message; not assistant or Base44-team approval.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-branded-02",
+          "copy": "Turn your ideas into apps with Base44",
+          "kind": "exact",
+          "approval": "User-supplied generation model, preserved from the later four-line message; not assistant or Base44-team approval.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-branded-03",
+          "copy": "Every idea deserves a/an website/app using Base44",
+          "kind": "alternatives",
+          "approved_realizations": [
+            "Every idea deserves a website using Base44",
+            "Every idea deserves an app using Base44"
+          ],
+          "approval": "User-supplied generation model, preserved from the later four-line message; not assistant or Base44-team approval.",
+          "approved_at": "2026-10-26"
+        },
+        {
+          "id": "user-2026-10-26-branded-04",
+          "copy": "Let's build a [something] with AI on Base44",
+          "kind": "template",
+          "placeholder": "something",
+          "realization": "Replace something with a concrete build type matching the brief, with the correct article.",
+          "length_exception": true,
+          "approved_realizations": [],
+          "approval": "User-supplied generation model, preserved from the later four-line message; not assistant or Base44-team approval.",
+          "approved_at": "2026-10-26",
+          "approved_templates": [
+            "Let's build a [something] with AI on Base44",
+            "Let's build an [something] with AI on Base44"
+          ]
+        }
+      ],
+      "user_feedback": "These four lines were supplied by the user as models for 100 more. They supersede the earlier brand-neutral and first-person-only rules. No questions and blunt action/intent persist.",
+      "limitations": "Models of wording, not approval of every derivative, proof of product capabilities, recorded customer experience or audience performance. New drafts keep the earlier seven-word ceiling. Longer supplied models are narrow exceptions."
+    }
+  ],
+  "standing_user_rules": {
+    "effective_at": "2026-10-26",
+    "source_thread_id": "01a1746d-9eb9-7271-845f-8db11f886bc0",
+    "source": "Direct user no-questions/action/intent rulings, followed by later four branded generation models in the same chat.",
+    "scope": "All Captain Hook hook copy; latest explicit brief controls branding mode and genre.",
+    "no_question_hooks": true,
+    "new_hook_max_words": 7,
+    "promoted_platform_names_excluded_from_hook": [],
+    "direction": [
+      "blunt and obvious",
+      "action",
+      "intent",
+      "concrete demand on the product"
+    ],
+    "presenter_form": "First spoken line to camera; first-person intent, imperative, declarative and Let’s build forms are allowed.",
+    "allowed_build_references": [
+      "app",
+      "website",
+      "tool",
+      "a concrete build-type name"
+    ],
+    "precedence": "Latest explicit user instructions override older guidance. Latest branded models override brand-neutral and first-person-only defaults. New drafts stay at seven words; exact longer supplied models and meaningful template realizations are narrow exceptions.",
+    "reference": "user-rulings.md",
+    "required_platform_name": "Base44",
+    "allowed_forms": [
+      "first_person_intent",
+      "imperative",
+      "declarative",
+      "lets_build"
+    ]
+  },
+  "current_profile_id": "base44-branded-models-2026-10-26"
+}

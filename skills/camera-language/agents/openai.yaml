@@ -1,0 +1,6 @@
+interface:
+  display_name: "Camera Language"
+  short_description: "Direct cinematic shots with consistent camera continuity"
+  default_prompt: "Use $camera-language to turn my video idea into a continuity bible, shot list, and camera-directed prompts."
+policy:
+  allow_implicit_invocation: true

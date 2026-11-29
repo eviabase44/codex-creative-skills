@@ -1,0 +1,15 @@
+{
+  "name": "promptcapture",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Editable prompt composer and deterministic typing video renderer with synchronized keyboard audio",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "render": "node scripts/render.mjs",
+    "capture": "node scripts/capture.mjs",
+    "standalone": "node scripts/build-standalone.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

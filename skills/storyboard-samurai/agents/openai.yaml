@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard Samurai"
+  short_description: "Unexpected prestige, complete cinematic previs"
+  default_prompt: "Use $storyboard-samurai to develop my story through pledge, turn, and an unexpected prestige, then deliver complete visual previs and video-model shot handoffs."

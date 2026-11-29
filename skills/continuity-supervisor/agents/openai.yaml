@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuity Supervisor"
+  short_description: "Keep characters, states, and cuts consistent"
+  default_prompt: "Use $continuity-supervisor to check my video shots for identity, wardrobe, prop, geography, and lighting continuity."

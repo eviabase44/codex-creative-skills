@@ -1,0 +1,4 @@
+interface:
+  display_name: "UGC Engine"
+  short_description: "One UGC story, three hooks, fully finished videos"
+  default_prompt: "Use $ugc-engine to create one complete story plus two alternate hooks in a single 30-second source reel, then finish all three videos with real app footage, music, centered Geist captions and a CTA-over-logo ending."

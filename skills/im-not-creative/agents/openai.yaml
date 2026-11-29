@@ -1,0 +1,4 @@
+interface:
+  display_name: "I’m Not Creative — STMG"
+  short_description: "Turn Bambi insights into three performance creatives"
+  default_prompt: "Use $im-not-creative to scan the web and loop through STMG on this Bambi insight and suggested action, then deliver three distinct performance creatives with hooks, executions, CTAs, source links, and test hypotheses."

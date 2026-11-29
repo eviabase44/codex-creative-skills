@@ -7,7 +7,9 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parent
-SKILLS = ('image-bible', 'image-copycat', 'copycatv3')
+SKILLS = tuple(sorted(path.name for path in (ROOT / 'skills').iterdir()
+                      if path.is_dir() and not path.is_symlink()
+                      and not path.name.startswith('.') and (path / 'SKILL.md').is_file()))
 
 
 def install(names, destination, dry_run=False):

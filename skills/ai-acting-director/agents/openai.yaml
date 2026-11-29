@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Acting Director"
+  short_description: "Direct believable performances in AI video"
+  default_prompt: "Use $ai-acting-director to turn this scene into believable performance direction for an AI-generated video."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Object Insertion"
+  short_description: "Place graphics and 3D objects into existing footage"
+  default_prompt: "Use $video-object-insertion to place my supplied graphic or 3D object into this video at the specified time and location, matching tracking, lighting, materials, depth, and occlusion."
+policy:
+  allow_implicit_invocation: true

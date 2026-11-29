@@ -1,0 +1,4 @@
+interface:
+  display_name: "Music Video Producer"
+  short_description: "Plan songs into coherent, timed video productions"
+  default_prompt: "Use $music-video-producer to turn my song and concept into a timed music video plan with coverage, prompts, and edit notes."

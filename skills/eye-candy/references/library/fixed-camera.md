@@ -1,0 +1,193 @@
+# Fixed Cam
+
+Source: https://eyecannndy.com/technique/fixed-camera · 179 GIFs · slug `fixed-camera`
+
+## Eyecandy description
+
+Akin to a camera being attached to an object. Unlike Object Focus, the background can change, but the object is constant.
+
+## Appears alongside
+
+Fast Motion (12), Close-Up (10), Jump cut (7), Two Shot (6), Central Framing (6), Object POV (5), Worms-Eye (5), Ground Level (4)
+
+## GIFs
+
+- Unknown T - Hocus Pocus Feat. Loyle Carner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Unknown_T_-_Hocus_Pocus_Feat._Loyle_Carner_Official_Video_LD7WQtS/e051d58bf7f0fca05321d5fdb7d756aa.gif) (#2314)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_GEBK9OM/49b5f25014dba8860a96f434e97c1eaf.gif) (#2809) · also: Close-Up, Object POV
+- Flybuys - Give a Flybuys — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Flybuys_Give_a_flybuys_66JZ4BC/9d09f0c4510f6c037989868f8a182a51.gif) (#2274)
+- KFC - Crunch Collective — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/8_3MDTJtT/d73718bb9a598303b325deb76c1ffa80.gif) (#1522) · also: Typography
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_7teDXiJ/884e9d53364c6dc6a7737fd51156e315.gif) (#2816)
+- Playstation - Play Has No Limits — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/ezgif-1-7d983e3be1/08b5091c1dd13507a0ae43205ce7a79b.gif) (#2870)
+- Unknown Source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/ezgif-2-5389cdd4cf2c/0aee0c5a2dce6e386cdedb7810a27f8a.gif) (#2827) · also: Fast Motion
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_6GZqFyI/a646fd84df0a5bb5d1d9fae8d6f2bd0b.gif) (#5153) · also: Fast Motion
+- Tyler The Creator - Dogtooth — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/Aspect_ratio_-_16x9_9KG8kxP/0c9f210d148f7bb7b96b564bc1f29b20.gif) (#2445) · also: Overhead
+- Huggies - Welcome to the World, Baby — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Huggies_Welcome_to_the_World_Baby_30_FTBOdf3/e567c36482648a626900d957852c9c63.gif) (#2833) · feeling: Happiness
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GHuLURZsXHe4dBcBADMiWCrqQJ9KbkYLAAAF_yQtSw9A/4047827cde731471ab21960e1c3c9b0c.gif) (#2280)
+- Source Unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/ezgif-4-bb91137340/a33103cb3d72e852dc06c00c60d68b66.gif) (#63)
+- Lil Dicky - HAHAHA — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/23/Lil_Dicky__HAHAHA_Official_Music_Video_76XWtms/bfa90e2edeb79c356fd8274830db3e4e.gif) (#2676)
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GHuLURZsXHe4dBcBADMiWCrqQJ9KbkYLAAAF/1f07d5c18583418ccc2a648ea7ed123e.gif) (#2279) · also: Close-Up
+- Adidas - Feel the Boost — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/14/adidas___feel_the_boost_1080p_iS5Ufes/c434d2b8386d01f340c27121d518c425.gif) (#2489) · also: First-Person, Overhead
+- Levi's - Fresh — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/original_133bc34043c5856dfe2c81d748b302441/34db65f73ba77bcb3683485dc3224e4d.gif) (#2829)
+- Playstation - Play Has No Limits — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/ezgif-1-f04112e21b/259a6908499f6bfbe78f15078c21cdfe.gif) (#2869)
+- KVIFF Trailer Stories — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Mar-28-202320-00-51/a403e7f3ef036cf52ab4c8c961bdac3c.gif) (#2264)
+- DJ Pone (ft. Blasé) - All I Want — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/Screenshot_2024-01-09_at_11.09.08AM_tKbj76r/df7f63181ca466ee83d152050ec5a71f.gif) (#2023) · also: Ground Level
+- Inter Alia (Short Film) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/10/Inter_Alia_Short_Film_5NkIJm9/09628996e19678735627fcdb49782d3c.gif) (#6018)
+- Unknown Source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Martin_Scorsese___Gods_Point_of_View_dTvSF0w/a333f26dfd8aa100b56ec5c7fd76c680.gif) (#3851) · also: High Angle
+- Nike x Fear of God — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Apr-09-202320-43-59/0bdf69a3094df3f83e4a702ac8a21939.gif) (#2824)
+- Killdummies - Keine War Großartig//Fukk U — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/26/Killdummies_-_Keine_War_Gro%C3%9Fartig_Fukk_U_Hw6eySh/b7bbe7042279282a6d1f46b466dba490.gif) (#5947) · also: Close-Up
+- Nike - Nothing Beats a Londoner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/nike___nothing_beats_a_londoner___1080p_VVxlm97/7968ca09eaf23ffd060466b163929493.gif) (#2053)
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/tumblr_b2776ac26526289292477e3c62352f91_edf7c4c9_540/6bc27d39e33eea592081557cf2f92e88.gif) (#69)
+- Bullet Train — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/May-27-202300-27-08/9d8a45b441e646f1f85e24caae6028d0.gif) (#2917) · also: Jump cut
+- District 9 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/FPl5QPqSFA2M8qD7h69N_1600/d107e50b885e08d18287de75342f567d.gif) (#4384) · also: Snorricam
+- First Hawaiian Bank - Dance Party — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/6_8rnp53i/98fdf96b2fab42b56a153483ec67d80c.gif) (#1549) · also: Fast Motion, Low Angle
+- Charlie's Angels — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_3ee768ed3bb8dbd80ec8ee99b94ff0ac_8918e2f1_540/252b4a493649733a44ae9f89123c3697.gif) (#3330) · feeling: Happiness
+- Fear and Loathing in Las Vegas — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/tumblr_45cccabc02afe171f8957422d605d9fe_1ce8e79f_640/09e375bc0305286384a9ec02d3951b83.gif) (#1492)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_hqNJkhz/ec5a8c1d6bb5fe6db9017766cc078309.gif) (#5242)
+- Nike - Nothing Beats a Londoner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/nike___nothing_beats_a_londoner___1080p_bL7blyD/507cb3f49526e885349ea198b9014dad.gif) (#2051) · also: Ground Level
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_RmsrLW0/30eb46f65eebe8ac23f0aa2e78162624.gif) (#2817)
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GBq1TxaaVdGMouUCAMCl9oq-33MtbkYLAAAF/4286dc28c822fcef08f095aaa4ec814d.gif) (#2285)
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GM0rWxZjcBdMAagDAGpw9gcVfPYsbkYLAAAF/fee24ce4cd80fd436c171ed1a41c5731.gif) (#2282)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_UaVZWnp/745922b40a0ecb2737e1176aa2ce9439.gif) (#5182)
+- The Grand Budapest Hotel — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_c3cf076143c732a0c771f484812d3b94_9874d3e7_540/7676385f4d0b1ec6d733a9ef1fac3a2e.gif) (#3300) · also: Close-Up, Two Shot · feeling: Indifference
+- Bullet Train — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/May-27-202300-25-25/99371cf7a816f826ae4aa312752402a1.gif) (#68)
+- Bullet Train — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/May-27-202300-26-12/16abcc37060d65e21bb7942ed76a60d9.gif) (#54)
+- adidas - Your Future Is Not Mine — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/16/adidas_originals_-_your_future_is_not_mine_1080p_GdXk4x0/f36ab917b188a0727eb3ea91e3b14c9e.gif) (#5530)
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Mar-26-202315-22-23/aa53a11016a6026c7e7447782491d9e4.gif) (#2837)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_S0uFXjJ/78652d4ff33e69f36e93e272ff13393b.gif) (#5254)
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_1Es66PO/b4f16f7ba733822d93628b74b05ad3d0.gif) (#5715) · also: Ground Level
+- ScHoolboy Q - JoHn Muir — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/Mar-26-202319-28-06/67c53d6d1473c7fa117486e450162dce.gif) (#57)
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/Screenshot_2024-01-29_at_1.54.08PM_uhETOja/ca1c918f43b37439a5dc0ad85bae600c.gif) (#3277) · also: Snorricam
+- Oppo - Make Every Shot Stand Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/19/OPPO_Reno_II_Supreme_70hPoqT/47389166f996e6a9d51649b2c059247c.gif) (#5637) · also: Close-Up, Screen in Screen
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_nlYvft3/1e15583ccdc6e6bd00a3439c968172ae.gif) (#5255) · also: Object POV
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_N96Ulbe/4efbf491cee6e1c4e9d6ac506c390a27.gif) (#4777) · also: Reflections
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GM0rWxZjcBdMAagDAGpw9gcVfPYsbkYLAAAF_6IHd9L4/5440a2bdf5872b7380465c92092da73d.gif) (#2283)
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GM0rWxZjcBdMAagDAGpw9gcVfPYsbkYLAAAF_M6fYBqz/b5cd7505cdcc9ebee8ea144fa1cc7c94.gif) (#2284)
+- NIKE x SIZE? - Content De Te Revoir — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/NIKE_x_SIZE_-_Content_De_Te_Revoir_Htayojg/c0a79ddb9cb841266b33002dcf73e2c9.gif) (#5368) · also: Screen in Screen
+- Inter Alia (Short Film) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/10/Inter_Alia_Short_Film_PgqdF8E/857767e00785b5d564c6066252bf315f.gif) (#6007) · also: Central Framing
+- Run Sweetheart Run — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_13f37ef57980e9e97a6a6d9b09ad4e03_81406eef_540/daf0e3f337a988d07f071c4247ed4a4f.gif) (#2845)
+- Yuh - Can Do it — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/09/4/b1ffa07f2947540de99fa4e6f8ab8a04.gif) (#1999) · also: Screen in Screen
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_FD3XtB7/990326b050b90d7ca3cdb6f0d1b9bf72.gif) (#4264) · also: Fisheye, Worms-Eye
+- RIMOWA - Ingenieurskunst — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/RIMOWA-Ingenieurskunst/f53acabf635200ca9ddcf7b6322ba20e.gif) (#67)
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_6ExeE0c/2079817e14f01aeafeafb06721290647.gif) (#4781) · also: Fast Motion, Motion Blur
+- Kid Culture - KEEP IT — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/Kid_Culture_-_KEEP_IT_Official_Music_Video_QCIpjju/5c86fda489cfc4c21d45a85eab5f1ace.gif) (#3437) · also: Arc
+- Pharrell Williams - Cash In Cash Out — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/4PharrellWilliams-CashInCashOutOfficialVideoft.21SavageTylerTheCreator/5983623fe4989bc7ad7bab46bbfb739b.gif) (#2868)
+- Untitled clip from Karl Shakur — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Screenshot_2024-01-24_at_8.18.19PM/a506eb7bb06eba7d6a97df1327a10286.gif) (#2805)
+- Lil Dicky - HAHAHA — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/23/Lil_Dicky__HAHAHA_Official_Music_Video_WLIO5ut/845b643d14100812ffc9048f6af136ee.gif) (#2677)
+- Festival of Slaps — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/FESTIVAL_OF_SLAPS_GVaqY3y/ba43d5d9d792b50f70e9d1e0cdf9050c.gif) (#4560)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_hNtEgEU/b56f3ecbd051064cab4dc54140340963.gif) (#2823) · also: Worms-Eye
+- Feid - ALAKRAN — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/Feid_-_ALAKRAN_T5XiyXq/23d5a5bb5fafe6c845527dfc669e548b.gif) (#5374)
+- First Hawaiian Bank - Dance Party — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/5_Z4BjYGv/e28d0fd1717de810772b8b1b952ea1e7.gif) (#1548) · also: Jump cut
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_zUwgzYe/d165c6f7b2067a3bce7e51e6e34161aa.gif) (#2815) · also: Worms-Eye
+- 21 Savage - redrum — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/15/21_Savage_-_redrum_Official_Music_Video_ffZzK0y/e2720a2ddde61c38cf27bfad45bf1d4c.gif) (#5466)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_OBE0fH4/a279245d0c48112e3a302579fa6d50a4.gif) (#2818) · also: Object POV, Worms-Eye
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_PI4R7Fe/7c0ae73b6addb9cea59c45b5faa97b9c.gif) (#2814)
+- Snowpiercer — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_69c53e8228ed57a2b785f6b340b02df5_1a9bbbc9_540/b0403583db400fd4b98d1eba60b8dec3.gif) (#2849)
+- DJ Pone (ft. Blasé) - All I Want — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/Screenshot_2024-01-09_at_11.09.08AM_rSr4iea/392845b458db248dd112e439153508d4.gif) (#2020)
+- Nike SB - Don’t Make Plans — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/nike_sb_-_dont_make_plans1080p/cb3f50aba928a7b786beff9d8d1236ee.gif) (#65) · also: Tilt
+- It's a Wimbledon Thing — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/10_XKn54nK/e350f794a491508eb2ce33661f99c136.gif) (#1658)
+- DJ Pone (ft. Blasé) - All I Want — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/Screenshot_2024-01-09_at_11.09.08AM_ilYTj1n/c221ca6a0b30713645e541bbdce3c2f6.gif) (#2009)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_njoqqRO/1befd95f51c454be61ca0b8e479ea406.gif) (#5200)
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_lcBkBME/8d45aa4eccfd3e79a301bd433884bbc5.gif) (#4774) · also: Ultra Wide
+- The Naked Gun: From the Files of Police Squad! — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GAUSQhaygjB9k5kAAJ6JkutUXmp2bkYLAAAF/a18c3bf6d4e5ba6c469069078401639e.gif) (#2287)
+- Nike - Never Settle. Never Done — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/13NeverSettleNeverDoneNike/f09771fe1cab85ee0ae60ae5738b4901.gif) (#2125)
+- Miel De Montagne - Le Pigeon — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/miel_de_montagne_-_le_pigeon_1080p_auBPFdC/cea675fc653545b518d1e506b92e8aac.gif) (#4873) · also: Aerial, Falling, FPV Drone
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GOiBTRZ-_cRifqYEAOWmNJoMWONIbkYLAAAF/a48c51925411dea610f303606f138087.gif) (#2286)
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_KwaSQKx/523d1e538597a7ca60795783b6b5560e.gif) (#5879) · also: First-Person, Stop Motion
+- Harley-Davidson: Breathe — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/kr3/1a443b22ed06f40fb7e30fb0f94bf267.gif) (#1534) · also: Low Angle
+- Kid Culture - KEEP IT — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/Kid_Culture_-_KEEP_IT_Official_Music_Video_6xuzfkd/3fffb2aade8cd7629e6f178c3894a285.gif) (#3439) · also: Arc
+- Feid - ALAKRAN — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/Feid_-_ALAKRAN/310ec113ec5571f4794c6ac4adaf5449.gif) (#5372)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_33kJ5MO/11b81a1667b98d6f489722c283fbc0f9.gif) (#2819) · also: Ultra Wide
+- Flybuys - Give a Flybuys — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Flybuys_Give_a_flybuys_as6oJm7/c80049e8390ab3aad56853de7d21d72c.gif) (#2267) · also: Fourth Wall
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_3fb4b74fd98eea3de431f5a0247720bd_544a9e79_540/dcaa5e6821f2da7b841edee8d9712743.gif) (#3554) · also: Central Framing, Two Shot · feeling: Happiness
+- Quavo x Takeoff - Hotel Lobby — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/30/2/3ed0231eefcc5496c59e30023e05038a.gif) (#1266) · also: Jump cut
+- Ghost in the Shell — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/509128414298222b96585ec3f5496bdd/4ea1dfd3550b4cea0ceb7536fa7611d8.gif) (#5247) · also: Fast Motion
+- Rosalia - Saoko — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/Apr-16-202322-23-40/9f07a124157a2814875e0e8c1c06d576.gif) (#62)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_aCEK2SF/110439e0fa3a364d8b1a12a961c9b957.gif) (#2822)
+- H&M - House of Members — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Mar-29-202310-38-17/89c9ac0b800963d20a4410e30587cb1d.gif) (#2843)
+- Hunt for the Wilderpeople — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/IMG_3813/99f708bf59a4cf7cb3028923ff7b30b4.gif) (#2975)
+- Festival of Slaps — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/27/Rendered_-_61a76f43-b0f0-4a7b-9265-09ddffc8e9a5/1b374b44394ac79ec06bbe2bdfe06ace.gif) (#4542) · also: Slow Motion
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_pnlfB45/0870154524cb94d145e0a169418982ee.gif) (#5196)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/1/9f48a2c1956933769cb710d3f977c08d.gif) (#5104) · also: Match Cut
+- New HD SKIN Foundation | Make up For Ever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/xpYNieoMEGLzlml5felm_1600/d4bbe46ac08130165c865fced36721c1.gif) (#1727) · also: Fisheye
+- ONHA - KODAK — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/06/07/ONHA_-_KODAK_Clip_OOOfficiel_Beat_by_ROCCO_EiHEmxe/f4b5cbe0d14d4c02e25448d6c2f8b396.gif) (#6319)
+- Nike SB - Don't Make Plans — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/nike_sb__dont_make_plans__1080p_H2T2Bkl/36433266ee70ae895525ae20dc3bf688.gif) (#2244) · also: Close-Up
+- Danny Brown - Y.B.P. — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/Danny_Brown_-_Y.B.P._feat._Bruiser_Wolf_Official_Video_oiMILny/98205ce28dae362dd1c94604be6d7ca1.gif) (#5756) · also: Diorama, Scale Shift, Stop Motion
+- Quavo x Takeoff - Hotel Lobby — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/30/7/cff52cb3d6a2c76c61d117fdc1fdf8ba.gif) (#1269) · also: Jump cut
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_GAmiVfw/7b2ad54241de45f5ad54f6b0b9e19518.gif) (#5766) · also: Central Framing, Scale Shift, Wide shot
+- Joost, Ski Aggu & Otto Waalkes - Friesenjung — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/14/Joost_Ski_Aggu__Otto_Waalkes_-_Friesenjung_Official_Video_pDUXveq/349b0c63f45ad36760bccc5e0632c33b.gif) (#6146) · also: Jump cut
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_97Q4gPR/c95d2232fc49b3a338ed5328098218f9.gif) (#2811)
+- Moonlight — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/16/tumblr_70144b1f0725cf915a8924852bf6a3d6_9d2a2463_540/30774a81782c26ab94bbfcb5a2b2758e.gif) (#2600)
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_imuxju4/3761521b238a919e5540a76c934a78c9.gif) (#4268) · also: Fisheye, Low Angle, Vintage
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_ef967996a2f892738c84042ffb0de4b6_683c3011_540/741e3edd0b502226369058002820914c.gif) (#3553) · also: Central Framing, Two Shot · feeling: Awkwardness, Intensity
+- Beastie Boys - An Open Letter To NYC — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/19/Beastie_Boys_-_An_Open_Letter_To_NYC_XWdTqxP/3d6be3b3cec915755be71b3443380181.gif) (#4278) · also: Fisheye, Worms-Eye
+- 21 Savage - redrum — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/15/21_Savage_-_redrum_Official_Music_Video_GpCyRwm/5bc960a66effc7a7a80a1c8748c885d2.gif) (#5474) · also: Jump cut
+- Downtown Kayoto - Came Thru — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/23/Downtown_Kayoto_-_Came_Thru_Official_Music_Video_FnCetYp/1c1677437cb1b3a87f1d3b5f63c76d46.gif) (#5713) · also: Object POV
+- Beethoven — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/28/Beethoven_1992_-_Leash_Training_Scene_6_10___Movieclips/b03c9a01d628d1601e2e7b161d8f368b.gif) (#4589)
+- Square - Para Los Que Hacen — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/square__para_los_que_hacen__1080p_FZobAot/5e965e1f7774c546fd94dc316b5b8b87.gif) (#2263) · also: Lazy Susan
+- DJ Drama - Forever — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/original_be5a892677063f495c2d9c405629b2c1/d19131c0870e4ccad976df9e37145de3.gif) (#2844)
+- @subliminal_marc / Giphy — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/giphy-2023-04-07T230438.307/2afa140587ca7a11abffbb3900b81cf9.gif) (#2830) · feeling: Happiness
+- Source: Kelsey Lu — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/original_d8064ce061da88b85f6c2da4c156124d/0c5f6d0929dcbb2eef2309733209b891.gif) (#2842)
+- Unknown Source — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/iansponsjewellbike/70a14e3d77f2e366e42f829eca75fa79.gif) (#2826) · also: Fast Motion
+- Sabrina Carpenter Ft. Jenna Ortega - Taste — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_CJ0RU52/0804cd1c7cbc69e9518fdcfff4b4ecab.gif) (#6500) · also: Object POV
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_41PYWZc/2d3600e9abec2df150e7e81a63bcb4bd.gif) (#5257)
+- Inter Alia (Short Film) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/10/Inter_Alia_Short_Film_3UhJvYF/8e196100190168d6f8621444a56b3868.gif) (#6017)
+- Lil Uzi Vert - Just Wanna Rock — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Lil_Uzi_Vert_-_Just_Wanna_Rock_Official_Music_Video_dPd1770/0fa9c81894c761c2317b498b97bbc80f.gif) (#3739) · also: Altered state, Fast Motion, Motion Blur
+- Lord of War — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GMltQBYcxos-LkACAOyClRvpXVF6bkYLAAAF/f816dfbee7ed31cf98da19dd33652059.gif) (#2278) · also: Close-Up
+- M.I.A. 'Bad Girls' — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/13/M.I.A_Bad_Girls_2_RuhcsCk/552318c14bbf1115fe4df555de92bbad.gif) (#6542)
+- Dillon Francis, Good Times Ahead - LA On Acid — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/19/la_on_acid_1080p_HVdQNry/12d36851c2c23399f0e79343f8fa0728.gif) (#5611) · also: Locked-On
+- First Hawaiian Bank - Dance Party — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/fixed/ed5da90186bf2e337feb8c0f8b1f62a1.gif) (#1552) · also: Close-Up
+- The French Dispatch — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_ab2c73f53fbfdd8a7ef44f2f819a3c49_200c6f95_540/4046adb695c6dde51dada1ff001d1bf2.gif) (#2838)
+- Ford - Welcome to the Herd — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/07-FixedCam-Ford-HenryHobson/b60c7a76e04bee0ab09c4ddb6a2001a9.gif) (#55)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/5_LuUuJ2E/2e6e7b922d5ff50a22e5cacdbf4a7e27.gif) (#5262)
+- 21 Savage - redrum — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/15/21_Savage_-_redrum_Official_Music_Video_oNIcck5/63c7c5cdbddd1b7b4553f3615f689533.gif) (#5455)
+- Harley-Davidson: Breathe — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/groun/31627260bbe8a1d49f597eae8d793670.gif) (#1533) · also: Close-Up, Ground Level
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_c8C8c3v/6988afacd12ab58123472dab099133e4.gif) (#5202)
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_aNO0j1s/cebed380b0dd2e04fa5dbdf43ea421ae.gif) (#2812)
+- Nike SB - Don't Make Plans — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/nike_sb_-_dont_make_plans1080p/af286319482398c84cde2bd95f88eeb9.gif) (#2250)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/12/4/894eb0785e7f5fdf78e2a71cdb7b1c30.gif) (#5208)
+- Morgan x Orlebar Brown Ft. Karl Shakur — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/5MorganxOrlebarBrownfeat.KarlShakur/f17b7a3e58f85e570b09f2dbe2de4e15.gif) (#58)
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_WZmfBGL/f9ac4f7908f66ec80ad495aa15cebb17.gif) (#4785) · also: Animation
+- Rosalia - Saoko — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Apr-16-202322-14-17/fb4d6cc0036b8da26b2c053947f3021b.gif) (#2806) · also: High Angle
+- KYLE - iSpy feat. Lil Yachty — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/KYLE_-_iSpy_feat._Lil_Yachty_Official_Music_Video_b3K4lkk/5442e91ad8d6a3c14b622da79cd40f85.gif) (#5767) · also: Central Framing, Wide shot
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/13/ezgif-4-190dbe37d3/ed6c1181574d3c03455483b74eb8be8e.gif) (#38)
+- The Naked Gun: From the Files of Police Squad! — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Snapinsta.app_video_GAUSQhaygjB9k5kAAJ6JkutUXmp2bkYLAAAF_aMuTm2M/113bea5f2ff0c2b15023a1b7f7859a25.gif) (#2288) · also: Typography
+- Lil Uzi Vert - Just Wanna Rock — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Lil_Uzi_Vert_-_Just_Wanna_Rock_Official_Music_Video_v0SHzTc/12fae6aa29eee461c672e2a0462bc7ae.gif) (#3741) · also: Two Shot · feeling: Happiness
+- Taxi Driver — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/20/tumblr_df78ecdfee1be2915450d9c2ad0e459e_8bac0b5a_540/3912ab5af9a6998f6b71752043172642.gif) (#680)
+- Tom Clancy's Ghost Recon Wildlands — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/26/ezgif-4-bf6c727e4e_RC8i82s/e32c7786f26a14c1f2cc018131bfdef0.gif) (#2963) · also: First-Person, Video Game
+- Flybuys - Give a Flybuys — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Flybuys_Give_a_flybuys/17d2d3e7df49c1f023651bbe8cb6f092.gif) (#2265)
+- Nike - Never Settle. Never Done — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/2NeverSettleNeverDoneNike/6836219d64d72665582100e7509a4158.gif) (#60)
+- M.I.A. 'Bad Girls' — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/13/M.I.A_Bad_Girls_2_j6dzU3O/2468af414713c2bfa3cc75b69ffc6071.gif) (#6544) · also: Close-Up
+- Facebook Groups - Self Care with Becky G — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/4_yMaKYfG/e4b15eed730eea95dfb460f585390767.gif) (#1722)
+- Barbie — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_39bb1d754418a73ddc5ea66fe7cdbc5d_82d3b196_540/7963474c39081068387622212d7e350a.gif) (#2839) · feeling: Happiness
+- Killdummies - Keine War Großartig//Fukk U — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/26/Killdummies_-_Keine_War_Gro%C3%9Fartig_Fukk_U/fc723d611787f4968abf290bc5ce1a13.gif) (#5946)
+- St. Louis City FC - The City Kit Is Here — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/Apr-21-202318-05-46/b1644f26826bb8bb25efeb643127f5c8.gif) (#66)
+- Source unknown — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/ezgif-4-d1325577ee/46d4775470532505c9a0ae72ef491ac0.gif) (#2867)
+- Metro Boomin & Future - Superhero (Heroes & Villains) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/Mar-27-202315-36-49/1c6d6f467fd51d2578bc424c9905a3f2.gif) (#1328) · also: Fast Motion
+- Barbie — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/tumblr_4a765fb882a8aed920e555d3ccfca264_9af13669_540_1/e7a5b87f62a13332dd7a7a84e9c87be6.gif) (#56) · feeling: Excitement, Happiness
+- Latto - Sunday Service — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/18/Latto_-_Sunday_Service_Official_Video_henqXmv/2b2ee97b7952e977e1573ceb31342a61.gif) (#4110) · also: Fast Motion
+- Breaking Bad (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/BreakingBadPOV14/0754a6297a6f3340ff93cee434597851.gif) (#1706)
+- Nike SB - Don't Make Plans — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/nike_sb__dont_make_plans__1080p_1Au2XDy/db88a75f053b4d8a5cc0dc602ec1ad06.gif) (#2249)
+- Cowboy Bepop (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/05/Cowboy_Bebop___Official_Teaser_Lost_Session___Netflix_G8a44DE/b5c515b2236309e9b4ef148f574c9582.gif) (#4963) · also: Speed Ramp
+- ScHoolboy Q - Dope Dealer (Official Music Video) f — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/RYAN_STAAKE___SCHOOLBOY_Q___DOPE_DEALER_DtnFurv/a3f77cf041cdf905e851ca106a6f87e2.gif) (#2813)
+- Unknown T - Hocus Pocus Feat. Loyle Carner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Unknown_T_-_Hocus_Pocus_Feat._Loyle_Carner_Official_Video_n0rkW4f/f81a65ea4746c85de3095e51087df507.gif) (#2316)
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/2/cbc6d95ff406a76b447e392622c15498.gif) (#5131) · also: Reflections
+- Miel De Montagne - Le Pigeon — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/miel_de_montagne_-_le_pigeon_1080p_nC64hHX/59ff80c41eb3817d08b1198b18d7b83a.gif) (#4878) · also: Falling, FPV Drone
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/6_7pQwJIP/0d8b49e2c20cdf9d0c7faccf149c7fef.gif) (#5281) · also: Reflections
+- Asteroid City — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Jan-04-2024_08-24-13/e0afc72868c2b5a54b8026956b0ccbbb.gif) (#1776) · also: High Angle
+- Barbie — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/tumblr_e055b6d1760bcce008bb14360a27b451_e053b0d9_540/74c7f11be6198c6d6a64fa8d2785e503.gif) (#2840) · feeling: Happiness
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_6Jtagtr/d09c375c6c0ef333cd1d4b8ae6d9f6cb.gif) (#5198) · also: Typography
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_x5rEBoo/3995a4439e7565972725f0cb7dd5ca02.gif) (#4780) · also: Fast Motion, Motion Blur
+- Fantastic Mr. Fox — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/25/2_xmcrWaR/ced6da4d56d3df86dc9c3b7651994aa5.gif) (#5882) · also: Stop Motion
+- DJ Pone (ft. Blasé) - All I Want — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/10/Screenshot_2024-01-09_at_11.09.08AM_szAHSRd/d1caa8d31afae1cee96fd2f94e6c8eeb.gif) (#2010)
+- Valaire - (She's A) Winner (Ft. Alan Prater) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/Valaire-ShesaWinnerfeat.AlanPraterclipofficiel/bbdb436d5cabd8479dc43af9c9891a88.gif) (#61) · also: Probe
+- From @insta360 / IG — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/11/Apr-18-202301-00-43/2a807c849ee7be1d9498ecb362575eb1.gif) (#2256)
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_573875da4f70fc917fd2d3acd371dd6c_ff8efba7_540/684b1dad3740ee31fb8a7ea9981baa1a.gif) (#3559) · also: Two Shot · feeling: Happiness
+- Nike x Fear of God — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/25/Apr-09-202320-44-46/e7dd0665eb1d9b72d6de308842a3184b.gif) (#2825)
+- eLaLiga Santander - What Can't Can Be — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/09/eLaLiga_SantanderWhat_Cant_Can_Be_dhYdlBS/452e2c2c07f012c9647ef769efb9a25b.gif) (#5095)
+- Saint Levant - Nails — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/Saint_Levant_-_Nails_Official_Video_zbeg8ps/8d2ed207da92bc7c5f8a71da1951cd36.gif) (#4890) · also: Fast Motion
+- Morgan x Orlebar Brown feat. Karl Shakur — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/06/4_2vXMW18/84fe7f86dfa52faa3105cedc777451a2.gif) (#1851) · also: Jump cut
+- Unknown T - Hocus Pocus Feat. Loyle Carner — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Unknown_T_-_Hocus_Pocus_Feat._Loyle_Carner_Official_Video_jEAqqdK/a4983082754ad4103a3452715f2643bf.gif) (#2312) · also: Overhead
+- The Gentlemen (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_pkz7g51/7d2f2f788331b65295629075884cbbc9.gif) (#5201)
+- Breaking Bad (TV Series) — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/16/BreakingBadPOV7/da6f9eda70690147dd633d06dac36f9f.gif) (#70)
+- Do Revenge — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/04/tumblr_4d831b573ffdf0166be2c3792e8bdd61_10c06218_540/1fc2f849a0572403efe1fe63a5951f85.gif) (#3555) · also: Central Framing, Two Shot · feeling: Intensity
+- AJ Tracey - Wifey Riddim 4 — [gif](https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/AJ_Tracey_-_Wifey_Riddim_4_Official_Video_AXRNg0L/9fe1c1cb66910868eff02a9c0a5d5f4c.gif) (#4779) · also: Fast Motion

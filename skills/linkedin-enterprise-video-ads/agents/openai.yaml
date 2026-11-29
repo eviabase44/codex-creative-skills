@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linkedin Enterprise video ads"
+  short_description: "Turn source videos into contextual enterprise ads"
+  default_prompt: "Use $linkedin-enterprise-video-ads to create an enterprise video ad. Ask me for the source video first, then the animation reference, and use Copycat to adapt the animation to the video’s context."

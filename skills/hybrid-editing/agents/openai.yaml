@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hybrid Editing"
+  short_description: "Replace shot elements while preserving source action"
+  default_prompt: "Use $hybrid-editing to ask what I want replaced in my source shot, map my references, and write a Seedance 2.5 prompt that preserves its action and camera work."

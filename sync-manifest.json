@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "synced_on": "2026-11-29",
+  "repository": "https://github.com/eviabase44/codex-creative-skills",
+  "scope": "All 25 installed non-system custom skills; third-party plugin caches excluded.",
+  "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
+  "skills": [
+    {
+      "name": "ai-acting-director",
+      "change": "added",
+      "installed_source": {
+        "file_count": 4,
+        "bytes": 16037,
+        "sha256": "2f45d6803545558c51bc70946a6e3b39c35163073d69ce5b1050067ddbb9a32a"
+      },
+      "public_package": {
+        "file_count": 4,
+        "bytes": 16600,
+        "sha256": "b74b2f6690a63c9c487769bafba53dc9de3238e2fd650c6b2dd932b006e27f71"
+      }
+    },
+    {
+      "name": "camera-language",
+      "change": "added",
+      "installed_source": {
+        "file_count": 10,
+        "bytes": 79282,
+        "sha256": "1bfabe31cd4637450dd81ffcc226c9c7ca0d632ece007d11ba731432b8c291e1"
+      },
+      "public_package": {
+        "file_count": 10,
+        "bytes": 79845,
+        "sha256": "11aa536bbbfbef2c9603cb8b365db35333364142636333684e25b9fd837afba9"
+      }
+    },
+    {
+      "name": "captain-hook",
+      "change": "added",
+      "installed_source": {
+        "file_count": 11,
+        "bytes": 93355,
+        "sha256": "54b1915e764ad96e161d2d652b6e92ffe7c32c14984fdd4259e16fe0592d3caa"
+      },
+      "public_package": {
+        "file_count": 11,
+        "bytes": 90193,
+        "sha256": "5196f2ac3692757d86438df291cb571f3cb62e1bec593affddd5fd389cc056ea"
+      }
+    },
+    {
+      "name": "continuity-supervisor",
+      "change": "added",
+      "installed_source": {
+        "file_count": 3,
+        "bytes": 7871,
+        "sha256": "58064590e34fa60e304bbde39b3b673c4c2b6e41349c1a4366c205adb067f35f"
+      },
+      "public_package": {
+        "file_count": 3,
+        "bytes": 8434,
+        "sha256": "8c7f3b4fee23b4b17c1ecffcee7cf1aabdb69ec417aa5b85bb5ded09fad0d542"
+      }
+    },
+    {
+      "name": "convo",
+      "change": "added",
+      "installed_source": {
+        "file_count": 1,
+        "bytes": 14386,
+        "sha256": "46e1d223b441b99baf53fc03af0860fccf884deca14290ad4e3c47a7c97deddf"
+      },
+      "public_package": {
+        "file_count": 1,
+        "bytes": 14949,
+        "sha256": "af1d7ffba73903553730dab20be35d829cac8347785f63cfc7fc7bc846e286d5"
+      }
+    },
+    {
+      "name": "convo2",
+      "change": "added",
+      "installed_source": {
+        "file_count": 8,
+        "bytes": 52815,
+        "sha256": "61aa9ba33074ec7e3e617eeb283638cb6dba11140fbe2f8dffd28b4661d120c3"
+      },
+      "public_package": {
+        "file_count": 8,
+        "bytes": 53342,
+        "sha256": "33f4f7a9a159960e5bcceba59f8e6b1c92d10df6ff67013b2296d95d237b4440"
+      }
+    },
+    {
+      "name": "copycat",
+      "change": "added",
+      "installed_source": {
+        "file_count": 6,
+        "bytes": 30401,
+        "sha256": "2f43034e3913ed130f117235d6e656ddb02e97ef2ed0d6c06799e06251276d59"
+      },
+      "public_package": {
+        "file_count": 6,
+        "bytes": 30964,
+        "sha256": "aaa8ea5da4431efe694375760191816a8b592c8f9f8b5bb79579586dfb419a51"
+      }
+    },
+    {
+      "name": "copycat2",
+      "change": "added",
+      "installed_source": {
+        "file_count": 11,
+        "bytes": 68011,
+        "sha256": "ec20bf508bf06167f23fff15e64d178990741653f33e1d3b59cac00d9e9d0f9f"
+      },
+      "public_package": {
+        "file_count": 11,
+        "bytes": 68574,
+        "sha256": "4fce228f37b438748934f6d5089391782b58fedf90f28cf7706cf2bcddbf27da"
+      }
+    },
+    {
+      "name": "copycatv3",
+      "change": "existing public edition retained; companion documentation refreshed",
+      "installed_source": {
+        "file_count": 437,
+        "bytes": 143553436,
+        "sha256": "483446237e5ef6e0a75f1d470582467996395bae40cc5f89ddb84ce6ab1dc1e2"
+      },
+      "public_package": {
+        "file_count": 437,
+        "bytes": 145288484,
+        "sha256": "bdfbae8ff32683ec1831472f337419d2a89abbd448b5db7bd1afdfa13386cd1a"
+      }
+    },
+    {
+      "name": "eye-candy",
+      "change": "added",
+      "installed_source": {
+        "file_count": 152,
+        "bytes": 4551520,
+        "sha256": "deb333c05312c089cf0a503a8a229912820511dabb22cacbc716128c15b8ab69"
+      },
+      "public_package": {
+        "file_count": 152,
+        "bytes": 4552083,
+        "sha256": "e622dac832326234c4c36f3c71b531cbab37458fa1ad0d815bdc602271097361"
+      }
+    },
+    {
+      "name": "hybrid-editing",
+      "change": "added",
+      "installed_source": {
+        "file_count": 3,
+        "bytes": 17092,
+        "sha256": "54c595686552b697fa47f4869fe4eaca401a7afa28c958b28205a2c703bfda0a"
+      },
+      "public_package": {
+        "file_count": 3,
+        "bytes": 17611,
+        "sha256": "89085949f1c90e24b1f5d73372fdda4fa4f504ebf305e265217952a0e1c68343"
+      }
+    },
+    {
+      "name": "im-not-creative",
+      "change": "added",
+      "installed_source": {
+        "file_count": 5,
+        "bytes": 37255,
+        "sha256": "ff54263a7c3606c1d60d31a59f44a00981a5531cf2df2b959f3925d684ad90f4"
+      },
+      "public_package": {
+        "file_count": 5,
+        "bytes": 37798,
+        "sha256": "bfdadd96f93586319752cbd0dafe18993eaad29c5807d1f5b8a25d55ef14725d"
+      }
+    },
+    {
+      "name": "image-bible",
+      "change": "existing public edition retained; companion documentation refreshed",
+      "installed_source": {
+        "file_count": 916,
+        "bytes": 39758131,
+        "sha256": "27fb22a4500ed23a8e9735b7a6770201810e6c78c78ec6d87d715cdf5d08badd"
+      },
+      "public_package": {
+        "file_count": 913,
+        "bytes": 38177704,
+        "sha256": "2e00f09e5b5f1ff584c034418bd375dc846e3c7131dde0b4150207e07ba5ef6c"
+      }
+    },
+    {
+      "name": "image-copycat",
+      "change": "existing public edition retained; companion documentation refreshed",
+      "installed_source": {
+        "file_count": 10,
+        "bytes": 540670,
+        "sha256": "1927dba4f0347b69c6d226c75993c0019d258ced98ef963cf0b6a766f93bd19d"
+      },
+      "public_package": {
+        "file_count": 11,
+        "bytes": 541539,
+        "sha256": "e682afcd42c9171495e0f6be7eeb7930e1d72b93a1629c1ee66a57d4394f825d"
+      }
+    },
+    {
+      "name": "linkedin-enterprise-video-ads",
+      "change": "added",
+      "installed_source": {
+        "file_count": 2,
+        "bytes": 11102,
+        "sha256": "43d2488ce08897df8d412fc04c80e1508d9e0298d5016ca601728773b837dd16"
+      },
+      "public_package": {
+        "file_count": 2,
+        "bytes": 11664,
+        "sha256": "36544a80afcc63925646b46ce17436cd5f9043de2fdd5166532771bc12a3bf68"
+      }
+    },
+    {
+      "name": "music-video-producer",
+      "change": "added",
+      "installed_source": {
+        "file_count": 4,
+        "bytes": 12848,
+        "sha256": "7f0ff65eb252cb932bc20127fc649cf054ef02ed868128390c732b365a375593"
+      },
+      "public_package": {
+        "file_count": 4,
+        "bytes": 13411,
+        "sha256": "edde147cf1334cc577657eede2f0f32b8aaf91cee187a91c96b45ebe84978715"
+      }
+    },
+    {
+      "name": "night-ride-film-controls",
+      "change": "added",
+      "installed_source": {
+        "file_count": 1,
+        "bytes": 3077,
+        "sha256": "76c20bdf8aca1a59cde5d77a5e6501a3aacba65ee98ca0f5f7b372a39848deb1"
+      },
+      "public_package": {
+        "file_count": 1,
+        "bytes": 3785,
+        "sha256": "cc92e69ecc8b4203fd4cf6ec9de029bc490d58aa0e2004d3d9b034361f3c7d88"
+      }
+    },
+    {
+      "name": "performance-lipsync-director",
+      "change": "added",
+      "installed_source": {
+        "file_count": 4,
+        "bytes": 11799,
+        "sha256": "d499115ee6e9a813bd82db70429a3ef69f1b07ba5cfed0b8be74d14325011964"
+      },
+      "public_package": {
+        "file_count": 4,
+        "bytes": 12362,
+        "sha256": "80e04aa9865e42bf0f6b03bc58bb48045ba658eab60739f6f276441996cfeebc"
+      }
+    },
+    {
+      "name": "promptcapture",
+      "change": "added",
+      "installed_source": {
+        "file_count": 27,
+        "bytes": 618427,
+        "sha256": "0cceed2ec25b10efff0caacd26237a34dd55a741a730cfcf8804d1cead6b9b1d"
+      },
+      "public_package": {
+        "file_count": 27,
+        "bytes": 618990,
+        "sha256": "df97e29028fc26c0c93af78b7a530d4f8f49ddfc0199894e001b2676a34b9a5f"
+      }
+    },
+    {
+      "name": "standup",
+      "change": "added",
+      "installed_source": {
+        "file_count": 7,
+        "bytes": 69080,
+        "sha256": "4bad4a624821051e1734ceed9d524ffd520974f14bd0a85dc3afc7975231a0b5"
+      },
+      "public_package": {
+        "file_count": 7,
+        "bytes": 69599,
+        "sha256": "dd463a4aa8e91b023bf998e327530816c7ef03d49830c877b7ec70c1716cb37b"
+      }
+    },
+    {
+      "name": "story-prototype-library",
+      "change": "added",
+      "installed_source": {
+        "file_count": 2,
+        "bytes": 4196,
+        "sha256": "79a35dd68a2e4fdcf3110ced223dcaca14c0c48de3262369c33f3b90290e6fa8"
+      },
+      "public_package": {
+        "file_count": 2,
+        "bytes": 4773,
+        "sha256": "62e9ba09b78657e81541fe1759594d11e3e7df4eadec0d496aeac943efa6ef89"
+      }
+    },
+    {
+      "name": "storyboard-samurai",
+      "change": "added",
+      "installed_source": {
+        "file_count": 8,
+        "bytes": 43809,
+        "sha256": "6ea6706b6d76664c8e65aa95be68a9512555e4763cc4d0ac40b0baa795c25bfd"
+      },
+      "public_package": {
+        "file_count": 8,
+        "bytes": 44334,
+        "sha256": "33482262189494d289eab440cc38e33e87cf6e9e20258ddb6be01af75a1fb00d"
+      }
+    },
+    {
+      "name": "ugc-engine",
+      "change": "added",
+      "installed_source": {
+        "file_count": 15,
+        "bytes": 764073,
+        "sha256": "b79084f69edc8541c8f4c9dc8a9bb1a4128c73997d308766a7adc199551f002c"
+      },
+      "public_package": {
+        "file_count": 15,
+        "bytes": 764630,
+        "sha256": "a6cd72681470ceb9e81e3088538a8f348585b21b04ab29f3a1cb911398cb4c45"
+      }
+    },
+    {
+      "name": "video-finishing-handoff",
+      "change": "added",
+      "installed_source": {
+        "file_count": 6,
+        "bytes": 24045,
+        "sha256": "9f527ad38f99975a6067d0fbfb2b00b032093e8751b4ce970bde6e7da349a7fc"
+      },
+      "public_package": {
+        "file_count": 6,
+        "bytes": 24608,
+        "sha256": "22378aad3d6f6255c4d77fcbe445ac530ceee61add6f63fecbeb3c3b657a52b2"
+      }
+    },
+    {
+      "name": "video-object-insertion",
+      "change": "added",
+      "installed_source": {
+        "file_count": 7,
+        "bytes": 42487,
+        "sha256": "09ef5ecd8b8d231fb3ee1bddbfca950f7e269d59ab4689e74aa04cc165000583"
+      },
+      "public_package": {
+        "file_count": 7,
+        "bytes": 43050,
+        "sha256": "17e8928b8a01bbd9c948d5e1928c9aca153f67edb6f2fa71ba389277832c85d7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Story Prototype Library"
+  short_description: "Reuse story UIs, clickable demos and walkthroughs"
+  default_prompt: "Use $story-prototype-library to find and adapt the saved build that fits this story."
+policy:
+  allow_implicit_invocation: true

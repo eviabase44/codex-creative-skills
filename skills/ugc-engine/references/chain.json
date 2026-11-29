@@ -1,0 +1,197 @@
+{
+  "name": "ugc-engine",
+  "display_name": "UGC Engine",
+  "version": 5,
+  "decisions_date": "2026-11-01",
+  "plugin": "base44-marketing@base44-marketing",
+  "excluded_skills": [],
+  "skills": [
+    {
+      "id": "base44-marketing-writer",
+      "source": "marketing",
+      "stage": "master_and_copy_revisions",
+      "required": true
+    },
+    {
+      "id": "base44-video-scripts",
+      "source": "marketing",
+      "stage": "master_and_copy_revisions",
+      "required": true
+    },
+    {
+      "id": "captain-hook",
+      "source": "personal",
+      "stage": "hooks",
+      "required": true
+    },
+    {
+      "id": "seedance-2-5-maxxing",
+      "source": "personal",
+      "stage": "direction_and_prompt",
+      "required": true
+    },
+    {
+      "id": "image-bible",
+      "source": "personal",
+      "stage": "descriptive_photographic_direction_with_location_subskill",
+      "required": true
+    },
+    {
+      "id": "camera-language",
+      "source": "personal",
+      "stage": "direction",
+      "required": true
+    },
+    {
+      "id": "eye-candy",
+      "source": "personal",
+      "stage": "direction",
+      "required": true
+    },
+    {
+      "id": "ai-acting-director",
+      "source": "personal",
+      "stage": "human_performance",
+      "required": true
+    },
+    {
+      "id": "story-prototype-library",
+      "source": "personal",
+      "stage": "app_demo_reuse",
+      "required": true
+    },
+    {
+      "id": "image-copycat",
+      "source": "personal",
+      "stage": "reference_design_adaptation",
+      "required": false
+    },
+    {
+      "id": "video-finishing-handoff",
+      "source": "personal",
+      "stage": "video_finishing",
+      "required": true
+    },
+    {
+      "id": "base44-content-editor",
+      "source": "marketing",
+      "stage": "substantial_copy_review",
+      "required": false
+    },
+    {
+      "id": "base44-docs",
+      "source": "marketing",
+      "stage": "product_claim_verification",
+      "required": false
+    },
+    {
+      "id": "continuity-supervisor",
+      "source": "personal",
+      "stage": "multi_shot_review",
+      "required": false
+    },
+    {
+      "id": "performance-lipsync-director",
+      "source": "personal",
+      "stage": "required_talking_head_sync",
+      "required": true
+    },
+    {
+      "id": "native-talk-44",
+      "source": "personal",
+      "stage": "explicit_native_selfie_format",
+      "required": false
+    },
+    {
+      "id": "promptcapture",
+      "source": "personal",
+      "stage": "fresh_first_prompt_typing",
+      "required": true
+    }
+  ],
+  "tool_stages": [
+    {
+      "id": "voiceover",
+      "preferred_provider": "ElevenLabs",
+      "preferred_model": "Eleven v4",
+      "output": "native_spoken_audio_in_source_reel",
+      "connection_status": "verify_at_runtime",
+      "required_model": "ElevenLabs v4",
+      "execution_route": "Base44 Studio MCP-directed UGC Selfie preset",
+      "cadence_direction_required": true,
+      "model_version_verification": "record_exposed_version_separately_from_user_requested_version"
+    },
+    {
+      "id": "app_build",
+      "preferred_provider": "Base44",
+      "preferred_model": "GPT 6 Astra",
+      "output": "app and walkthrough MP4",
+      "connection_status": "verify_at_runtime"
+    },
+    {
+      "id": "video_generation",
+      "preferred_provider": "BaseStudio",
+      "preferred_model": "Seedance 2.5",
+      "output": "review MP4",
+      "connection_status": "verify_at_runtime"
+    },
+    {
+      "id": "music",
+      "output": "selected_music_SFX_and_mix",
+      "connection_status": "verify_at_runtime",
+      "preferred_provider": "Artlist catalog",
+      "artist_restriction": "Steven Beddall"
+    }
+  ],
+  "defaults": {
+    "source_duration_seconds": 30,
+    "main_story_target_seconds": 24,
+    "alternate_hook_count": 2,
+    "hook_count": 3,
+    "final_count": 3,
+    "aspect_ratio": "9:16",
+    "resolution": "720p",
+    "device_reveal": "after_prompt_build_cutaway",
+    "spoken_brand_deadline_seconds": 5,
+    "main_product_cut_seconds": 6,
+    "alternate_product_cut": "immediately_after_own_opening",
+    "presenter_age_range": [
+      26,
+      38
+    ],
+    "devices": [
+      "MacBook",
+      "iPhone 17"
+    ],
+    "extra_voice_file_count": 0
+  },
+  "approval_gate": "finish_requested_three_local_variants_without_intermediate_creative_gate",
+  "production_standard": "references/ugc-production-standard.md",
+  "required_checks": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U10",
+    "U11",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U16",
+    "U17",
+    "U18",
+    "U19"
+  ],
+  "reference_policy": {
+    "image_bible": "descriptive_only",
+    "location_bible": "descriptive_only",
+    "attached_visual_inputs": "actual_story_app_assets_only",
+    "non_app_avatar_or_start_frame": "resolve_route_mismatch_before_submission"
+  }
+}

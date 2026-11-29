@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "timeline_fps": "24",
+  "total_frames": 240,
+  "width": 1920,
+  "height": 1080,
+  "master_audio": "audio/master.wav",
+  "master_offset_seconds": 0,
+  "shots": [
+    {
+      "id": "shot_01",
+      "timeline_in_frame": 0,
+      "timeline_out_frame": 120,
+      "edit_file": "edit/shot_01.mp4"
+    },
+    {
+      "id": "shot_02",
+      "timeline_in_frame": 120,
+      "timeline_out_frame": 240,
+      "edit_file": "edit/shot_02_lipsynced.mp4",
+      "lip_sync": {
+        "audio_in_seconds": 5,
+        "audio_out_seconds": 10
+      }
+    }
+  ]
+}

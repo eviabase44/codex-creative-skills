@@ -1,0 +1,4 @@
+interface:
+  display_name: "Captain Hook"
+  short_description: "Curate Base44 hooks against evidence and approved examples"
+  default_prompt: "Use $captain-hook to draft and curate hooks for this brief against my approved examples. Return only candidates that pass, with any shortfall stated."

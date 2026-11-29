@@ -1,0 +1,407 @@
+{
+  "research_date": "2026-10-15",
+  "user_timezone": "Asia/Jerusalem",
+  "date_scope": [
+    "2026-01-01",
+    "2026-10-15"
+  ],
+  "ranking_claim": "Reach-led research shortlist, not an exhaustive global leaderboard. Eight reach selections and two smaller craft comparisons. English/Hindi weighted.",
+  "method": "Web discovery plus direct original YouTube metadata; selected caption passages and coarse frame samples. No auditory mix review.",
+  "copyright_packaging": "Original URLs, concise paraphrases, and metadata only; full captions and source media are not distributed.",
+  "sources": [
+    {
+      "source_id": "S01",
+      "video_id": "LhpZJwUboeI",
+      "url": "https://www.youtube.com/watch?v=LhpZJwUboeI",
+      "title": "Samay Raina - STILL ALIVE (Full Special)",
+      "channel": "Samay Raina",
+      "channel_url": "https://www.youtube.com/channel/UCAov2BBv1ZJav0c_yHEciAw",
+      "upload_date_extractor": "2026-04-07",
+      "duration_seconds": 4861,
+      "view_count": 79590102,
+      "like_count": 4341493,
+      "metadata_retrieved_at_utc": "2026-10-15T16:17:57.446231+00:00",
+      "selection": "reach-led shortlist",
+      "format": "full special",
+      "language": "hi",
+      "caption_track": "en-IN",
+      "caption_type": "creator-provided English translation",
+      "caption_windows_seconds": [
+        [
+          50,
+          240
+        ],
+        [
+          4700,
+          4780
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S02",
+      "video_id": "XiSewRUOVyg",
+      "url": "https://www.youtube.com/watch?v=XiSewRUOVyg",
+      "title": "ALI SIDDIQ: MY FATHER  [Full Stand Up Comedy Special - 65 minutes]",
+      "channel": "Ali Siddiq",
+      "channel_url": "https://www.youtube.com/channel/UCp1m5biWDhP6ogRCpD-qKpw",
+      "upload_date_extractor": "2026-06-21",
+      "duration_seconds": 3897,
+      "view_count": 5170469,
+      "like_count": 163894,
+      "metadata_retrieved_at_utc": "2026-10-15T16:17:58.680589+00:00",
+      "selection": "reach-led shortlist",
+      "format": "full special",
+      "language": "en",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          45,
+          210
+        ],
+        [
+          600,
+          665
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S03",
+      "video_id": "5hHM3LdKcRY",
+      "url": "https://www.youtube.com/watch?v=5hHM3LdKcRY",
+      "title": "GOOD ONE | Gaurav Kapoor | Stand Up Comedy",
+      "channel": "Gaurav Kapoor",
+      "channel_url": "https://www.youtube.com/channel/UCeP5_FL11TnvXuvrFvALJyA",
+      "upload_date_extractor": "2026-02-26",
+      "duration_seconds": 1942,
+      "view_count": 4735830,
+      "like_count": 112083,
+      "metadata_retrieved_at_utc": "2026-10-15T16:18:31.222142+00:00",
+      "selection": "reach-led shortlist",
+      "format": "extended set",
+      "language": "hi",
+      "caption_track": "hi-orig",
+      "caption_type": "automatic Hindi",
+      "caption_windows_seconds": [
+        [
+          20,
+          150
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ],
+      "date_discrepancy": "Search index showed 2026-02-25; original extractor metadata showed 2026-02-26. Both support 2026 eligibility."
+    },
+    {
+      "source_id": "S04",
+      "video_id": "svThGHMX4Tw",
+      "url": "https://www.youtube.com/watch?v=svThGHMX4Tw",
+      "title": "Andrew & Tristan Tate Reached the End of the Algorithm",
+      "channel": "Josh Johnson",
+      "channel_url": "https://www.youtube.com/channel/UCLuYADJ6hESLHX87JnsGbjA",
+      "upload_date_extractor": "2026-08-05",
+      "duration_seconds": 3341,
+      "view_count": 2597094,
+      "like_count": 84826,
+      "metadata_retrieved_at_utc": "2026-10-15T16:20:06.850438+00:00",
+      "selection": "reach-led shortlist",
+      "format": "extended set",
+      "language": "en",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          20,
+          150
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S05",
+      "video_id": "9KRj1o_tsDs",
+      "url": "https://www.youtube.com/watch?v=9KRj1o_tsDs",
+      "title": "Canadians Can’t Believe They’re Calling It “Lake America”",
+      "channel": "Josh Johnson",
+      "channel_url": "https://www.youtube.com/channel/UCLuYADJ6hESLHX87JnsGbjA",
+      "upload_date_extractor": "2026-09-09",
+      "duration_seconds": 2885,
+      "view_count": 2479211,
+      "like_count": 57130,
+      "metadata_retrieved_at_utc": "2026-10-15T16:20:08.475304+00:00",
+      "selection": "reach-led shortlist",
+      "format": "extended set",
+      "language": "en",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          20,
+          150
+        ]
+      ],
+      "picture_inspection": null,
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S06",
+      "video_id": "IXDA3HHcq5E",
+      "url": "https://www.youtube.com/watch?v=IXDA3HHcq5E",
+      "title": "BRAD WILLIAMS: LIVE ON SHORT STREET {Full Stand-Up Comedy Special}",
+      "channel": "Brad Williams",
+      "channel_url": "https://www.youtube.com/channel/UCSj_Ewo8V0CUKF0JT9s6sAA",
+      "upload_date_extractor": "2026-04-12",
+      "duration_seconds": 4182,
+      "view_count": 1730492,
+      "like_count": 52653,
+      "metadata_retrieved_at_utc": "2026-10-15T16:18:33.051602+00:00",
+      "selection": "reach-led shortlist",
+      "format": "full special",
+      "language": "en-US",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          45,
+          210
+        ],
+        [
+          600,
+          665
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S07",
+      "video_id": "3bvkoxZ6xcw",
+      "url": "https://www.youtube.com/watch?v=3bvkoxZ6xcw",
+      "title": "Anjelah Johnson-Reyes: Ugly Baby | Full Comedy Special",
+      "channel": "Anjelah Johnson-Reyes",
+      "channel_url": "https://www.youtube.com/channel/UCw4A0C1xVVfGnw7ZVZF0xhQ",
+      "upload_date_extractor": "2026-05-10",
+      "duration_seconds": 3917,
+      "view_count": 1725332,
+      "like_count": 51502,
+      "metadata_retrieved_at_utc": "2026-10-15T16:17:59.858653+00:00",
+      "selection": "reach-led shortlist",
+      "format": "full special",
+      "language": "en",
+      "caption_track": "en-US",
+      "caption_type": "creator-provided English",
+      "caption_windows_seconds": [
+        [
+          50,
+          240
+        ],
+        [
+          600,
+          665
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S08",
+      "video_id": "bXEJzKpAlCs",
+      "url": "https://www.youtube.com/watch?v=bXEJzKpAlCs",
+      "title": "Prashasti Singh | Divine Feminine | Comedy Special | Hindi",
+      "channel": "Prashasti Singh",
+      "channel_url": "https://www.youtube.com/channel/UCo10yRzepDzIt7B7w2wnM1Q",
+      "upload_date_extractor": "2026-08-20",
+      "duration_seconds": 4429,
+      "view_count": 1630860,
+      "like_count": 60205,
+      "metadata_retrieved_at_utc": "2026-10-15T16:18:29.525160+00:00",
+      "selection": "reach-led shortlist",
+      "format": "full special",
+      "language": "hi",
+      "caption_track": "hi-Latn",
+      "caption_type": "creator-provided romanized Hindi",
+      "caption_windows_seconds": [
+        [
+          20,
+          150
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S09",
+      "video_id": "46cxhMQYH74",
+      "url": "https://www.youtube.com/watch?v=46cxhMQYH74",
+      "title": "Fahim Anwar: Intrusive Thoughts (Full Special)",
+      "channel": "Fahim Anwar",
+      "channel_url": "https://www.youtube.com/channel/UCDKpUpUJIRWHJLi3j96MTpQ",
+      "upload_date_extractor": "2026-04-30",
+      "duration_seconds": 2754,
+      "view_count": 169314,
+      "like_count": 7017,
+      "metadata_retrieved_at_utc": "2026-10-15T16:18:01.095754+00:00",
+      "selection": "additional craft comparison",
+      "format": "full special",
+      "language": "en",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          45,
+          210
+        ],
+        [
+          600,
+          665
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    },
+    {
+      "source_id": "S10",
+      "video_id": "CyDLmwSNRmY",
+      "url": "https://www.youtube.com/watch?v=CyDLmwSNRmY",
+      "title": "Prashasti Singh | 2026 Melbourne International Comedy Festival Opening Night",
+      "channel": "TheMelbComedyFest",
+      "channel_url": "https://www.youtube.com/channel/UCCHk0tqatZibFoCfx-1yxxw",
+      "upload_date_extractor": "2026-04-03",
+      "duration_seconds": 218,
+      "view_count": 13345,
+      "like_count": 270,
+      "metadata_retrieved_at_utc": "2026-10-15T16:18:02.753661+00:00",
+      "selection": "additional craft comparison",
+      "format": "festival set",
+      "language": "en-US",
+      "caption_track": "en-orig",
+      "caption_type": "automatic English",
+      "caption_windows_seconds": [
+        [
+          45,
+          210
+        ]
+      ],
+      "picture_inspection": {
+        "method": "six coarse frame samples from a short excerpt",
+        "excerpt_seconds": [
+          120,
+          155
+        ],
+        "approximately_seconds_between_samples": 6
+      },
+      "audio_auditioned": false,
+      "limitations": [
+        "Not a full-special watch-through.",
+        "Caption timestamps do not establish silence or vocal delivery.",
+        "No exact capture or mix settings inferred."
+      ]
+    }
+  ]
+}

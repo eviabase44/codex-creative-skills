@@ -8,7 +8,7 @@ Paths to scripts/assets are relative to this skill's installed root. Run its com
 
 ## Supporting skills
 
-When the named Camera Language, Eye Candy, AI Acting Director, Copycat, Motion Study, UGC Engine or Figma skills are installed and relevant, read them. They are not silently included by this package. If absent, use the relevant portable procedure below and the skill's own detailed references; do not claim the missing skill was applied. If a requested tool route itself is unavailable, complete independent analysis and identify the missing capability before production.
+When the named Camera Language, Eye Candy, AI Acting Director, Copycat, Motion Study, UGC Engine or Figma skills are installed and relevant, read them. Camera Language, Eye Candy, AI Acting Director, Copycat and UGC Engine are now available as sibling folders in this repository; a selective install does not automatically install them. Motion Study and Figma remain external dependencies. If absent, use the relevant portable procedure below and the skill's own detailed references; do not claim the missing skill was applied. If a requested tool route itself is unavailable, complete independent analysis and identify the missing capability before production.
 
 For new photography without the sibling Image Bible installed, use its concise default: warm tactile editorial photography, natural directional light, relaxed purposeful people, believable materials and lived-in settings. Give women equal creative weight across the same roles. Explicit cast, style and reference requirements prevail. Install Image Bible for its actual two-reference selection/remix workflow; never claim to have inspected its library without access.
 
@@ -32,4 +32,4 @@ Copycat v3 samples by elapsed source time at 12 fps; it does not slow native foo
 
 When a brief explicitly uses UGC Engine's app-story workflow, inspect Bible images internally and translate them into written direction; attach only actual story-app visual assets. Do not upload character/location Bible images as generation references for that scoped workflow. Preserve real app artwork and readable interactions. A static screenshot does not prove a working interaction.
 
-Private source databases, workspace links and the full UGC production standard are not bundled. Ask for a required missing source only when the task depends on it; do not imply access or expand account permissions. Skill installation never authorizes external publishing or messages.
+Private source databases and workspace links are not bundled. The full UGC production standard is available when the sibling UGC Engine skill is installed. Ask for a required missing source only when the task depends on it; do not imply access or expand account permissions. Skill installation never authorizes external publishing or messages.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PromptCapture"
+  short_description: "Editable prompt UI and typing videos with sound"
+  default_prompt: "Use $promptcapture to make a typing video from my prompt with the model, timing and typing sound I specify."
