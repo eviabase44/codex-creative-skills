@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 
-def resolve(chain, codex_home, claude_home, marketing_root=None):
+def resolve(chain, codex_home, claude_home, marketing_root=None, pillar=None, separate_app_result=False):
     rows = []
     for skill in chain["skills"]:
         if skill["id"] in chain.get("excluded_skills", []):
@@ -24,7 +24,11 @@ def resolve(chain, codex_home, claude_home, marketing_root=None):
         if skill["source"] == "personal" and found:
             found = found[:1]
         status = "resolved" if len(found) == 1 else "ambiguous" if found else "missing"
-        rows.append({**skill, "status": status, "paths": [str(p) for p in found]})
+        required_for = skill.get("required_for", [])
+        active_route = pillar is None or not required_for or pillar in required_for or (separate_app_result and "separate_app_result" in required_for)
+        rows.append({**skill, "status": status, "paths": [str(p) for p in found],
+                     "active_for_route": active_route,
+                     "required_for_execution": bool(skill["required"] and active_route)})
     return {"name": chain["name"], "skills": rows,
             "excluded_skills": chain.get("excluded_skills", []),
             "tool_connections": "not_checked; verify with live provider at execution"}
@@ -37,12 +41,17 @@ def main():
     parser.add_argument("--codex-home", type=Path,
                         default=Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")))
     parser.add_argument("--claude-home", type=Path, default=Path.home() / ".claude")
+    parser.add_argument("--pillar", choices=["Apps", "Websites", "Agent"],
+                        help="Apply product-route conditional dependencies; omitted means audit all available skills")
+    parser.add_argument("--separate-app-result", action="store_true",
+                        help="Agent result contains a separate app and also needs App Design Library")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
     source = Path(__file__).resolve().parents[1] / "references" / "chain.json"
     chain = json.loads(source.read_text(encoding="utf-8"))
     report = resolve(chain, args.codex_home.expanduser(), args.claude_home.expanduser(),
-                     args.marketing_root.expanduser() if args.marketing_root else None)
+                     args.marketing_root.expanduser() if args.marketing_root else None,
+                     args.pillar, args.separate_app_result)
     if args.json:
         print(json.dumps(report, indent=2, ensure_ascii=False))
     else:
@@ -51,7 +60,7 @@ def main():
             print(f"{row['status'].upper():9} {row['id']}: {suffix}")
         print("Excluded, including nested calls: " + ", ".join(report["excluded_skills"]))
         print("Provider connections: not checked by this file resolver.")
-    return int(any(s["required"] and s["status"] != "resolved" for s in report["skills"]))
+    return int(any(s["required_for_execution"] and s["status"] != "resolved" for s in report["skills"]))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,245 @@
+[
+  {
+    "name": "Arrival",
+    "url": "https://film-grab.com/2019/06/28/arrival/",
+    "id": "FG01",
+    "metadata_text": [
+      "Director: Denis Vilenueve",
+      "Director of Photography: Bradford Young",
+      "Production Design: Patrice Vermette",
+      "Year:  2016"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2019/02/arrival026.jpg",
+        "id": "FG01-1",
+        "bytes": 153089,
+        "sha256": "7e37426ce89eddc061d35c718f13ff7c69202ea615a45766ef36cb56b27ce189"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/arrival022.jpg?bwg=1551281539",
+        "id": "FG01-2",
+        "bytes": 104195,
+        "sha256": "ac2d8d7b53c4fbc3e07ff8f0e24d6f16dbd5867c32439a7d68af08e52091a19b"
+      }
+    ],
+    "credited_cinematographers": "Bradford Young",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG01-1 places an orange-suited figure and a pale board against a much darker field; another figure sits behind. FG01-2 isolates a face inside the helmet, with a pale reflection across the lower visor.",
+    "proposed_transfer": "For a discovery or uncertain encounter, propose a clear hierarchy: readable face or message, limited bright area, subdued surroundings. Preserve the required face/product visibility. Darkness alone is not the technique; controlled attention is.",
+    "limits": "These frames do not establish an exact underexposure value, fixture, lens, camera move, or the timing of the encounter."
+  },
+  {
+    "name": "35 Shots of Rum",
+    "url": "https://film-grab.com/2014/10/23/35-shots-of-rum/",
+    "id": "FG02",
+    "metadata_text": [
+      "Director: Claire Denis",
+      "Director of Photography: Agnès Godard",
+      "Production Design: Arnaud de Moleron",
+      "Year: 2008"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2014/10/03-7.jpg",
+        "id": "FG02-1",
+        "bytes": 174844,
+        "sha256": "3e49dd8e6bbb31e67d67ef718fdd7401068e31ab544ec36d88af8529239ad7bf"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/22%20%287%29.jpg?bwg=1547139245",
+        "id": "FG02-2",
+        "bytes": 122575,
+        "sha256": "30e404d9b7083b89c9e87daa71334748de887fdc489fdd252b876eb2385165b1"
+      }
+    ],
+    "credited_cinematographers": "Agnès Godard",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG02-1 has railway lines converging into depth, with low warm brightness at frame-left. FG02-2 places a close seated figure between a cooler-looking near lamp and a warmer illuminated lamp farther right; her face remains less bright than that background practical.",
+    "proposed_transfer": "For a domestic conversation, propose spatially separated warm/cool areas and a lived-in setting, preserving skin readability. For a journey, use convergence to orient the route. These are two distinct candidate mechanisms, not a requirement to combine train imagery with every intimate scene.",
+    "limits": "A visible lamp does not prove it supplied all the illumination. Motion and focal lengths are unknown."
+  },
+  {
+    "name": "In The Mood For Love",
+    "url": "https://film-grab.com/2013/03/09/in-the-mood-for-love/",
+    "id": "FG03",
+    "metadata_text": [
+      "Director: Wong Kar Wai",
+      "Production Design: William Chang",
+      "Year: 2000"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2013/03/30.jpg",
+        "id": "FG03-1",
+        "bytes": 228298,
+        "sha256": "f97adc9bd47f04a0770638e9cdb9e1ea063c82adabe5900f855318df5a0da0d0"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/22%20%28504%29.jpg?bwg=1547222276",
+        "id": "FG03-2",
+        "bytes": 263496,
+        "sha256": "37e5f933fdcf54742628f3f688503b0e75c61aeaed2e3159fe85ded295234cee"
+      }
+    ],
+    "credited_cinematographers": "Christopher Doyle & Ping Bin Lee",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG03-1 places a sharply legible woman near the left edge with a softer man behind her, surrounded by dark red/brown areas. FG03-2 presents a side-facing man in the right half against red upholstery, with looking space to his left.",
+    "proposed_transfer": "For unspoken tension, propose separated depth planes, a controlled warm color field, and gaze geometry that holds people apart. Preserve the new cast and setting. Treat costume and production-design color as part of the construction, not something a LUT alone supplies.",
+    "limits": "The two frames do not prove a rack focus, camera track, reaction timing, or a universal rule for either credited DP."
+  },
+  {
+    "name": "Paris, Texas",
+    "url": "https://film-grab.com/2010/06/19/paris-texas/",
+    "id": "FG04",
+    "metadata_text": [
+      "Director: Wim Wenders",
+      "Director of Photography: Robby Müller",
+      "Production Design: Kate Altman",
+      "Year: 1984"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2010/06/Paris-Texas-49.jpg",
+        "id": "FG04-1",
+        "bytes": 221487,
+        "sha256": "4face5683624b85c72215e24cdf2757157180c1cd879473e11f1ff9c13305086"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Paris%2C_Texas_22.jpg?bwg=1733843686",
+        "id": "FG04-2",
+        "bytes": 180257,
+        "sha256": "07444c3af36af9d64df4513f43eadaf989baaf95a38a4a2e6e8ee65d6cd6752e"
+      }
+    ],
+    "credited_cinematographers": "Robby Müller",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG04-1 places a pink garment and blonde-haired subject against green/cyan-looking surroundings, with a dark vertical element at left. FG04-2 aligns colored shoes along the lower foreground against a distant city and open blue sky.",
+    "proposed_transfer": "For a character or object reveal, propose one meaningful warm accent against a cooler surrounding field. Use actual wardrobe/objects and their placement. The shoe frame also offers a foreground-to-city scale relation; it is not evidence of a moving reveal.",
+    "limits": "Do not infer that every Paris, Texas scene uses this palette, or recreate its setting when the new story calls for something else."
+  },
+  {
+    "name": "Portrait of a Lady on Fire",
+    "url": "https://film-grab.com/2021/04/23/portrait-of-a-lady-on-fire/",
+    "id": "FG05",
+    "metadata_text": [
+      "Director: Céline Sciamma\nDirector of Photography: Claire Mathon\nProduction Design: Thomas Grézaud\nCostume Design: Dorothée Guiraud\nYear: 2019"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2020/10/Portrait-of-a-Lady-on-Fire-041.jpg",
+        "id": "FG05-1",
+        "bytes": 202928,
+        "sha256": "fcb7508c9d91017cc94785e1899b0da74dd50f87c2c632a60a85f6196afc357e"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/Portrait_of_a_Lady_on_Fire_022.jpg?bwg=1601292400",
+        "id": "FG05-2",
+        "bytes": 88945,
+        "sha256": "1a95a709028b4161c638c66abe18388c0b6abee31f90f29bdb1261efa82359d4"
+      }
+    ],
+    "credited_cinematographers": "Claire Mathon",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG05-1 isolates a standing figure in a dark landscape with a bright patch of fire below. FG05-2 places a seated green-clad figure near the center between two windows, with pale paneled walls and floor lines defining the room.",
+    "proposed_transfer": "Choose either a luminous figure/ground relationship for a decisive moment or balanced environmental portrait framing for attentive stillness. Match the selected mechanism to the scene; the contrasting night and day frames are not one lighting setup.",
+    "limits": "The frames support source placement and composition observations, not exact fixtures, exposure, flame motion, or reaction duration."
+  },
+  {
+    "name": "Ida",
+    "url": "https://film-grab.com/2015/01/23/ida/",
+    "id": "FG06",
+    "metadata_text": [
+      "Director: Pawel Pawlikowski",
+      "Production Design: Marcel Slawinski & Katarzyna Sobanska",
+      "Year: 2013"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2015/01/02-482.jpg",
+        "id": "FG06-1",
+        "bytes": 290226,
+        "sha256": "1a2ec3221674e9c8e8656226874d693d60ed4efd5cbb97e00fd8265608347b89"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/22%20%28492%29.jpg?bwg=1547221766",
+        "id": "FG06-2",
+        "bytes": 171567,
+        "sha256": "4e226ff4e79aec670bc008abb83fb5806e0ac9bded6f35eed4edb182bb0e4397"
+      }
+    ],
+    "credited_cinematographers": "Ryszard Lenczewski & Lukasz Zal",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG06-1 sets a group low in a large pale snowy field, with a dark oval-like ground shape beneath them. FG06-2 contains part of a face inside a rear-view mirror, surrounded by a much softer pale field. Both inspected images are monochrome.",
+    "proposed_transfer": "For vulnerability or withheld information, propose either a large environmental area above small figures or an inset frame revealing only the relevant gaze. Decide which meaning the story supports. Translate the relational geometry deliberately if the delivery is vertical.",
+    "limits": "A reduced headroom convention would undermine the first composition. The mirror frame does not prove a focus pull or who is being watched."
+  },
+  {
+    "name": "The Grand Budapest Hotel",
+    "url": "https://film-grab.com/2014/07/10/the-grand-budapest-hotel/",
+    "id": "FG07",
+    "metadata_text": [
+      "Director: Wes Anderson",
+      "Director of Photography: Robert Yeoman",
+      "Production Design: Adam Stockhausen",
+      "Year: 2014"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2014/07/04.jpg",
+        "id": "FG07-1",
+        "bytes": 436882,
+        "sha256": "38f169ab2c3f2aec6b4c64665a2e95a0f910deaab5f8c79858e74b403db2a80e"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/22%20%281094%29.jpg?bwg=1547465809",
+        "id": "FG07-2",
+        "bytes": 259308,
+        "sha256": "799bbb2a97d1c7b7ad26b8b33386d37ccaafa794a39d899997b95e6e51713b5a"
+      }
+    ],
+    "credited_cinematographers": "Robert Yeoman",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG07-1 organizes a pink hotel facade around a central axis with repeated windows and surrounding elevated terrain. FG07-2 places a stone bridge across the lower middle, its repeated arches beneath an expansive pale sky.",
+    "proposed_transfer": "For formal or storybook clarity, propose a strong architectural axis, repeated shapes, and restrained color families established in the set. Keep the action readable against the pattern. A new subject can occupy this geometry without copying the hotel.",
+    "limits": "These two stills do not establish a whip pan, miniature-production method, aspect-ratio changes elsewhere in the film, or comic timing."
+  },
+  {
+    "name": "The Assassination Of Jesse James By The Coward Robert Ford",
+    "url": "https://film-grab.com/2010/06/17/the-assassination-of-jesse-james-by-the-coward-robert-ford/",
+    "id": "FG08",
+    "metadata_text": [
+      "Director: Andrew Dominik",
+      "Director of Photography: Roger Deakins",
+      "Production Design: Richard Hoover",
+      "Year: 2007"
+    ],
+    "frames": [
+      {
+        "url": "https://film-grab.com/wp-content/uploads/2010/06/05-99.jpg",
+        "id": "FG08-1",
+        "bytes": 152889,
+        "sha256": "5d8e7676f8ccf26b7bfa521c0f45e764e1751bb475971cb3f0a4d309858484de"
+      },
+      {
+        "url": "https://film-grab.com/wp-content/uploads/photo-gallery/21%20%28100%29.jpg?bwg=1547147051",
+        "id": "FG08-2",
+        "bytes": 86507,
+        "sha256": "57659402946015c85442a7edbc884161cfc43776b292201db9284cabb264c6eb"
+      }
+    ],
+    "credited_cinematographers": "Roger Deakins",
+    "inspection_date": "2026-12-01",
+    "inspection_scope": "Two images visually inspected in scaled contact sheets; no source motion inspected.",
+    "observed": "FG08-1 holds a dark-clad central figure against a warm sky and low landscape; detail is softer toward parts of the image edges. FG08-2 places a young man in a narrow clear area at left while a large dark foreground shoulder/body occupies much of the right.",
+    "proposed_transfer": "For a shift from public presence to unequal intimacy, propose contrasting open landscape space with an obstructed over-shoulder relationship. Keep one coherent world and light logic if adapted into a single scene. The contrast between these frames is a new editing idea, not a claim that they are adjacent.",
+    "limits": "Edge softness is visible; its optical cause, exact lens and aperture remain undocumented here."
+  }
+]

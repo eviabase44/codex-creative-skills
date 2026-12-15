@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "product": "base44-superagent",
+  "status": "Portable studio. Supply authorized source media before rendering.",
+  "updated": "2026-12-12",
+  "availability": {
+    "interactiveStudio": true,
+    "videoRenderer": true,
+    "capturedModules": 9,
+    "editableModules": 7,
+    "textSlots": 19,
+    "nativeInteractiveProduct": false
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=nzx7rbeZqMQ",
+    "title": "Move faster with a Base44 Superagent",
+    "path": "assets/source.mp4",
+    "width": 960,
+    "height": 540,
+    "fps": 24,
+    "frameCount": 1488,
+    "sha256": "6dab0ad27e760d03b15f8e83cd9710868a59743dd6ec21f2fbc0889b32490324",
+    "quality": "Cached 960×540 reference, not native HD. No claim of original font files or live product recording.",
+    "audioDuration": 62.016
+  },
+  "sourceScope": "All product shots after 0:17; first product frame 418. Excludes presenter-only footage and testimonial captions.",
+  "modules": [
+    {
+      "id": "opening",
+      "title": "Welcome → Prepare Superagent",
+      "start": 0,
+      "end": 144,
+      "frames": 144,
+      "duration": 6,
+      "sourceSeconds": [
+        0,
+        6
+      ],
+      "timebase": "authored-opening-v1",
+      "kind": "opening",
+      "role": "Approved welcome, story prompt, Base 1, circle tap, match zoom and preparation",
+      "note": "Authored 6-second mobile opening from the supplied screen. Source preparation frames 469–493, then a 15-frame reading hold. Source/result shows the actual inputs.",
+      "posterFrame": 0,
+      "poster": "opening.jpg.png",
+      "preparationSourceRange": [
+        469,
+        494
+      ],
+      "approval": {
+        "approved": true,
+        "date": "2026-12-11",
+        "scope": "Opening layout, Base 1, timing, match-cut and two example stories. New story content still needs review."
+      }
+    },
+    {
+      "id": "activation",
+      "title": "Prepare Superagent",
+      "start": 418,
+      "end": 494,
+      "role": "Three-stage preparation animation",
+      "kind": "product",
+      "frames": 76,
+      "duration": 3.1666666666666665,
+      "sourceSeconds": [
+        17.416666666666668,
+        20.583333333333332
+      ],
+      "posterFrame": 457
+    },
+    {
+      "id": "agent-card",
+      "title": "Choose your agent",
+      "start": 494,
+      "end": 525,
+      "role": "Agent identity card and cursor selection",
+      "kind": "product",
+      "frames": 31,
+      "duration": 1.2916666666666667,
+      "sourceSeconds": [
+        20.583333333333332,
+        21.875
+      ],
+      "posterFrame": 509
+    },
+    {
+      "id": "connections",
+      "title": "Connect the workspace",
+      "start": 525,
+      "end": 619,
+      "role": "Greeting, submitted prompt, response and connection cards",
+      "kind": "product",
+      "frames": 94,
+      "duration": 3.9166666666666665,
+      "sourceSeconds": [
+        21.875,
+        25.791666666666668
+      ],
+      "posterFrame": 572
+    },
+    {
+      "id": "files",
+      "title": "Add context files",
+      "start": 667,
+      "end": 716,
+      "role": "Three attachments move into the composer",
+      "kind": "product",
+      "frames": 49,
+      "duration": 2.0416666666666665,
+      "sourceSeconds": [
+        27.791666666666668,
+        29.833333333333332
+      ],
+      "posterFrame": 690
+    },
+    {
+      "id": "context-montage",
+      "title": "Work context montage",
+      "start": 716,
+      "end": 770,
+      "role": "Source documents and creative work traverse the frame",
+      "kind": "context",
+      "note": "Original campaign imagery; replace source artwork for another story before final use.",
+      "frames": 54,
+      "duration": 2.25,
+      "sourceSeconds": [
+        29.833333333333332,
+        32.083333333333336
+      ],
+      "posterFrame": 742
+    },
+    {
+      "id": "agent-call",
+      "title": "Join a call",
+      "start": 994,
+      "end": 1028,
+      "role": "Superagent participant joins a call grid",
+      "kind": "product",
+      "note": "Original participants remain in full composition. Product-only framing isolates the agent tile after it appears.",
+      "frames": 34,
+      "duration": 1.4166666666666667,
+      "sourceSeconds": [
+        41.416666666666664,
+        42.833333333333336
+      ],
+      "posterFrame": 1011
+    },
+    {
+      "id": "script-result",
+      "title": "Return a script",
+      "start": 1028,
+      "end": 1070,
+      "role": "Typed summary and script attachment with Preview action",
+      "kind": "product",
+      "crop": [
+        447,
+        0,
+        513,
+        540
+      ],
+      "frames": 42,
+      "duration": 1.75,
+      "sourceSeconds": [
+        42.833333333333336,
+        44.583333333333336
+      ],
+      "posterFrame": 1049
+    },
+    {
+      "id": "proactive-message",
+      "title": "Proactive message",
+      "start": 1070,
+      "end": 1117,
+      "role": "Phone conversation with a greeting and suggested action",
+      "kind": "product",
+      "frames": 47,
+      "duration": 1.9583333333333333,
+      "sourceSeconds": [
+        44.583333333333336,
+        46.541666666666664
+      ],
+      "posterFrame": 1094
+    },
+    {
+      "id": "ending",
+      "title": "Superagent UGC ending",
+      "start": 1385,
+      "end": 1488,
+      "role": "User-selected product collage, mascot line-up and Base44 logo",
+      "kind": "ending",
+      "locked": true,
+      "note": "Default for every Superagent UGC unless the current user brief overrides it.",
+      "frames": 103,
+      "duration": 4.291666666666667,
+      "sourceSeconds": [
+        57.708333333333336,
+        62.0
+      ],
+      "posterFrame": 1436
+    }
+  ],
+  "flows": [
+    {
+      "id": "setup",
+      "sequence": [
+        "opening",
+        "agent-card",
+        "connections"
+      ]
+    },
+    {
+      "id": "create",
+      "sequence": [
+        "opening",
+        "files",
+        "script-result"
+      ]
+    },
+    {
+      "id": "proactive",
+      "sequence": [
+        "opening",
+        "proactive-message"
+      ]
+    },
+    {
+      "id": "legacy-setup",
+      "sequence": [
+        "activation",
+        "agent-card",
+        "connections"
+      ],
+      "note": "Historical explicitly requested three-stage source setup; retained for old coverage records."
+    }
+  ],
+  "defaultUgcEnding": {
+    "module": "ending",
+    "sourceStart": 1385,
+    "sourceEndExclusive": 1488,
+    "frames": 103,
+    "duration": 4.291666666666667,
+    "userInstruction": "Append the selected collage → mascots → Base44 visuals once and last. Silent source asset only; final ad retains its own approved audio bed and may carry natural CTA speech. No removed source narration captions.",
+    "audio": "silent",
+    "audioTailSeconds": 0,
+    "audioScope": "source-ending-asset",
+    "sourceVoice": false,
+    "sourceMusic": false,
+    "sourceSfx": false,
+    "sourceNarrationCaptions": false,
+    "finalAdAudio": {
+      "bed": "Keep the ad’s own approved story audio bed continuously through the entire end card.",
+      "cta_voice": "Natural presenter CTA may continue over the ending at native speed and level.",
+      "captions": "Caption the ad’s actual continuing CTA, preserving the full ending composition; never caption removed source speech.",
+      "fade": "A short fade is allowed only at the final output tail, after the CTA; do not fade out at the first ending frame.",
+      "source_audio": false,
+      "requires_total_final_silence": false,
+      "caption_continuing_cta": true
+    },
+    "sourceCaptions": false,
+    "portraitLayout": "mobile_reflow",
+    "portraitAsset": "assets/superagent-ending-mobile-silent.mp4",
+    "portraitFrameMap": "assets/superagent-ending-mobile-frames.json",
+    "portraitAssetSha256": "1d406a2ceb59b6c556cb9428e3978b562dd51f5e9384953f0be7ae7dcfd48168",
+    "portraitEdit": "Full-frame portrait reflow. Remove the campaign table on frames 24–48 with the unobstructed background from frame 23. Preserve Done and the orange mascot. Cut directly from the scatter at 49 to original frame 54 at 50. Keep one fixed scale and center through the shuffle and the four extra hold frames."
+  },
+  "implementation": "../assets/studio",
+  "openingPolicy": {
+    "version": 1,
+    "requiredFor": [
+      "ugc",
+      "prototype"
+    ],
+    "placement": "first product module, once per story",
+    "module": "opening",
+    "nameSlot": "openingName",
+    "promptSlot": "openingPrompt",
+    "modelLabel": "Base 1",
+    "frameMap": "authored 0–103; original source 469–493 at 104–128; hold 493 at 129–143",
+    "audio": "silent asset; final ad owns its approved mix",
+    "parentOwnership": "Individual inserts may defer to parent; complete flows require includeOpening or openingOwner=parent."
+  },
+  "portraitEnding": {
+    "default": "mobile_reflow",
+    "asset": "assets/superagent-ending-mobile-silent.mp4",
+    "provenance": "assets/superagent-ending-mobile-silent.json",
+    "sha256": "1d406a2ceb59b6c556cb9428e3978b562dd51f5e9384953f0be7ae7dcfd48168",
+    "width": 1080,
+    "height": 1920,
+    "frames": 103,
+    "fps": 24,
+    "audio": false,
+    "legacy_option": "endingLayout: legacy_fit",
+    "landscape_source_preserved": true,
+    "method": "Full-frame portrait reflow. Remove the campaign table on frames 24–48 with the unobstructed background from frame 23. Preserve Done and the orange mascot. Cut directly from the scatter at 49 to original frame 54 at 50. Keep one fixed scale and center through the shuffle and the four extra hold frames.",
+    "frameMap": "assets/superagent-ending-mobile-frames.json",
+    "validator": "scripts/mobile_ending.py",
+    "exclude": [
+      "brief-project-campaign-table"
+    ]
+  }
+}

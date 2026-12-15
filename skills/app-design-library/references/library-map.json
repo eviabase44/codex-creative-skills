@@ -1,0 +1,22 @@
+{
+  "format": "example",
+  "references": [
+    {
+      "id": "example-home",
+      "url": "https://example.com/design",
+      "image": "home.png",
+      "credit": "Supply source credit",
+      "dimensions": [
+        1440,
+        1024
+      ],
+      "crop": [
+        0,
+        0,
+        1440,
+        1024
+      ],
+      "role": "Home layout and type hierarchy"
+    }
+  ]
+}

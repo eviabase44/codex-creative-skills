@@ -1,6 +1,15 @@
 # Public package boundaries
 
-The 2026-11-29 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 25 skills, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
+The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
+
+## External inputs
+
+- App Design Library accepts the reader’s own inspected composition. Frame Atlas ships with its original indexing, search and extraction tools. Build or supply a catalog separately.
+- Enterprise Use Cases includes an offline bank reader with a fictional sample. Original story data and authoring archives stay private.
+- PromptCapture uses an anonymized, functional example with vector illustrations and an open font fallback. Supply licensed sound and any comparison clips separately.
+- Superagent Capture includes its renderer and mobile ending verification. Supply authorized media in a private project using the media guide. The legacy alias invokes this studio.
+- UGC Engine keeps the production profiles, narrative checks and coverage tests. Public regression examples are fictional. Account-specific schedules, source locations and historical authorizations do not transfer.
+- Copycat v3 preserves the extracted reference data, expressions and preview media. Native inspection requires a matching project supplied by the user.
 
 ## Deliberate differences from the installed sources
 
@@ -10,10 +19,10 @@ The 2026-11-29 sync covers every non-system skill directory with a top-level `SK
 - Night Ride Film Controls omits private Drive IDs and demo/source media. Its player, version-5 source kit and presets must be supplied separately.
 - Story Prototype Library omits host paths to its separate archive. The 15 builds, screens and videos are not included in this repository.
 - UGC Engine includes its current production/finishing standards and helpers; historical project renders, source recordings, licensed stock audio, runtime environments and model caches are external.
-- PromptCapture includes Geist and Inter with their accompanying license files; proprietary fonts are not bundled.
-- Existing Image Bible, Image Copycat and Copycat v3 public adaptations are retained: materialized location library, portable video paths, private-source omissions, no LoRA weights, relative extracted motion metadata, unchanged native evidence and ZIP-compatible gallery instructions.
+- PromptCapture includes Geist and JetBrains Mono with their accompanying license files; proprietary fonts are not bundled.
+- Existing Image Bible, Image Copycat and Copycat v3 public adaptations are retained: materialized location library, portable video paths, private-source omissions, no LoRA weights, relative extracted motion metadata, native project hashes and ZIP-compatible gallery instructions.
 - Text line endings use LF; Markdown hard breaks are preserved with explicit backslashes where needed. Logs, caches, runtime server URLs, environment files and nested backup packages are excluded.
 
-`sync-manifest.json` records deterministic SHA-256 digests over relative file names and file contents, with one digest for each filtered installed source and one for each distributed skill. Different digests are expected where the public package has the adaptations above. Native AEP snapshots may retain historical paths; their bytes and the published evidence manifest are preserved.
+`sync-manifest.json` records deterministic SHA-256 digests over relative file names and file contents, with one digest for each filtered installed source and one for each distributed skill. Different digests are expected where the public package has the adaptations above. Native AEPs have been removed from this release because they contain historical file paths. The external project digests remain available for matching separately supplied originals.
 
 Installing skills does not install external applications, purchase subscriptions, download licensed media, or authorize production/publishing. Model capabilities must be verified when actually running a workflow.

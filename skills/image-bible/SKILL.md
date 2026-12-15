@@ -1,6 +1,6 @@
 ---
 name: image-bible
-description: Default image workflow using a relevant Image Bible character reference and location reference. Copy their visual construction, then remix the character and exactly five location elements. Carry into photographic keyframes and other skills; explicit user requirements override the corresponding defaults.
+description: "Default warm, tactile editorial photography direction and reference library. For photographic image generation and editing, combine with Realistic Image Craft: actual real-photo inputs, independent scene design, originality review and reference/before/after evidence. Preserve explicit briefs and edit invariants."
 ---
 
 ## Portable installation
@@ -11,11 +11,19 @@ Read [the portable workflow notes](references/portable-workflow.md) for tool req
 
 # Image Bible
 
-The user approved this Image Bible on 2026-09-29 with “awesome. lock all this in.” and “make this the image bible”. The library retains 197 references after honoring five explicit exclusions. They want it applied by default to new images and carried into video direction, including requests handled by other skills.
+The library retains 197 references after honoring five explicit exclusions. They want it applied by default to new images and carried into video direction, including requests handled by other skills.
 
 This skill is saved creative direction and a reference library. A separate experimental SDXL LoRA was trained on 2026-09-29, then recovered, verified locally and backed up on 2026-09-30. The skill itself does not load weights, define a named-person model, or establish source permissions.
 
+## Current photographic image workflow — 2026-12-08
+
+The user rejected close source reconstructions and requested real photographic image inputs plus actual-reference/before/after comparisons for future image requests. For photographic generation/editing, including generated keyframes, read and follow `~/.codex/skills/realistic-image-craft/SKILL.md` and its real-reference protocol. Attach inspected real photos for narrowly defined light, optics and material evidence; design the person/action, camera composition, setting and object arrangement independently. Review each output against every source and reject recognizable re-renderings. Changing a face, crop, background or five objects is insufficient when the source scene remains recognizable.
+
+This current rule supersedes the older copy-two-then-remix procedure and the UGC app-only input restriction for photographic image calls. Retain compatible aesthetics, eligibility/exclusions, requested subjects and authorized preservation edits. Library approval alone is not photographic provenance. Code-first app reconstruction, nonphotographic work and video-only input rules are unaffected. Keep source credits visible; do not promise absolute untraceability. Always deliver actual refs beside honest before/after states as defined in Realistic Image Craft.
+
 ## UGC: descriptive Bible, app-only visual inputs
+
+Historical scope: the current 2026-12-08 rule above governs photographic image calls; the following app-only input rule remains relevant to video-only workflows.
 
 User direction, 30 October 2026, following rejection of staged characters/cameras, robotic monologue and fake-looking visuals. For UGC Engine and its story-app tests, **inspect Image Bible and Location Bible images internally, then translate relevant observations into written direction. Do not attach or upload those images to any generator. Only visual assets from the actual app in the story may be connected as generation references.** This is a deliberate creative choice, not a fallback for missing image-input support.
 
@@ -25,7 +33,7 @@ This scoped rule overrides the default copy-and-attach steps below and their dow
 
 ## Apply the default
 
-For an image request without a conflicting specific direction, automatically use the character-and-location workflow below; do not ask for another style confirmation. The default treatment is warm, tactile editorial photography: motivated natural light, believable skin and materials, relaxed people, layered lived-in places, restrained warm neutrals with olive and faded blue, and selective red or orange accents. Read [the approved guide](references/style-guide.md) when building the prompt or a photographic video brief.
+For a photographic image request, automatically combine this aesthetic direction with the current Realistic Image Craft workflow above; do not ask for another style confirmation. The default treatment is warm, tactile editorial photography: motivated natural light, believable skin and materials, relaxed people, layered lived-in places, restrained warm neutrals with olive and faded blue, and selective red or orange accents. Read [the approved guide](references/style-guide.md) when building the prompt or a photographic video brief.
 
 Keep the requested subject, purpose, format and brand requirements. Workshops are examples, not a requirement to turn every scene into a pottery studio. A request for a logo, diagram, UI, illustration, or exact reference recreation retains that form. A new explicit style request overrides this default without changing the saved preference permanently.
 
@@ -35,7 +43,9 @@ Give the women-focused references equal creative weight to the original collecti
 
 ## Select for the brief; verify the actual result
 
-Apply this gate before choosing the pair and again after generation. The agent performs the review without adding a routine user approval stop.
+For current photographic image calls, use Realistic Image Craft’s independent-design and originality gates. The copy/remix-specific preservation and five-change checks below describe the older workflow, not the current default. Retain their compatible brief-fit and visual-inspection guidance.
+
+Legacy gate: apply this before choosing the pair and again after generation. The agent performs the review without adding a routine user approval stop.
 
 - **Define the visible requirements first.** Extract the requested action, character presentation, location type and scale, furnishing density, architectural character, lighting and output framing. Distinguish explicit requirements from creative assumptions. Preserve the current brief rather than applying a past project's room or casting preference universally.
 - **Compare actual candidates.** Unless the user supplies an exact reference, visually compare a small shortlist for each role. Captions, collection labels and a matching palette are discovery aids, not evidence of fit. Record why the selected image fits and why the nearest alternative loses. An eligible library image can still be unsuitable for this brief.
@@ -44,11 +54,11 @@ Apply this gate before choosing the pair and again after generation. The agent p
 - **Review independently of the prompt.** Inspect the actual result beside both sources and the brief. Evaluate source suitability, character/action credibility, location geometry and scale, light/shadows, framing, the five changes and product fidelity separately. Use observed pass/fail/uncertain findings, not an averaged score. A pretty image, a completed tool call or five visible replacements does not establish overall correctness. Do not excuse extra architecture changes as part of the remix or describe an unverified UI as exact. A still cannot prove motion, reaction timing, speech or interaction.
 - **Correct and disclose.** Fix the failed part within existing iteration authorization; a request for a new image remains a new generation, not an edit of the rejected portrait. Avoid unbounded retries and new spending without authorization. If a material mismatch remains, label the result as a test with that mismatch instead of calling it ready. For each delivery, include compact visual evidence of the actual character and location inputs (previews or direct image links), their IDs and roles, the five planned changes, the submitted prompt and any material observed deviation. Evidence supports review; it does not guarantee subjective approval.
 
-## Copy two references, then remix
+## Legacy copy-two-then-remix procedure
 
 The approved library contains 101 original references (P001–P102, excluding duplicate P083) and 96 women-focused references (W001–W101, excluding W019, W021, W086, W094 and W101). The [index](references/reference-index.json) stores source links, group labels, descriptions, role tags where available and style comparisons. Preview paths in the index resolve from this skill's root, under `assets/references/`.
 
-User direction, 2026-10-29: when asked for an image, unless the request specifies otherwise, pull one relevant character reference and one relevant location reference from the Image Bible. Copy them as the starting construction, then remix the character and exactly five elements in the location. This replaces the earlier single-primary-image workflow. Select the pair for the story, not merely a similar color palette.
+Historical user direction, 2026-10-29, superseded for photographic image calls by the current 2026-12-08 workflow: when asked for an image, unless the request specifies otherwise, pull one relevant character reference and one relevant location reference from the Image Bible. Copy them as the starting construction, then remix the character and exactly five elements in the location. This replaces the earlier single-primary-image workflow. Select the pair for the story, not merely a similar color palette.
 
 1. **Select and inspect both images.** Apply the selection gate above before committing to the pair. Choose a character reference from the retained parent index and a location reference through the location sub-skill, checking live rejections. Open both local images before writing the prompt. Choose a compatible pair for the requested action, setting and emotion. Both references are required in the default workflow; a mood paragraph is insufficient. Use a suitable retained parent image for the location if the location collections lack that setting. If an eligible reference cannot be inspected, disclose the gap instead of claiming the pair was used.
 2. **Copy the two starting constructions.** From the character reference, closely carry over the character presentation: pose/gesture, expression and energy, styling, human proportions, skin/material rendering and photographic treatment. From the location reference, closely copy the spatial structure, viewpoint, depth layers, furnishings, material relationships and lighting. Describe light-source position, direction, softness/hardness, falloff, shadow density and placement, highlights, bounce/fill, exposure, contrast, palette/grade and depth of field. Reconcile the character's illumination with the location's light so they inhabit one believable image. Select another compatible pair if needed; do not average away the references into a generic look or invent camera metadata.

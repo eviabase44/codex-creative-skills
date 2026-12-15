@@ -1,0 +1,6 @@
+interface:
+  display_name: "Frame Atlas"
+  short_description: "Find film references for light, color and framing"
+  default_prompt: "Use $frame-atlas to select and inspect references for this video brief, then carry their visual qualities into original shot direction."
+policy:
+  allow_implicit_invocation: true

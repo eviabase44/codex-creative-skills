@@ -1,0 +1,4 @@
+interface:
+  display_name: "Realistic Image Craft"
+  short_description: "Original photos from real refs, with visible comparisons"
+  default_prompt: "Use $realistic-image-craft with actual real-photo inputs to create an original photograph, check it against close copying, and show the references alongside before and after with verified dimensions."

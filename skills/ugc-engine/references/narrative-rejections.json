@@ -1,0 +1,20 @@
+{
+  "schema": "ugc-narrative-known-rejections-v1",
+  "scope": "Fictional regression examples. Apply each rejection only to its own sample story.",
+  "rejected_passages": [
+    {
+      "id": "workshop-v01-abstract-repeated-premise",
+      "story_id": "example-workshop",
+      "text": "The calendar tells you when. The class gives that date a meaning.",
+      "source": "fictional test fixture",
+      "finding": "Vague claims repeat the premise without showing an action or an outcome."
+    },
+    {
+      "id": "photo-v01-abstract-concrete-placeholder",
+      "story_id": "example-portrait",
+      "text": "Great portraits speak volumes. Make the offer concrete and let the picture start a conversation.",
+      "source": "fictional test fixture",
+      "finding": "Vague claims repeat the premise without showing an action or an outcome."
+    }
+  ]
+}

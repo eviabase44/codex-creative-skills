@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Design Library"
+  short_description: "Story-led app prototypes from saved references"
+  default_prompt: "Use $app-design-library to turn this story into a coded app with context-specific imagery, distinct clickthroughs, and polished motion."

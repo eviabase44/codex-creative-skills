@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enterprise usecases"
+  short_description: "Find enterprise story variants, briefs and hooks"
+  default_prompt: "Use $enterprise-usecases to find stories for one use case and show each description and both hooks."

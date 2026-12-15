@@ -1,4 +1,4 @@
 interface:
   display_name: "UGC Engine"
-  short_description: "One UGC story, three hooks, fully finished videos"
-  default_prompt: "Use $ugc-engine to create one complete story plus two alternate hooks in a single 30-second source reel, then finish all three videos with real app footage, music, centered Geist captions and a CTA-over-logo ending."
+  short_description: "Routed UGC production with a weekly Acquisition profile"
+  default_prompt: "Use $ugc-engine. Select the requested profile: general UGC keeps three hooks; Acquisition uses six stories and two hooks each. Route Apps/Websites through canonical PromptCapture plus App Design Library and Agent through Superagent Capture with its exact103-frame ending once. Finish authorized local edits and present the playable set for review before new UGC HUB publication."

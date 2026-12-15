@@ -1,4 +1,6 @@
 interface:
   display_name: "PromptCapture"
-  short_description: "Editable prompt UI and typing videos with sound"
-  default_prompt: "Use $promptcapture to make a typing video from my prompt with the model, timing and typing sound I specify."
+  short_description: "Modular prompting shots and story app reveals"
+  default_prompt: "Use $promptcapture for the prompting shots in this video, using the script’s person, device and previously built App Design Library app."
+policy:
+  allow_implicit_invocation: true

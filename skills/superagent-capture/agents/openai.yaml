@@ -1,0 +1,6 @@
+interface:
+  display_name: "Superagent Capture"
+  short_description: "Story-specific Superagent opening, flows and ending"
+  default_prompt: "Use $superagent-capture to build story-specific Superagent inserts starting with the approved welcome screen, Base 1 and match-cut into preparation, then use the captured task modules and include the saved silent source ending once, while the final ad keeps its own approved audio bed and optional natural CTA through the end card."
+policy:
+  allow_implicit_invocation: true

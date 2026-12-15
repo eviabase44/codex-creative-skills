@@ -49,28 +49,12 @@ Maintain light direction, color treatment, wardrobe, material texture and releva
 
 ## Prompt integration
 
-For UGC Engine, first apply the [parent skill's UGC exception](../SKILL.md#ugc-descriptive-bible-app-only-visual-inputs): internally inspect the Bible, translate it into written direction and attach only actual story-app visuals. The copy-and-attach template below is for other workflows. UGC uses ordinary phone capture and task-driven performance rather than editorial staging.
+For photographic image creation/editing and generated keyframes, the user's 2026-12-08 correction supersedes the older copy-two-then-remix and app-only-input templates. Read `~/.codex/skills/realistic-image-craft/SKILL.md` and its real-reference protocol. Attach inspected real photography with recorded provenance, assign bounded light/material/optics roles, and design an independent subject/action, composition and setting from the brief. Compare the result against every source for close copying before accepting it. Show the actual references beside honest before/after states, with full images and exact prompts/input order.
 
-Follow [the two-reference workflow](../SKILL.md#copy-two-references-then-remix). For an image request without conflicting specific directions, select and inspect a relevant character image and a relevant location image. Copy their visual construction first, then remix the character and exactly five visible location elements. The directions above help select the pair; they do not replace actually inspecting and using both images.
-
-Use this prompt structure, filling each bracket from the images and story: “Character reference [ID/input 1]: copy [pose, expression, styling and photographic presentation], then remix [specific appearance, hair, wardrobe and action changes] into the story's character. Location reference [ID/input 2]: copy [spatial structure, viewpoint, framing, depth, material relationships and photographic treatment]. Match [observed lighting direction, quality, falloff, shadows/highlights, contrast and palette]; illuminate the character consistently within that space. Change exactly these five location elements: 1. [original → replacement]; 2. [original → replacement]; 3. [original → replacement]; 4. [original → replacement]; 5. [original → replacement]. Keep the remaining spatial and photographic construction close to the location reference. Preserve [explicit subject, cast, brand and continuity requirements].”
-
-Attach both images when supported; otherwise state that the observed breakdown is a text-only translation. Record reference IDs, paths and eligibility in the working brief or handoff. Keep reference metadata and the five-change plan out of on-image text. For photographic keyframes or video briefs, carry the same pair and final remix into the downstream direction, then add action, camera and continuity cues. Preserve established characters and spaces across connected shots instead of introducing five fresh changes every frame.
+Carry this guide's compatible natural-light, tactile-material and unforced-behavior direction into the prompt. Preserve explicit identity/product/edit invariants. Do not require exactly five location changes or copy a reference person's pose, appearance and whole scene as the default. Library eligibility does not certify a real photographic source. The UGC app-only restriction remains scoped to video-only workflows; it does not block the newer requirement for photographic image calls. Code-first app layouts and nonphotographic requests keep their requested medium.
 
 ## Reference and training status
 
 The approved collection contains review previews, source links, individual visual notes and same-group comparison pairs. Online pairs are alternatives, not shot-for-shot copies. Original authorship, photographic versus synthetic provenance, permissions and full-resolution suitability remain unverified.
 
-An experimental SDXL LoRA completed 600 updates on a free Colab T4 using 48 captioned high-resolution sources: 24 from each collection, with all five exclusions omitted. Ten images were reviewed in the first run, and four fresh florist images were reviewed after recovery. The recovered adapter produced photographic women and men at strength 0.4. The first run showed that stronger settings can smear materials and distort hands or furniture. Start experimental use at strength 0.4 and review every result. The recovery run completed on 30 September 2026. Its final weights are verified locally and backed up to Drive. The model SHA-256 is 6707ca74fce1d891bec6986d756e42e91edc80374754f6ab5054024d62b1e865. The installed Codex default continues through instructions and reference selection; its native image generator cannot load the custom weights.
-
-## Explicit exclusions
-
-The user excluded these specific images in the review catalogue. They must not enter positive reference selection or training:
-
-- **W019 · Workwear with a telephone prop**
-- **W021 · Cream clothing on a plain backdrop**
-- **W086 · A playful pose across an office desk**
-- **W094 · Juggling a phone, papers and coffee**
-- **W101 · White clothes on a dark studio stool**
-
-All five are in group F. The four remaining women’s F references remain available. Do not generalize the exclusions into a ban on all fashion photography or clothing colors.
+This package contains direction and reference previews. No model weights are included.

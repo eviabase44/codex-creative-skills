@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "product": "base44-superagent",
+  "projectName": "Maya & Orbit \u2014 Copycat content test",
+  "storyId": "superagent-reference-study",
+  "kind": "ugc",
+  "format": "portrait",
+  "framing": "product",
+  "audio": "silent",
+  "includeEnding": true,
+  "sequence": [
+    "agent-card",
+    "connections",
+    "script-result",
+    "proactive-message"
+  ],
+  "content": {
+    "connected": "Synced...",
+    "amplified": "Organized your work...",
+    "preparing": "Preparing your assistant...",
+    "agentName": "Orbit",
+    "agentStatus": "Ready to help",
+    "greeting": "Hi Maya. Ready when you are.",
+    "intro": "I can help with your campaign work",
+    "prompt": "Connect my Gmail, Calendar and Drive",
+    "response1": "I'll connect Gmail, Google Calendar, and Google Drive",
+    "response2": "so I can organize your campaign schedule and files",
+    "filesPrompt": "Here are the new campaign files",
+    "resultTitle": "Your campaign script is ready:",
+    "resultBody": "Here is your 50-second campaign script.\nEach scene includes visuals and narration.\nIt covers the hook, demo, and final invitation.\nI can make a storyboard next.",
+    "resultSummary": "Wrote a script for your new campaign",
+    "attachment": "Campaign script",
+    "suggestion1": "Email the campaign script",
+    "suggestion2": "Create the campaign storyboard",
+    "phoneGreeting": "Hey Maya",
+    "phoneBody": "The location for tomorrow's campaign is still unconfirmed. Want me to follow up with the venue and hold a backup?",
+    "openingName": "Maya",
+    "openingPrompt": "Turn my campaign brief into a 50-second script with visuals and narration."
+  },
+  "includeOpening": true
+}

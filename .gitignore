@@ -7,3 +7,20 @@ __pycache__/
 server-url.json
 skills/image-copycat/sources/
 work/
+
+# Local source material and runtime state
+*.aep
+*.zip
+*.m4a
+*.mp4
+*.mov
+*.pem
+*.key
+**/local-config.json
+**/drive-manifest.json
+**/cache/
+**/renders/
+**/node_modules/
+skills/frame-atlas/data/
+skills/enterprise-usecases/assets/*.zip
+**/Dazzed*

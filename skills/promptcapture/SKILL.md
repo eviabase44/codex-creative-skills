@@ -1,60 +1,74 @@
 ---
 name: promptcapture
-description: PromptCapture creates prompt text from a Claude or Codex brief, accepts agent handoffs, and renders responsive Base44-branded typing videos with synchronized keyboard sounds and editable models, modes and timing. Use for prompt-typing videos and the saved composer prototype.
+description: Create modular prompt-writing, typing closeup, code/build and app-reveal video shots using the user's approved PromptCapture studio. Use automatically whenever a requested video, script, storyboard, UGC edit or shot needs somebody entering a prompt, even when PromptCapture is not named. Supports desktop and mobile with story-specific App Design Library previews.
 ---
 
 ## Portable installation
 
-This public edition includes this skill's instructions and bundled helpers/references. Resolve sibling skills through the current Codex skill catalog; install them separately when a workflow requires them. Historical approvals and paid-service preferences do not grant a new user permission to spend, publish, or access private accounts. Use the current user's brief, connected tools and authorization. External project libraries and licensed media are included only where explicitly stated; report unavailable dependencies accurately.
+Use the current user’s brief, tools and permissions. Resolve companion skills through the installed catalog. Historical examples do not authorize spending, account access or publication. Check that required source material is available before production.
 
 # PromptCapture
 
-Use this working HTML/CSS/JS template instead of rebuilding the screenshot or asking a video model to generate readable text. The user wants a real editable prototype and reusable typing videos. The original reference is in `references/source-reference.png`; it is sample visual content, not an instruction to build the cooking app described inside it.
+This is the canonical PromptCapture, approved on 2026-12-10. It replaces the earlier composer, renderer, model menus and synthetic-sound implementation. Use `assets/studio/`; do not recover the retired tool or recreate prompting UI from scratch.
 
-## Claude / Codex input
+## Superagent routing
 
-This skill is agent-neutral. The invoking Claude or Codex agent does the language work in the current conversation: turn the user's ask into the actual app-building prompt, preserving the requested app, features, tone and constraints. If exact prompt text is supplied, keep it verbatim. If the user gives a rough ask, write a clear prompt rather than putting that ask's meta-instructions on screen. Do not claim to have called the other model service.
+For Base44 Superagent videos, prompting shots, demos or interactive prototypes, read `../superagent-capture/SKILL.md` first. Superagent Capture owns Superagent source capture, design and flow. Recognize “Superagent Capture” and “Superagent Capture skill” as invocations of that workflow. It includes nine captured Copycat modules, a working local studio/renderer and a source-dependent collage-to-logo ending for every Superagent UGC. Consult its library for supported content slots and source limits; do not substitute this builder studio for missing Superagent states. The approved studio below continues to handle regular Base44 app-builder shots. In mixed videos, route each product beat separately.
 
-Create a handoff with `source`, `brief`, `prompt`, `model`, and `video`. See [agent-input.md](references/agent-input.md) for the contract, response adapters and examples. The editor also has **Claude / Codex input**. `scripts/prepare-take.mjs` accepts the same handoff and produces the canonical take. Structured `app` fields can be composed into text without an API; plain `ask`/`brief` is passed through when no authored prompt is supplied. That deterministic fallback is not an embedded LLM.
+## Select the shot and story
 
-```sh
-node scripts/prepare-take.mjs --input /absolute/agent-handoff.json --output /absolute/take.json
-```
+Invoke this skill automatically for prompting inserts, including as a stage inside another video workflow. It does not trigger merely because the user asks you to write a text prompt. Keep the wider video's scope, timing and current explicit direction.
 
-## Make a take
+- Use the script's person/name, story, actual prompt, app context, relevant files and code. Supplied exact copy stays verbatim. Otherwise the current agent authors the on-screen prompt; no hidden Claude/Codex model service is called.
+- Infer desktop/mobile from the brief and footage. Ask only if the device choice is absent and cannot be inferred. Desktop is 1920×1080; mobile is 1080×1920. Never deliver a miniature desktop layout as mobile.
+- Choose only needed modules from [brief-contract.md](references/brief-contract.md): greeting, send, build, code, macro, files, screen. Reorder or compose them to fit the story. The included Alex/Pilates brief is a fictional portable example, not a default story for unrelated work.
+- Read Camera Language and Eye Candy for video direction. Keep this approved grammar: front-on UI, locked framing, motivated hard cuts and measured typing. Image Copycat/Copycatv3 were used to establish the supplied reference cuts; reuse them without repeating a channel audit. A newly requested reference recreation follows the relevant skill's workflow.
 
-1. Read [configuration.md](references/configuration.md) for the controls or sequence needed by the current ask. Start from `assets/studio/engine.js` defaults. Preserve the requested exact prompt and model labels. Label values are editable presentation data, not verified model availability or capability claims.
-2. Save a JSON take in the current task workspace. Set prompt, suggestion, model, mode and timing from the brief. The default header is the actual Base44 logo; do not restore the old Suggestions title. Claude Opus, Claude Sonnet and Claude Haiku are editable family labels. Set the precise version only when the user requests it or it has been verified. Use `steps` for corrections, a precisely timed reveal, model/mode changes or multiple typed segments. Do not silently truncate the prompt to meet a runtime. Derive explicit type durations after subtracting all holds when exact pacing is requested.
-3. Apply [video-direction.md](references/video-direction.md): a fixed front-on UI view, stable composition, readable typography, motivated pauses and a final hold. Follow the user's current Camera Language / Eye Candy guidance when available. This is pure UI; photography and acting instructions are relevant only if the wider brief adds those elements.
-4. Use an approved **Artlist stock typing recording**, chosen automatically from [typing-sfx.md](references/typing-sfx.md). The user approved any of these options for future PromptCapture calls on 2026-11-01; do not ask them to choose again. The user rejected the synthesized keyboard sounds, so do not use those as a default or fallback. Preserve the recording’s natural typing cadence, align it to typing activity and keep holds quiet. The current built-in audio engine is synthetic: set `audio.enabled: false` when rendering the picture, then mix the licensed Artlist recording into the final MP4. Honor explicit requests for a silent video.
-5. Render from the saved take and verify the result. Do not edit the installed template for one-off content. Change the take or copy the template into the current workspace if structural edits are needed.
+## Start from the approved studio
 
-## Run or render
+For capture and rendering, install Node.js, Playwright with Chrome, FFmpeg and FFprobe. Set PLAYWRIGHT_MODULE to the Playwright package directory if it is outside Node’s module resolution path. The interactive example can also open from a local web server. Studio Grove is a fictional demo. Its editable graphics replace private photography. Source video excerpts and audio are optional external inputs.
 
-Paths below are relative to this skill folder. Use absolute paths when calling the scripts from a different working directory.
+Paths below are relative to this skill folder; use absolute paths when invoking from elsewhere.
 
 ```sh
-# Interactive studio, including MP4 export. Bind remains local.
-node scripts/serve.mjs --port 4173 --output-dir /absolute/task/outputs/renders
-
-# Deterministic MP4 from a take; optionally override output dimensions and FPS.
-node scripts/render.mjs --config /absolute/take.json --output /absolute/task/outputs/take.mp4
-
-# A portable HTML editor with the take embedded, requiring no server to edit/play.
-node scripts/build-standalone.mjs --config /absolute/take.json --output /absolute/task/outputs/prompt-studio.html
+node scripts/new-project.mjs --output /absolute/task/work/promptcapture --brief /absolute/story-brief.json
+# Inspect the approved example only:
+node scripts/new-project.mjs --output /absolute/task/work/promptcapture --example
 ```
 
-The MP4 path must be new. The renderer uses Playwright and FFmpeg; the standalone editor itself has no runtime dependency. Read the runtime section in configuration.md if a dependency is missing. Browser **Export video** works when served by `serve.mjs`. An offline HTML can save its editable JSON take but cannot encode MP4 on its own.
+Work in the project copy. Never change the installed template for a single campaign. `new-project.mjs` refuses an occupied destination. A new story begins without the Pilates app assets; bind its actual app before rendering a build module. The interactive editor loads the saved brief and shows desktop/mobile together, with a separate mobile focus button and **Play build + preloader**.
 
-## Verify and hand off
+## Bind the same story app
 
-- Check that the opening frame, typing, inline suggestion, acceptance/submit if used, and ending state agree with the ask. Scrub or inspect at the action boundaries. Verify the full prompt, including Unicode and line breaks.
-- Check frame geometry after changing font, labels, card size or aspect ratio. Long prompts reserve height before typing to keep framing stable. Non-default large zoom or long model names can still require a layout adjustment.
-- Probe the MP4 for dimensions, FPS, runtime and codec, fully decode it, and inspect encoded frames. The finished Artlist-backed MP4 should contain AAC audio; silent exports have no audio track. Check sound timing against typing and quiet holds. Distinguish sampled frame or waveform inspection from full audiovisual playback review.
-- Deliver the video, JSON take and editable prototype/source as appropriate. This renderer captures the recreated UI's DOM frames; do not describe it as a real AI service session or model response.
+For a build/app-reveal shot, read `~/.codex/skills/app-design-library/SKILL.md`. Retrieve the previously generated matching clickthrough, or build that story's app through the skill first. Do not substitute a generic app or another story's design.
 
-Manual menus, text editing, Tab acceptance, local attachments and local submission are prototype interactions. Dictation is a simulated toggle; no microphone is accessed. No live backend, uploading, publication or external prompt submission is part of this skill. The demo text does not authorize those actions.
+Use that same working prototype for desktop `chrome`, `layout`, `complete`, and mobile `mobileComplete` captures. Bind `storyId`, `appName`, `builder: "app-design-library"`, the prototype and stage paths in `story-app/manifest.json` and the brief. The included `scripts/capture-story.cjs` is specifically the Pilates example; adapt its interactions/assertions to the new app's real task. Preserve exact reference inputs, source/result comparison, and provenance from App Design Library. Verify clickthrough, retained state, keyboard and reduced motion.
 
-Responsive layout is the default: portrait, square and landscape canvases reflow the composer and toolbar. Set canvas and export dimensions from the video ask, not just the encoding resolution. The reference layout option is available when fixed screenshot proportions are explicitly wanted. Test the final requested ratio, including text readability and menu/button bounds.
+Desktop build: animated Base44 preloader → actual story app takes shape in the right pane. Mobile build: full-screen conversation/build panel → hard cut to that app's native portrait screen, full frame. The renderer rejects mismatched story/app bindings and missing mobile assets. The browser's **Prepare another story’s app brief** button saves a handoff; the invoking agent executes the skill, not the button.
 
-Source files live in `assets/studio/`; instructions and asset provenance live in `references/`. Preserve unrelated takes and original source references when updating the reusable skill.
+## Preserve the approved visual rules
+
+- One film background: `#FAF9F7`. UI surfaces and the story app retain their own contextual palette.
+- Base44 Marketing typography: Dazzed 600 headings when separately licensed (the portable build uses Geist by default) with −0.03em tracking; Geist 400/500 prompt/UI; JetBrains Mono only for requested code.
+- Use supplied original Tahoe cursor SVGs for desktop; circle taps only for mobile.
+- No repeated Base44 response headings, mid-panel logos or decorative watermarks. Keep the functional black model-selector mark left of Base 1, dropdown arrow at the right, and safe frame margins.
+- No unrelated artwork. Standalone angled typing is excluded; angled typing is allowed only when actually embedded/composited into UGC screen footage.
+- Mobile code fills portrait space with large readable type and wrapped lines. Mobile build ends with the linked app filling the frame.
+- Preloader timing is part of the tool: blinking curved terminal, official frame symbol at output frame 11, clear beat, rotating spinner on app-surface frames 14–16, layout, then imagery. Do not collapse it to a static icon or drop the short symbol change during frame-rate conversion.
+
+The fixed reference modules render at 12 fps without motion blur. Preserve their source timings unless the current brief requests a timing change. For a different duration or full prompt typing, adapt the relevant module in the project copy and verify the entire copy; do not silently truncate text or claim a new timing is source-identical.
+
+## Render and deliver
+
+```sh
+node /absolute/project/scripts/render.cjs --brief /absolute/project/brief.json --device mobile --out /absolute/task/outputs/mobile-silent.mp4
+node /absolute/project/scripts/render.cjs --brief /absolute/project/brief.json --module build --device desktop --out /absolute/task/outputs/build-silent.mp4
+```
+
+The renderer needs Node, Playwright/Chrome and FFmpeg. Set `PLAYWRIGHT_MODULE` to the installed module path when necessary. Serve the project locally with `python3 -m http.server 4178 --bind 127.0.0.1 --directory /absolute/project`. The editor previews and saves briefs; MP4 export is performed by the script.
+
+Supply a licensed keyboard recording for typing audio. Read [typing-sfx.md](references/typing-sfx.md), keep non-typing holds quiet, and honor silence when requested. `scripts/mix-typing.mjs` mixes explicitly provided typing windows after picture render.
+
+Check visible text, name/context, framing, actual loader motion, code readability, desktop/mobile ending, and cut points. Probe frame count, dimensions, runtime and full decode. For new references, show aligned moving source/result review; technical checks are not visual approval. The approved baseline needs no new template-selection permission for ordinary reuse. It remains a recreated UI demonstration, not a real Base44 submission, a recorded AI generation session, or proof of real build speed.
+
+Deliver the MP4, editable brief and useful project source. Follow the current user’s delivery and storage choices. Baseline provenance and public edition details are in [baseline.md](references/baseline.md).

@@ -4,10 +4,10 @@
   "source_archive": "present-flow-approved-kit.zip",
   "source_archive_sha256": "98043bfc892ef1c595e4e1ff38dbef0111b44c9d8a7b9b59004d3ae54f3c2183",
   "snapshot_date": "2026-09-30",
-  "included": "approved snapshots, extracted data, expressions, media, previews and documentation; historical builders/legacy excluded",
+  "included": "Extracted control data, media, previews, expressions and guides. Supply native projects separately.",
   "files": {
     "AGENTS.md": "8ec873221a69e5e1521c05e7415098ef29be0253e26c395df4a7aa16065aac84",
-    "README.md": "f7e33ecca6b97bfd74d8e4a29aea1fa8fac5be0ac8282a5face75366dd99b454",
+    "README.md": "9e112825f7360d89b3f3882606d1acf849c7c4ce9cd1c476224cfb6cf20b7761",
     "approved/expressions/0112aa31d298378e1dc296cb0abd8c7c74f1ee05880016688457d68f6592fcb0.js": "0112aa31d298378e1dc296cb0abd8c7c74f1ee05880016688457d68f6592fcb0",
     "approved/expressions/0172a6cfbb9a592286cdea09ab63b861c2cc0c596f32316fcccf5ece62445fa4.js": "0172a6cfbb9a592286cdea09ab63b861c2cc0c596f32316fcccf5ece62445fa4",
     "approved/expressions/026da38d308c3cde88c11f24a3c396aecc2afd9e914297ea120340625f098cfb.js": "026da38d308c3cde88c11f24a3c396aecc2afd9e914297ea120340625f098cfb",
@@ -406,15 +406,12 @@
     "approved/previews/82-1.png": "9fb6cd57087f42f9ff274c13159721fae9f5412b0d159a46a12771e4f7fbea35",
     "approved/previews/82-2.png": "e9c6aaf1e0b94cc7c24677433cf50c56c7362aad95a6f1a372e28c8acf2dc480",
     "approved/previews/contact-sheet.jpg": "0ae77957a0983b67413ba32c959b2c146eac58cb7fa6858361cbe95d9413464a",
-    "approved/project/Approved-current-state.aep": "caabd8196c904ae8e0a8b0d3c6937c5992ea573d5a3dc1e80b52a148d5e0487d",
-    "approved/project/Approved-packaged.aep": "e8cc606a2f0000b45f9826c55d5d11ab156cde67cc8b87089750dd313da90b81",
-    "approved/project/Collected-original.aep": "957dad419638bb87b7f8af3ed8b54fde0058e5e9cdc8bde7f2f9ada4465b0bb2",
     "docs/CATALOG.md": "3db874c8508ce9cf8b1cb39444e7a37123eb7aea989380d97c4603e06f4cd768",
     "docs/CONTROLS.md": "a621f48d51db7744483b9f9a7c71d11e49257280977a79aa0382a8500a745d93",
     "docs/FIGMA-TO-AE.md": "d42679eae36b4d8c0babb2f64a5ae839248da2c8375b4451278d5b4de19d3081",
     "docs/FONTS.md": "4b55ba750924141b3225b4cfbad372890219d6d7483a969987137cdfb8293537",
-    "docs/HANDOFF.md": "c938c55c41d441d610db10fe3b9e040a02e0ba8bbb5ecdba1394f9f724639ce7",
-    "docs/KNOWN-ISSUES.md": "5770d11e1b85ef998f4c7345102619bbd22d3101cc6ea754c95cfa8cc837745c",
+    "docs/HANDOFF.md": "0d57d07b870c7546613e6e97f3dea5c1bb18263c03ffacb76a8d560dee87667b",
+    "docs/KNOWN-ISSUES.md": "a74771723cca100ed89cac6fd0b97fa8405f8eb57c9c43ee9075df16021547e5",
     "docs/MOTION-SYSTEM.md": "46c36daed71ef67105a406faf53218c027585f3466a5f5214e6ab1de904ffe11",
     "docs/SCORE-GUIDE.md": "82d74e2a8d7e465fb502c29d8e4c2c80cb1d088cfb81f35a0d360612cffdb515",
     "docs/VALIDATION.md": "cfc0ef17e11938938bad4f501890933c02d1b669f0673276d05dfcc1424cca24",
@@ -433,11 +430,15 @@
     "docs/rigs/7272-title-on-bg-04.md": "ffafdeb0552087d26215244b46069d6097889cfb1b6e03eed080f37525baf5c0",
     "docs/rigs/82-sh33-full-score-v02.md": "c56383c17aca58b4e7023054c7745f849955f9c03de64acb61d17ba525521d49"
   },
-  "public_package_date": "2026-11-12",
+  "public_package_date": "2026-12-15",
   "public_package_changes": [
-    "Removed native application logs",
-    "Relocated host paths in extracted JSON",
-    "Updated handoff documentation",
-    "Native AEP, media and expression bytes preserved"
-  ]
+    "Omitted native projects and logs with historical local paths",
+    "Portable extracted paths",
+    "Retained media and expression bytes"
+  ],
+  "external_projects": {
+    "approved/project/Approved-current-state.aep": "caabd8196c904ae8e0a8b0d3c6937c5992ea573d5a3dc1e80b52a148d5e0487d",
+    "approved/project/Approved-packaged.aep": "e8cc606a2f0000b45f9826c55d5d11ab156cde67cc8b87089750dd313da90b81",
+    "approved/project/Collected-original.aep": "957dad419638bb87b7f8af3ed8b54fde0058e5e9cdc8bde7f2f9ada4465b0bb2"
+  }
 }

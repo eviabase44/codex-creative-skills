@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+const args={};for(let i=2;i<process.argv.length;i+=2)args[process.argv[i].replace(/^--/,'')]=process.argv[i+1];
+if(!args.audio||!args.input||!args.output||!args.windows)throw Error('Use --input SILENT --output NEW_FINAL --windows JSON --audio LICENSED_FILE');
+if(fs.existsSync(args.output))throw Error('Output already exists; select an intentional new output.');
+const windows=JSON.parse(fs.readFileSync(args.windows,'utf8'));if(!Array.isArray(windows)||!windows.length||windows.some(x=>!Array.isArray(x)||x.length!==2||x.some(n=>!Number.isFinite(n))||x[0]<0||x[1]<=x[0]))throw Error('Windows must be [[start,end],...] in seconds');
+const probe=spawnSync('ffprobe',['-v','error','-show_entries','format=duration','-of','json',args.input],{encoding:'utf8'});if(probe.status!==0)throw Error(probe.stderr);const duration=Number(JSON.parse(probe.stdout).format.duration);if(!Number.isFinite(duration)||windows.some(x=>x[1]>duration+.001))throw Error('Typing windows exceed video duration');
+const audio=path.resolve(args.audio);if(!fs.existsSync(audio))throw Error('Supply an available licensed recording');
+const gate=windows.map(([a,b])=>`between(t,${a},${b})`).join('+');
+fs.mkdirSync(path.dirname(path.resolve(args.output)),{recursive:true});
+const r=spawnSync('ffmpeg',['-v','error','-n','-i',args.input,'-stream_loop','-1','-i',audio,'-filter_complex',`[1:a]atrim=duration=${duration},asetpts=PTS-STARTPTS,volume='if(${gate},0.24,0)':eval=frame,afade=t=out:st=${Math.max(0,duration-.06)}:d=0.06[a]`,'-map','0:v:0','-map','[a]','-c:v','copy','-c:a','aac','-b:a','128k','-t',String(duration),'-movflags','+faststart',args.output],{stdio:'inherit'});if(r.status!==0)throw Error('FFmpeg failed');
+fs.writeFileSync(args.output+'.audio.json',JSON.stringify({recording:path.basename(audio),windows,gain:.24,duration},null,2));console.log(args.output);

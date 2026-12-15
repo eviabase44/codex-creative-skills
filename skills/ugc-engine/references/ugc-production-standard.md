@@ -2,6 +2,10 @@
 
 Saved user flow,1 November2026. This consolidates the October tests and current approved structure. Apply to every UGC Engine stage. Later explicit user instructions override this standard. Historical originals are archived in the source workspace, not active rules.
 
+## Profile and product precedence
+
+The general UGC defaults below retain three hooks and three ads. [Acquisition](acquisition-profile.md) explicitly uses six stories/two hooks each/12ads at1080×1920 and measured product timing, with polished motivated handheld reference direction. [Product routing](product-routing.md) overrides builder-only product and ending rules for Superagent. Record any non-applicable generic gate with the selected profile/route reason and the replacement evidence, never mark it a pass without evidence. Acquisition source generation is Happy Wan45 only; Convo2 is the sole spoken writing style for new runs. Creator-first remains the default. For an explicitly selected Acquisition visual_hook_first test, U02 begins with a short same-story physical action and then the actual presenter before product; use the hash-bound conditional coverage contract instead of failing solely because frame zero is physical. Cinematic crew-style motivated handheld direction is valid for this Acquisition profile; the older general phone-only U06 rule does not override it.
+
 ## Structure and asset boundaries
 
 One30s source reel contains a full story (~24s) and two alternate openings (~3s each). Assemble three complete ads from measured returned speech. Alternates replace the whole primary opening and jump directly to the prompt. Main product starts6.000s; alternate prompt starts after its own opening. Final exports may be shorter; no padding or accelerated speech.
@@ -17,7 +21,7 @@ PromptCapture renders the first-time “Build a…” prompt, aligned to VO. It 
 | U01 Early brand | Main spoken Base44 complete by5s,near that beat; brand in both alternate openings. | Actual word timing/pronunciation,not a logo alone. |
 | U02 Speaking creator | Immediate conversational camera address,visible synchronized mouth movement,and a return to the creator. | Speaking ranges and AV review; narration over silent posing fails. |
 | U03 Later device reveal | Reveal actual-app-reference device after the full-screen prompt/build passage,with readable face/device relationship. | Static reference provenance,actual native shot and timeline. No imposed2–3s reveal. |
-| U04 Genuine product actions | Same functioning app before state→visible input→corresponding result. | Actual capture and action timestamps; raster prototypes/screenshots alone fail. |
+| U04 Product proof | Apps/Websites: same functioning app before→input→result. Superagent: canonical observed task/result modules with truthful recreation provenance. | Actual app capture/timestamps, or Superagent exact brief/source-output frame map and moving comparison. Neither proves a live agent execution. |
 | U05 Clean eye area | Natural skin texture,no invented scars/birthmarks/eyebrow cuts/freckle or blemish continuity anchors near eyes. | Cast brief and close-frame inspection. |
 | U06 Common multi-shot UGC | Always multiple motivated phone-camera angles: casual direct address,creator jump cuts,short device/action coverage. | Plausible phone supports/operator,eyelines,screen direction and ordinary movement. No polished crew moves. |
 | U07 Relevant sound | Story-fitting Artlist melodic/instrumental music,Steven Beddall only for now; action-specific SFX. | Artist/source/version,cues,intelligible dialogue and actual review limits. |
@@ -31,12 +35,14 @@ PromptCapture renders the first-time “Build a…” prompt, aligned to VO. It 
 | U15 Devices | iPhone17 or MacBook,hand-sized and plausibly gripped; no “MacBook17.” | Device scale/contact/continuity. Verify exact hardware claims if needed. |
 | U16 App interaction | Short native visible touch followed by causally matching genuine full-screen action/result. | Native hand/screen credibility plus actual recording. No tracked UI/hand masks. |
 | U17 Voice/cadence | Request ElevenLabs v4 through BaseStudio UGC; direct thought groups,emphasis,breaths,pace and interruption recovery. | Exact dialogue,exposed settings,actual audio review. Requested model is not independently verified backend. |
-| U18 Prompt and designed join | First-time “Build a…” PromptCapture typing matches explanation VO,then designed match/action cut. | Exact take,text,timing,A/B join evidence. Arbitrary cut is not a geometric match cut. |
-| U19 Clean product plate | Full-screen prompt/build explanation and actual same-app result; readable UI without device frames/presenter clutter. | PromptCapture demonstration provenance plus genuine working-app capture. Show real build progress only if actually recorded; never relabel a slideshow as building. |
+| U18 Routed prompt and join | Apps/Websites: canonical PromptCapture. Superagent: canonical Superagent Capture modules. Match explanation VO and preserve source timing/geometry. | Exact take/brief/text/frame map and final joins. No builder substitution or invented Agent UI. |
+| U19 Clean product plate | Readable route-appropriate product proof and same-story result. Source-derived composition appears in the edited ad. | Canonical capture provenance plus actual app interaction where applicable; Superagent source/output comparisons. No unrelated source artwork, invented build progress or live-agent claim. |
+
+Additional route gates: R01 canonical skill/studio; R02 every retained source asset relevant; R03 source/output motion, text and transition review; R04 route-specific ending exactly once; R05 exact approval allowlist before new Hub publication. See [product routing](product-routing.md).
 
 ## Story and performance
 
-Writer delivers a causal story before the shot list: one person wants something,takes a motivated app action,and gets a visible payoff. Each sentence depends on the preceding sentence. A rearrangeable list of features is not a story. Fictional presenters cannot claim “I built”,“my app”,“I made this app”,“I told it” or invented customer history. Use truthful second-person invitations; ordinary present-tense scene reactions are allowed.
+Convo2 supplies the spoken voice and causal story before the shot list: one person wants something,takes a motivated app action,and gets a visible payoff. Each sentence depends on the preceding sentence. A rearrangeable list of features is not a story. Fictional presenters cannot claim “I built”,“my app”,“I made this app”,“I told it” or invented customer history. Use truthful second-person invitations; ordinary present-tense scene reactions are allowed.
 
 Begin in an everyday task with speech arriving promptly. Cooking may begin mid-nibble; new concepts need their own motivated action. Don't add chewing waits,pose-and-smile setups or perform one gesture per clause. Lens contact carries a thought; glances follow actual objects/screen/interruptions. No permanent smile,metronomic gaps,announcer emphasis,automatic upspeak,random fidgets or forced stutters/laughs.
 
@@ -52,6 +58,6 @@ Phone scale stays natural against fingers/face/torso; do not push/enlarge it for
 
 ## Captions, logo and verification
 
-Apply [finishing standard](finishing-standard.md) to every export: Geist visible glyphs centered inside dark boxes,equal safe padding,frame/platform clearance,actual speech timing. Final CTA starts on camera; picture cuts to the original logo animation while that sentence continues unbroken,including “Base44” over logo. End promptly after the words/animation resolve. Remove foley for actions trimmed away.
+Apply [finishing standard](finishing-standard.md), including its Superagent ending override, to every export: Geist visible glyphs centered inside dark boxes,equal safe padding,frame/platform clearance,actual speech timing. Final CTA starts on camera; picture cuts to the original logo animation while that sentence continues unbroken,including “Base44” over logo. End promptly after the words/animation resolve. Remove foley for actions trimmed away.
 
 Record each gate as planned/pass/fail/blocked/unverified with actual source ranges. Separate technical decode/metadata,ASR,sampled visuals and full audiovisual playback. A prompt,tool success or transcript cannot establish audible cadence,lip sync,screen interaction or music fit. Preserve accepted files and report genuine gaps. Local repairs stay local; paid regeneration follows the run's explicit budget/retry authorization.

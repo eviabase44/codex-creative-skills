@@ -1,19 +1,24 @@
 # Creative skills for Codex
 
-25 separate skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Synchronized from the installed custom skill collection on **2026-11-29**. System skills and third-party plugin packages are outside this repository's scope.
+33 separate skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Synchronized from the installed custom skill collection on **2026-12-15**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
 | [AI Acting Director](skills/ai-acting-director/SKILL.md) | Direct observable performance, gaze, gesture and reactions. |
+| [App Design Library](skills/app-design-library/SKILL.md) | Build a story-specific interactive prototype from an inspected reference you supply. |
+| [Average Joe](skills/average-joe/SKILL.md) | Write a candid conversation between a person on camera and a friend behind it. |
 | [Camera Language](skills/camera-language/SKILL.md) | Plan framing, lenses, movement, light and continuity. |
 | [Captain Hook](skills/captain-hook/SKILL.md) | Generate and curate evidence-led hooks with automated output validation. |
 | [Continuity Supervisor](skills/continuity-supervisor/SKILL.md) | Track character, wardrobe, props, geography and action across shots. |
-| [Convo](skills/convo/SKILL.md) | Write conversational spoken scripts and presenter riffs. |
 | [Convo2](skills/convo2/SKILL.md) | Write natural personal stories, Shorts and creator demos; includes the latest November references. |
-| [Copycat](skills/copycat/SKILL.md) | Recreate supplied motion through reference-frame editing and original timing. |
-| [Copycat2](skills/copycat2/SKILL.md) | Adapt reference motion with tested samples and fidelity checks. |
+| [Convo](skills/convo/SKILL.md) | Write conversational spoken scripts and presenter riffs. |
 | [Copycat v3](skills/copycatv3/SKILL.md) | Rebuild reference sequences with editable artwork, measured motion and the Present Flow kit. |
+| [Copycat2](skills/copycat2/SKILL.md) | Adapt reference motion with tested samples and fidelity checks. |
+| [Copycat](skills/copycat/SKILL.md) | Recreate supplied motion through reference-frame editing and original timing. |
+| [Enterprise Use Cases](skills/enterprise-usecases/SKILL.md) | Search, validate and adapt stories from your own bank. Includes a fictional example. |
 | [Eye Candy](skills/eye-candy/SKILL.md) | Choose story-motivated visual techniques and cuts from an indexed technique library. |
+| [FilmGrab](skills/filmgrab/SKILL.md) | Choose a visual treatment and study the frames behind it using a searchable film index. |
+| [Frame Atlas](skills/frame-atlas/SKILL.md) | Build, search and verify your own local cinematography catalog and image bundles. |
 | [Hybrid Editing](skills/hybrid-editing/SKILL.md) | Plan replacements while preserving source action, timing and camera movement. |
 | [I'm Not Creative](skills/im-not-creative/SKILL.md) | Develop creative directions through a structured ideation workflow. |
 | [Image Bible](skills/image-bible/SKILL.md) | Direct photography using 197 retained photo references and 700 saved location records/previews. |
@@ -23,9 +28,12 @@
 | [Night Ride Film Controls](skills/night-ride-film-controls/SKILL.md) | Reuse the Night Ride player and film treatment; requires a separately supplied source/preset library. |
 | [Performance & Lip Sync Director](skills/performance-lipsync-director/SKILL.md) | Plan dialogue performance, lip sync and continuity. |
 | [PromptCapture](skills/promptcapture/SKILL.md) | Create editable prompt-typing demos with a bundled browser studio and rendering helpers. |
+| [Realistic Image Craft](skills/realistic-image-craft/SKILL.md) | Plan original photography with real references, provenance and source comparisons. |
 | [Standup](skills/standup/SKILL.md) | Write and direct stand-up performance with coherent stage and audience behavior. |
 | [Story Prototype Library](skills/story-prototype-library/SKILL.md) | Retrieve and adapt the 15-build story library; requires the separate asset archive. |
 | [Storyboard Samurai](skills/storyboard-samurai/SKILL.md) | Develop visual storyboards and production handoffs. |
+| [Superagent Capture](skills/superagent-capture/SKILL.md) | Compose verified product flows, mobile openings and endings from supplied media. |
+| [Superagent PromptCapture](skills/superagent-promptcapture/SKILL.md) | Route the legacy name to Superagent Capture. |
 | [UGC Engine](skills/ugc-engine/SKILL.md) | Coordinate app-story production, real app recordings, timing, captions and finishing. |
 | [Video Finishing Handoff](skills/video-finishing-handoff/SKILL.md) | Prepare edit, sound, captions, delivery and finishing checks. |
 | [Video Object Insertion](skills/video-object-insertion/SKILL.md) | Plan object insertion with identity, geometry, lighting and occlusion checks. |
@@ -37,7 +45,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 25 skill folders listed in README.md
+Use $skill-installer to install all 33 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -64,7 +72,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 25 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 33 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.
@@ -104,17 +112,17 @@ Copycat v3 retains the author's full-library workflow as its default; specify a 
 | Requirement | When needed |
 |---|---|
 | An image generation/editing tool | Creating or adapting raster artwork. The skills do not include an API key or service subscription. |
-| Python 3.10+ | Local helpers and installer. Python helpers use the standard library. |
+| Python 3.10+ | Local helpers and installer. Some media helpers also require Pillow and NumPy. |
 | FFmpeg and FFprobe on PATH | Video frame extraction, encoding and technical checks. |
 | Figma connection | Copycat v3's editable Figma route or native design editing. |
-| Adobe After Effects and separately licensed fonts | Native evaluation of the Present Flow AEPs; documented requirements are in the kit. |
+| Adobe After Effects and separately licensed fonts | Native evaluation requires a separately supplied matching AEP. See the kit guide. |
 | Original reference videos | Image Copycat extraction and source-sequence recreation. Public film URLs and original hashes are included; the full films are not. |
 
 Image Copycat shortlisting works immediately. For extraction, set `BASE44_SOURCE_DIR` to your folder containing the indexed original videos. A different encode must be deliberately inspected and reindexed; the helper rejects mismatched hashes.
 
 Each folder is independently installable; workflows can require companion skills, which a selective install does not automatically install. Camera Language, Eye Candy, AI Acting Director, Copycat and UGC Engine are included in this collection. Motion Study, Figma integrations and Marketing OS/brand plugins remain external dependencies. A skill requiring an unavailable tool or source must report that limitation.
 
-PromptCapture includes its studio and Geist/Inter fonts with their licenses. Its rendering route additionally requires Node.js, Playwright/Chromium and FFmpeg; see its own setup instructions. UGC caption helpers require Pillow and numpy. Proprietary fonts such as Dazzed must be supplied separately.
+PromptCapture includes its modular studio, a fictional booking demo, Geist and JetBrains Mono with license files. Its rendering route additionally requires Node.js, Playwright/Chromium and FFmpeg; see its own setup instructions. UGC caption helpers require Pillow and numpy. Proprietary fonts such as Dazzed must be supplied separately.
 
 Night Ride Film Controls and Story Prototype Library include their workflow instructions, **not** the private source/preset/demo or 15-build media archives. Supply those libraries separately through an authorized location. Historical UGC project assets and licensed Artlist audio are also external. Private Drive restore IDs, Figma/Slack links, internal marketing metrics and the author's private design database are not included. No LoRA weights are included or loaded.
 
@@ -140,6 +148,8 @@ python3 skills/image-bible/locations/library/launch_review.py --open
 
 ## Public package notes
 
-The original three-skill edition was packaged on 2026-11-12. The 2026-11-29 sync adds the remaining 22 custom skills, including their latest local updates, and updates the installer/catalog. The existing Image Bible, Image Copycat and Copycat v3 content already matched the local versions apart from deliberate public-package adaptations; those adaptations and the ZIP gallery-launch fix are retained. See [sync-manifest.json](sync-manifest.json) for source/package checksums and [PACKAGING.md](PACKAGING.md) for portability differences. It keeps them separate, materializes the linked location library, removes logs/caches and private workspace locators, and makes indexed video paths portable. Extracted motion metadata uses relative paths. Native AEP snapshots and authored expression/media bytes are preserved; AEPs may retain historical source paths and require relinking to the bundled media on another device.
+The December 15 release adds eight packages and refreshes Image Bible, PromptCapture and UGC Engine. Superagent PromptCapture is a compatibility alias. The public edition keeps private libraries, project archives and local settings out of distribution. See [package boundaries](PACKAGING.md) for inputs you supply, and [the manifest](sync-manifest.json) for source and package checksums.
+
+Frame Atlas builds an index with [these steps](skills/frame-atlas/references/retrieval.md). The [enterprise reader](skills/enterprise-usecases/SKILL.md) accepts local JSON or ZIP files. For Superagent Capture, [prepare authorized source media](skills/superagent-capture/assets/studio/MEDIA.md) in an isolated project copy before rendering.
 
 The reference material is shared for the skill workflow. See [NOTICE.md](NOTICE.md) for the distinction between installing these skills and rights in reference media. Historical approval records concern the original reference choices; they do not approve a new user's generated work or authorize publication.

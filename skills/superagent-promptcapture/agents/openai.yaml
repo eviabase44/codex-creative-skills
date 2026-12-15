@@ -1,0 +1,6 @@
+interface:
+  display_name: "Superagent Capture (legacy alias)"
+  short_description: "Redirect the old name to Superagent Capture"
+  default_prompt: "Use $superagent-capture for this Superagent task."
+policy:
+  allow_implicit_invocation: false

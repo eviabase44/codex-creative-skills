@@ -1,5 +1,5 @@
 {
-  "schema": "ugc-engine-flow-v5",
+  "schema": "ugc-engine-flow-v6",
   "date": "2026-11-01",
   "status": "saved_by_user_as_current_ugc_engine",
   "production_unit": {
@@ -28,7 +28,7 @@
       "Build around your ingredients with Base44."
     ],
     "shared_body": "Tell it you want dinner ideas using what's already in your fridge. Chickpeas, tomatoes and lemon juice? Okay, yum. Go build your own dinner app on Base44.",
-    "onscreen_first_prompt": "Build a cooking app that suggests dinner ideas using what\u2019s already in my fridge.",
+    "onscreen_first_prompt": "Build a cooking app that suggests dinner ideas using what’s already in my fridge.",
     "engineering_build_brief": "work/test02-paired/demo/original-build-message.txt",
     "authorship": "No invented personal build/use history for the fictional presenter."
   },
@@ -74,7 +74,8 @@
     "promptcapture": "fresh first-time demo prompt typed in local recreated UI",
     "actual_app_recordings": "exact product behavior in full-screen cutaways",
     "artlist": "Story-fitting catalog music and action-specific SFX for local sound finishing",
-    "finishing": "Geist speech captions and actual referenced Base44 outro, locally applied after hook assembly."
+    "finishing": "Geist speech captions and actual referenced Base44 outro, locally applied after hook assembly.",
+    "superagent_capture": "Canonical observed-source Agent UI with isolated exact brief and source/output frame mapping; not live agent execution."
   },
   "assembly": {
     "main": "primary opening + shared body; picture cuts during final CTA to original logo while voice continues",
@@ -98,18 +99,25 @@
       "output": "brief"
     },
     {
-      "id": "app_proof",
+      "id": "product_route",
       "depends_on": [
         "brief"
       ],
-      "output": "verified_actions_and_source_assets"
+      "output": "selected_profile_product_canonical_studio_and_ending_owner"
+    },
+    {
+      "id": "product_proof",
+      "depends_on": [
+        "product_route"
+      ],
+      "output": "verified_same_story_app_or_canonical_superagent_source_proof"
     },
     {
       "id": "story",
       "depends_on": [
-        "app_proof"
+        "product_proof"
       ],
-      "output": "modular_story_and_three_openings"
+      "output": "modular_story_and_selected_profile_hook_count"
     },
     {
       "id": "direction",
@@ -121,18 +129,41 @@
     {
       "id": "assets",
       "depends_on": [
-        "app_proof",
+        "product_proof",
         "story",
         "direction"
       ],
-      "output": "static_app_image_promptcapture_walkthrough"
+      "output": "routed_canonical_capture_brief_frame_map_and_product_assets"
+    },
+    {
+      "id": "narrative_editorial_gate",
+      "depends_on": [
+        "story",
+        "direction",
+        "product_proof"
+      ],
+      "output": "exact_variant_script_packet_hashes_and_independent_root_editorial_decision",
+      "checks": [
+        "concrete_problem_action_payoff",
+        "dated_hook_evidence_not_performance",
+        "actual_prototype_claim_and_shot_mapping",
+        "current_skill_hashes",
+        "connected_nonrepetitive_contextual_language",
+        "full_frame_canonical_ending",
+        "separate_editorial_review_no_unresolved_findings",
+        "fresh_validate_narrative_before_submission"
+      ]
     },
     {
       "id": "preflight",
       "depends_on": [
-        "assets"
+        "assets",
+        "narrative_editorial_gate"
       ],
-      "output": "prepared_payload_and_applicable_authorization"
+      "output": "prepared_payload_and_applicable_authorization",
+      "checks": [
+        "requested_flow_modules_have_planned_picture_windows"
+      ]
     },
     {
       "id": "generation",
@@ -163,7 +194,7 @@
         "assembly",
         "sound"
       ],
-      "output": "three_standalone_ads"
+      "output": "selected_profile_standalone_ad_count"
     },
     {
       "id": "captions_outro",
@@ -178,7 +209,17 @@
       "depends_on": [
         "captions_outro"
       ],
-      "output": "checked_files_review_and_zip"
+      "output": "checked_files_review_and_zip",
+      "checks": [
+        "each_final_variant_visibly_covers_requested_modules_in_order_with_decoded_frame_review"
+      ]
+    },
+    {
+      "id": "review_publication",
+      "depends_on": [
+        "qa_delivery"
+      ],
+      "output": "exact_user_approved_allowlist_then_verified_hub_routes_preserving_prior_published_versions"
     }
   ],
   "remaining_gaps": [
@@ -188,13 +229,14 @@
     "First main Base44 ends around5.14s by ASR"
   ],
   "repair_routing": {
-    "prompt_text_or_timing": "local PromptCapture rerender",
+    "prompt_text_or_timing": "Local rerender in routed canonical capture skill: PromptCapture for builder, Superagent Capture for Agent.",
     "wrong_hook_join": "local edit ranges",
     "incorrect_product_response": "real app/capture stage",
     "unusable_acting_or_generated_words": "direction/generation within applicable new authorization",
     "codec_or_decode": "local export",
     "music_fit_or_sfx_or_mix": "Artlist selection/local sound finishing; no automatic performance rerender",
-    "caption_or_outro": "Local caption timing/placement or source-trim finishing; no new performance generation."
+    "caption_or_outro": "Local caption timing/placement or source-trim finishing; no new performance generation.",
+    "wrong_agent_ui": "Local canonical Superagent Capture project/render + edit; keep approved performer footage when usable."
   },
   "source_artifacts": [
     "Test-16-run.json",
@@ -241,7 +283,7 @@
     "duration_seconds": 2,
     "applied_to_all_three": true,
     "ending": "L-cut during final CTA; native voice continues over the original logo",
-    "default_for_every_ugc_version": true,
+    "default_for_every_ugc_version": false,
     "main_logo_start_seconds": 20.625,
     "source_reference": "Test-16-Centered-captions/finishing-manifest.json",
     "caption_layout": {
@@ -251,7 +293,8 @@
       "line_gap_at_720p": 12,
       "minimum_frame_margin_at_720p": 40,
       "scale_with_resolution": true
-    }
+    },
+    "applies_to": "regular Apps/Websites only; Superagent has its exact103frame ending"
   },
   "saved_date": "2026-11-01",
   "acceptance_scope": "Workflow saved; historical per-file QA limits remain and unseen new videos are not creatively approved.",
@@ -277,5 +320,313 @@
       "iPhone 17"
     ],
     "extra_voice_file_count": 0
+  },
+  "updated": "2026-12-12",
+  "historical_example_note": "Test16 fields and artifacts remain historical. For new runs use profiles.json and product-routing.md; example timings/720p/three outputs and regular outro do not override Acquisition/Superagent.",
+  "profiles_file": "references/profiles.json",
+  "product_routes": {
+    "Apps": {
+      "product": "base44-builder",
+      "capture_skill": "promptcapture",
+      "capture_skill_path": "~/.codex/skills/promptcapture/SKILL.md",
+      "design_skill": "app-design-library",
+      "design_skill_path": "~/.codex/skills/app-design-library/SKILL.md",
+      "ending": "regular-base44-cta-logo",
+      "proof": "Actual working same-story initial/action/result recording and source-derived composition visible in final edit."
+    },
+    "Websites": {
+      "product": "base44-builder",
+      "capture_skill": "promptcapture",
+      "capture_skill_path": "~/.codex/skills/promptcapture/SKILL.md",
+      "design_skill": "app-design-library",
+      "design_skill_path": "~/.codex/skills/app-design-library/SKILL.md",
+      "ending": "regular-base44-cta-logo",
+      "proof": "Actual working same-story initial/action/result recording and source-derived composition visible in final edit."
+    },
+    "Agent": {
+      "product": "base44-superagent",
+      "capture_skill": "superagent-capture",
+      "capture_skill_path": "~/.codex/skills/superagent-capture/SKILL.md",
+      "canonical_studio": "~/.codex/skills/superagent-capture/assets/studio",
+      "ending": "superagent-collage-mascots-base44",
+      "proof": "Canonical decoded-source modules, exact story brief and full source/output frame mapping. Marketing UI recreation, not live agent execution."
+    }
+  },
+  "superagent_ending": {
+    "source_url": "https://www.youtube.com/watch?v=nzx7rbeZqMQ",
+    "source_start_frame": 1385,
+    "source_end_exclusive": 1488,
+    "source_end_inclusive": 1487,
+    "source_fps": 24,
+    "source_frame_count": 103,
+    "duration_seconds": 4.291666666666667,
+    "occurrences_per_complete_ad": 1,
+    "position": "last",
+    "preserve": "Original visual motion, logo, color and content; fit the complete composition.",
+    "inserts": "An insert may omit the ending only when the parent final edit appends this exact ending once.",
+    "audio_join": "Use the silent source ending asset; keep the ad’s own approved story audio bed continuously through the ending. Natural CTA voice may continue over the card. Fade only at final output tail; never restore source ending audio from legacy settings.",
+    "caption": "No captions for removed source narration. Caption the ad’s own actual continuing CTA while keeping the ending composition clear.",
+    "audio": "silent",
+    "source_audio": false,
+    "audio_tail_seconds": 0,
+    "audio_scope": "source_ending_asset_only",
+    "source_asset_path": "~/.codex/skills/superagent-capture/assets/studio/assets/superagent-ending-silent.mp4",
+    "final_ad_audio": {
+      "bed": "Keep the ad’s own approved story audio bed continuously through the entire end card.",
+      "cta_voice": "Natural presenter CTA may continue over the ending at native speed and level.",
+      "captions": "Caption the ad’s actual continuing CTA, preserving the full ending composition; never caption removed source speech.",
+      "fade": "A short fade is allowed only at the final output tail, after the CTA; do not fade out at the first ending frame.",
+      "source_audio": false,
+      "requires_total_final_silence": false,
+      "caption_continuing_cta": true
+    }
+  },
+  "acquisition_profile": {
+    "stories": 6,
+    "pillars": {
+      "Apps": 2,
+      "Websites": 2,
+      "Agent": 2
+    },
+    "hooks_per_story": 2,
+    "finished_ads": 12,
+    "output": {
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "fps": 24,
+      "container": "mp4"
+    },
+    "main_product_cut_seconds": null,
+    "timing": "Measured hooks and spoken task beats govern the edit; generic three-opening/6-second defaults do not override this profile.",
+    "source_generation": "Happy Wan45 only until explicit user change; live capability/quote verification required; no silent substitution or duplicate uncertain jobs.",
+    "schedule_intent": {
+      "change_schedule_in_this_workflow": false
+    },
+    "render_authorization": "Carry current explicit session approval for all video generations within its scope; preserve provider quotes, retry limits and submission log. This profile does not create unlimited future spending authority.",
+    "publication_gate": "All local preparation, captures and edits proceed; new UGC HUB uploads/code/data/deployment wait for explicit review approval of the exact deliverables.",
+    "manual_performance_scoring": null,
+    "presenter_age_range": [
+      28,
+      40
+    ],
+    "presenter_regions": [
+      "USA",
+      "Canada"
+    ],
+    "production_style": "Polished urban work settings; cinematic motivated handheld movement, specific YouTube/camera/Eye Candy references and useful physical inserts; concise natural speech.",
+    "agent_requested_flow_coverage": {
+      "request_must_be_recorded": true,
+      "ad_opening_policy": {
+        "version": "creator-first-v1",
+        "scope": "complete_ugc",
+        "first_picture_role": "creator",
+        "first_picture_frame": 0,
+        "product_start_frame": "positive integer per variant; measured from native speech",
+        "narration": "Same native speaker continues across the picture cut, with gap-free voice EDL and reviewed join.",
+        "duration": "May expand to preserve presenter opening and readable product pacing; no forced previous length or sped-up speech/UI.",
+        "standalone_product_assets": "Not complete ads; may start at their own product frame zero.",
+        "applies_when": "Default when no explicitly selected supported opening mode overrides it.",
+        "profile_mode_overrides": {
+          "acquisition-weekly/visual_hook_first": {
+            "version": "physical-visual-first-v1",
+            "selection_requires": {
+              "profile": "acquisition-weekly",
+              "opening_mode": "visual_hook_first",
+              "explicit_brief": true
+            },
+            "scope": "explicit selected test/treatment; not universal default or presumed user acceptance",
+            "picture_order": [
+              "physical_opening",
+              "creator",
+              "product"
+            ],
+            "creator_start_frame": "positive integer per variant, after physical action and before product",
+            "product_start_frame": "integer strictly greater than creator_start_frame, measured from native speech",
+            "first_product": "canonical routed product opener; Superagent opening144frames once",
+            "evidence": "same-story source path/SHA/native ranges plus decoded final-hash-bound physical action/creator/product proof",
+            "narration": "Native voice may start immediately over physical opener; same speaker continues on presenter and over product; Base44 complete by5s of each hook; no speedup",
+            "reference": "references/requested-flow-coverage.md"
+          }
+        }
+      },
+      "complete_setup_when_requested": {
+        "flow": "setup",
+        "required_order": [
+          "opening",
+          "agent-card",
+          "connections"
+        ],
+        "canonical_frame_counts": [
+          144,
+          31,
+          94
+        ],
+        "fps": 24,
+        "verify_in": "each final variant picture EDL, native narration join and actual decoded frames",
+        "source_inventory_is_sufficient": false,
+        "opening_timebase": "authored-opening-v1",
+        "opening_position": "first product shot, after UGC presenter, once per story"
+      },
+      "standalone_insert_scope": "Standalone inserts defer complete-ad opening mode and canonical greeting coverage to parent.",
+      "other_flows": "Every new complete story prefixes approved opening once before relevant canonical task modules.",
+      "legacy_setup": "Only explicitly requested legacy-setup, with request reference; never a fallback for the current greeting opening. Historical activation-first v05 evidence is superseded, not a current delivery requirement.",
+      "reference": "references/requested-flow-coverage.md"
+    },
+    "source_model_policy": {
+      "provider_model": "happy_wan",
+      "duration_seconds": 45,
+      "standing_user_choice": true,
+      "alternative_requires_explicit_user_change": true,
+      "native_audio": true,
+      "generated_music": false
+    },
+    "writing_policy": {
+      "sole_spoken_style": "convo2",
+      "brand_accuracy_review": "current Marketing Writer/Brand Voice/canon and spoken-video guidance",
+      "hook_review": "Captain Hook inside Convo2 voice; exact2hooks, samebody",
+      "average_joe_production": "retired",
+      "fake_personal_testimony": false
+    },
+    "opening_mode_policy": {
+      "default": "creator_first",
+      "supported_explicit_mode": "visual_hook_first",
+      "physical_policy": {
+        "version": "physical-visual-first-v1",
+        "selection_requires": {
+          "profile": "acquisition-weekly",
+          "opening_mode": "visual_hook_first",
+          "explicit_brief": true
+        },
+        "scope": "explicit selected test/treatment; not universal default or presumed user acceptance",
+        "picture_order": [
+          "physical_opening",
+          "creator",
+          "product"
+        ],
+        "creator_start_frame": "positive integer per variant, after physical action and before product",
+        "product_start_frame": "integer strictly greater than creator_start_frame, measured from native speech",
+        "first_product": "canonical routed product opener; Superagent opening144frames once",
+        "evidence": "same-story source path/SHA/native ranges plus decoded final-hash-bound physical action/creator/product proof",
+        "narration": "Native voice may start immediately over physical opener; same speaker continues on presenter and over product; Base44 complete by5s of each hook; no speedup",
+        "reference": "references/requested-flow-coverage.md"
+      }
+    },
+    "reuse_policy": {
+      "prior_rejected_footage": "inspected same-story physical B-roll only",
+      "forbidden": [
+        "old dialogue",
+        "old hooks",
+        "speaking lip movements",
+        "complete ad reuse"
+      ],
+      "canonical_product_assets": "reuse only after current same-story claims/name/geometry/frame coverage checks",
+      "historical_evidence": "preserve"
+    }
+  },
+  "publication_gate": "Review exact current deliverable allowlist before new Hub uploads/code/data/deployment; local production is authorized and prior accepted published files are preserved.",
+  "requested_module_coverage": {
+    "request_must_be_recorded": true,
+    "ad_opening_policy": {
+      "version": "creator-first-v1",
+      "scope": "complete_ugc",
+      "first_picture_role": "creator",
+      "first_picture_frame": 0,
+      "product_start_frame": "positive integer per variant; measured from native speech",
+      "narration": "Same native speaker continues across the picture cut, with gap-free voice EDL and reviewed join.",
+      "duration": "May expand to preserve presenter opening and readable product pacing; no forced previous length or sped-up speech/UI.",
+      "standalone_product_assets": "Not complete ads; may start at their own product frame zero.",
+      "applies_when": "Default when no explicitly selected supported opening mode overrides it.",
+      "profile_mode_overrides": {
+        "acquisition-weekly/visual_hook_first": {
+          "version": "physical-visual-first-v1",
+          "selection_requires": {
+            "profile": "acquisition-weekly",
+            "opening_mode": "visual_hook_first",
+            "explicit_brief": true
+          },
+          "scope": "explicit selected test/treatment; not universal default or presumed user acceptance",
+          "picture_order": [
+            "physical_opening",
+            "creator",
+            "product"
+          ],
+          "creator_start_frame": "positive integer per variant, after physical action and before product",
+          "product_start_frame": "integer strictly greater than creator_start_frame, measured from native speech",
+          "first_product": "canonical routed product opener; Superagent opening144frames once",
+          "evidence": "same-story source path/SHA/native ranges plus decoded final-hash-bound physical action/creator/product proof",
+          "narration": "Native voice may start immediately over physical opener; same speaker continues on presenter and over product; Base44 complete by5s of each hook; no speedup",
+          "reference": "references/requested-flow-coverage.md"
+        }
+      }
+    },
+    "complete_setup_when_requested": {
+      "flow": "setup",
+      "required_order": [
+        "opening",
+        "agent-card",
+        "connections"
+      ],
+      "canonical_frame_counts": [
+        144,
+        31,
+        94
+      ],
+      "fps": 24,
+      "verify_in": "each final variant picture EDL, native narration join and actual decoded frames",
+      "source_inventory_is_sufficient": false,
+      "opening_timebase": "authored-opening-v1",
+      "opening_position": "first product shot, after UGC presenter, once per story"
+    },
+    "standalone_insert_scope": "Only explicitly requested insert modules; parent complete UGC owns its creator-first and opening coverage.",
+    "other_flows": "Every new complete story prefixes approved opening once before relevant canonical task modules.",
+    "legacy_setup": "Only explicitly requested legacy-setup, with request reference; never a fallback for the current greeting opening. Historical activation-first v05 evidence is superseded, not a current delivery requirement.",
+    "reference": "references/requested-flow-coverage.md"
+  },
+  "ad_opening_policy": {
+    "version": "creator-first-v1",
+    "scope": "complete_ugc",
+    "first_picture_role": "creator",
+    "first_picture_frame": 0,
+    "product_start_frame": "positive integer per variant; measured from native speech",
+    "narration": "Same native speaker continues across the picture cut, with gap-free voice EDL and reviewed join.",
+    "duration": "May expand to preserve presenter opening and readable product pacing; no forced previous length or sped-up speech/UI.",
+    "standalone_product_assets": "Not complete ads; may start at their own product frame zero.",
+    "applies_when": "Default when no explicitly selected supported opening mode overrides it.",
+    "profile_mode_overrides": {
+      "acquisition-weekly/visual_hook_first": {
+        "version": "physical-visual-first-v1",
+        "selection_requires": {
+          "profile": "acquisition-weekly",
+          "opening_mode": "visual_hook_first",
+          "explicit_brief": true
+        },
+        "scope": "explicit selected test/treatment; not universal default or presumed user acceptance",
+        "picture_order": [
+          "physical_opening",
+          "creator",
+          "product"
+        ],
+        "creator_start_frame": "positive integer per variant, after physical action and before product",
+        "product_start_frame": "integer strictly greater than creator_start_frame, measured from native speech",
+        "first_product": "canonical routed product opener; Superagent opening144frames once",
+        "evidence": "same-story source path/SHA/native ranges plus decoded final-hash-bound physical action/creator/product proof",
+        "narration": "Native voice may start immediately over physical opener; same speaker continues on presenter and over product; Base44 complete by5s of each hook; no speedup",
+        "reference": "references/requested-flow-coverage.md"
+      }
+    }
+  },
+  "spoken_writing_policy": {
+    "skill": "convo2",
+    "authority": "sole spoken-script style for new productions",
+    "average_joe": "retired as production branch; prior rejected footage physical B-roll only"
+  },
+  "narrative_gate": {
+    "reference": "references/narrative-gate.md",
+    "validator": "scripts/validate_narrative.py",
+    "fail_closed": true,
+    "technical_pass_is_not_editorial_approval": true,
+    "separate_reviewer_required": true,
+    "generation_authority": "Existing run authorization only; gate adds no spending or publication authority"
   }
 }

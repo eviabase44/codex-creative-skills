@@ -10,7 +10,7 @@ The `Opening 2` layer in `Title_on_BG_02` produced a property traversal exceptio
 
 ## Media collection — resolved
 
-The two mounted-drive textures initially stalled during collection. The user supplied local copies in Downloads; both were collected and relinked. All 36 file-backed footage items now resolve inside `approved/media`. Original/current-state snapshots retain provenance links intentionally; use `Approved-packaged.aep` for handoff. Fonts are not bundled.
+The two mounted-drive textures initially stalled during collection. The user supplied local copies in Downloads; both were collected and relinked. All 36 file-backed footage items now resolve inside `approved/media`. Native AEPs are supplied separately. Fonts are not bundled.
 
 ## Validation scope
 

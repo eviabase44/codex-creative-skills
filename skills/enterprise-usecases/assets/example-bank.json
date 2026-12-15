@@ -1,0 +1,50 @@
+{
+  "bank_id": "fictional-example",
+  "records": [
+    {
+      "story_id": "sample-invoice",
+      "script_id": "UC004-AJ1",
+      "use_case_id": "UC004",
+      "use_case_name": "Invoice review",
+      "department": "Finance",
+      "writer_skill": "Convo 2",
+      "title": "The missing approval",
+      "product_type": "app",
+      "creator_role": "Bookkeeper",
+      "setting": "Office",
+      "story_description": "I built a deadline tracker so our team can see which invoices still need approval.",
+      "tldr": "I built a deadline tracker so our team can see which invoices still need approval.",
+      "build_prompt": "Show open invoices by due date and let me assign reviewers.",
+      "product_route": "app",
+      "beats": [
+        "Open due list",
+        "Assign reviewer",
+        "Confirm status"
+      ],
+      "prototype_brief": {
+        "on_screen_task": "Assign a reviewer and check that the invoice stays assigned after reload."
+      },
+      "hooks": [
+        {
+          "id": "A",
+          "text": "I made a deadline tracker in Base44.",
+          "type": "Build reveal",
+          "target_seconds": 5,
+          "estimated_seconds": 5
+        },
+        {
+          "id": "B",
+          "text": "Missed another deadline? Try this Base44 tracker.",
+          "type": "Problem call-out",
+          "target_seconds": 5,
+          "estimated_seconds": 5
+        }
+      ],
+      "scripts": {
+        "A": "I made a deadline tracker in Base44. I sort by due date, pick the invoice and assign a reviewer. Now I can see who has it.",
+        "B": "Missed another deadline? Try this Base44 tracker. I sort by due date, pick the invoice and assign a reviewer. Now I can see who has it."
+      }
+    }
+  ],
+  "editorial_flags": {}
+}

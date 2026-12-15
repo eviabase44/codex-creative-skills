@@ -1,0 +1,8860 @@
+{
+  "frame_map": [
+    {
+      "output_frame": 0,
+      "source_asset_frame": 0,
+      "original_source_frame": 1385,
+      "pts": 0.0,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 1,
+      "source_asset_frame": 1,
+      "original_source_frame": 1386,
+      "pts": 0.041666666666666664,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 2,
+      "source_asset_frame": 2,
+      "original_source_frame": 1387,
+      "pts": 0.08333333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 3,
+      "source_asset_frame": 3,
+      "original_source_frame": 1388,
+      "pts": 0.125,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 4,
+      "source_asset_frame": 4,
+      "original_source_frame": 1389,
+      "pts": 0.16666666666666666,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 5,
+      "source_asset_frame": 5,
+      "original_source_frame": 1390,
+      "pts": 0.20833333333333334,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 6,
+      "source_asset_frame": 6,
+      "original_source_frame": 1391,
+      "pts": 0.25,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 7,
+      "source_asset_frame": 7,
+      "original_source_frame": 1392,
+      "pts": 0.2916666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 8,
+      "source_asset_frame": 8,
+      "original_source_frame": 1393,
+      "pts": 0.3333333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 9,
+      "source_asset_frame": 9,
+      "original_source_frame": 1394,
+      "pts": 0.375,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 10,
+      "source_asset_frame": 10,
+      "original_source_frame": 1395,
+      "pts": 0.4166666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 11,
+      "source_asset_frame": 11,
+      "original_source_frame": 1396,
+      "pts": 0.4583333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 12,
+      "source_asset_frame": 12,
+      "original_source_frame": 1397,
+      "pts": 0.5,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 13,
+      "source_asset_frame": 13,
+      "original_source_frame": 1398,
+      "pts": 0.5416666666666666,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 14,
+      "source_asset_frame": 14,
+      "original_source_frame": 1399,
+      "pts": 0.5833333333333334,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 15,
+      "source_asset_frame": 15,
+      "original_source_frame": 1400,
+      "pts": 0.625,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 16,
+      "source_asset_frame": 16,
+      "original_source_frame": 1401,
+      "pts": 0.6666666666666666,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 17,
+      "source_asset_frame": 17,
+      "original_source_frame": 1402,
+      "pts": 0.7083333333333334,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 18,
+      "source_asset_frame": 18,
+      "original_source_frame": 1403,
+      "pts": 0.75,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 19,
+      "source_asset_frame": 19,
+      "original_source_frame": 1404,
+      "pts": 0.7916666666666666,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 20,
+      "source_asset_frame": 20,
+      "original_source_frame": 1405,
+      "pts": 0.8333333333333334,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 21,
+      "source_asset_frame": 21,
+      "original_source_frame": 1406,
+      "pts": 0.875,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 22,
+      "source_asset_frame": 22,
+      "original_source_frame": 1407,
+      "pts": 0.9166666666666666,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 23,
+      "source_asset_frame": 23,
+      "original_source_frame": 1408,
+      "pts": 0.9583333333333334,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ]
+    },
+    {
+      "output_frame": 24,
+      "source_asset_frame": 24,
+      "original_source_frame": 1409,
+      "pts": 1.0,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 25,
+      "source_asset_frame": 25,
+      "original_source_frame": 1410,
+      "pts": 1.0416666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 26,
+      "source_asset_frame": 26,
+      "original_source_frame": 1411,
+      "pts": 1.0833333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 27,
+      "source_asset_frame": 27,
+      "original_source_frame": 1412,
+      "pts": 1.125,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 28,
+      "source_asset_frame": 28,
+      "original_source_frame": 1413,
+      "pts": 1.1666666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 29,
+      "source_asset_frame": 29,
+      "original_source_frame": 1414,
+      "pts": 1.2083333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 30,
+      "source_asset_frame": 30,
+      "original_source_frame": 1415,
+      "pts": 1.25,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 31,
+      "source_asset_frame": 31,
+      "original_source_frame": 1416,
+      "pts": 1.2916666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 32,
+      "source_asset_frame": 32,
+      "original_source_frame": 1417,
+      "pts": 1.3333333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 33,
+      "source_asset_frame": 33,
+      "original_source_frame": 1418,
+      "pts": 1.375,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 34,
+      "source_asset_frame": 34,
+      "original_source_frame": 1419,
+      "pts": 1.4166666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 35,
+      "source_asset_frame": 35,
+      "original_source_frame": 1420,
+      "pts": 1.4583333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 36,
+      "source_asset_frame": 36,
+      "original_source_frame": 1421,
+      "pts": 1.5,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 37,
+      "source_asset_frame": 37,
+      "original_source_frame": 1422,
+      "pts": 1.5416666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 38,
+      "source_asset_frame": 38,
+      "original_source_frame": 1423,
+      "pts": 1.5833333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 39,
+      "source_asset_frame": 39,
+      "original_source_frame": 1424,
+      "pts": 1.625,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 40,
+      "source_asset_frame": 40,
+      "original_source_frame": 1425,
+      "pts": 1.6666666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 41,
+      "source_asset_frame": 41,
+      "original_source_frame": 1426,
+      "pts": 1.7083333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 42,
+      "source_asset_frame": 42,
+      "original_source_frame": 1427,
+      "pts": 1.75,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 43,
+      "source_asset_frame": 43,
+      "original_source_frame": 1428,
+      "pts": 1.7916666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 44,
+      "source_asset_frame": 44,
+      "original_source_frame": 1429,
+      "pts": 1.8333333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 45,
+      "source_asset_frame": 45,
+      "original_source_frame": 1430,
+      "pts": 1.875,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 46,
+      "source_asset_frame": 46,
+      "original_source_frame": 1431,
+      "pts": 1.9166666666666667,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 47,
+      "source_asset_frame": 47,
+      "original_source_frame": 1432,
+      "pts": 1.9583333333333333,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 48,
+      "source_asset_frame": 48,
+      "original_source_frame": 1433,
+      "pts": 2.0,
+      "layers": [
+        {
+          "layer": "context",
+          "source_rect": [
+            108,
+            0,
+            245,
+            131
+          ],
+          "destination": [
+            76,
+            100
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "schedule",
+          "source_rect": [
+            475,
+            0,
+            220,
+            91
+          ],
+          "destination": [
+            584,
+            200
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "footage",
+          "source_rect": [
+            720,
+            0,
+            240,
+            134
+          ],
+          "destination": [
+            584,
+            470
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "activation",
+          "source_rect": [
+            76,
+            171,
+            243,
+            125
+          ],
+          "destination": [
+            70,
+            505
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "gmail",
+          "source_rect": [
+            396,
+            151,
+            245,
+            176
+          ],
+          "destination": [
+            66,
+            850
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "script",
+          "source_rect": [
+            823,
+            137,
+            137,
+            116
+          ],
+          "destination": [
+            650,
+            825
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "workflow",
+          "source_rect": [
+            0,
+            345,
+            246,
+            137
+          ],
+          "destination": [
+            63,
+            1240
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "spreadsheet",
+          "source_rect": [
+            250,
+            400,
+            130,
+            140
+          ],
+          "destination": [
+            700,
+            1165
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "followup",
+          "source_rect": [
+            510,
+            374,
+            245,
+            142
+          ],
+          "destination": [
+            68,
+            1570
+          ],
+          "scale": 1.55
+        },
+        {
+          "layer": "mockup",
+          "source_rect": [
+            848,
+            310,
+            112,
+            230
+          ],
+          "destination": [
+            674,
+            1480
+          ],
+          "scale": 1.55
+        }
+      ],
+      "clean_rect": [
+        696,
+        1164,
+        894,
+        1276
+      ],
+      "removed_overlay": "brief-project-campaign-table",
+      "replacement_background_frame": 23
+    },
+    {
+      "output_frame": 49,
+      "source_asset_frame": 49,
+      "original_source_frame": 1434,
+      "pts": 2.0416666666666665,
+      "layers": [
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            503,
+            29,
+            40,
+            41
+          ],
+          "destination_center": [
+            652.1235999999999,
+            316.8274
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "schedule"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            127,
+            81,
+            38,
+            40
+          ],
+          "destination_center": [
+            130.1368,
+            305.98120000000006
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "context"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            739,
+            129,
+            36,
+            40
+          ],
+          "destination_center": [
+            669.7004000000001,
+            710.9028000000001
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "footage"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            831,
+            195,
+            41,
+            40
+          ],
+          "destination_center": [
+            730.2994,
+            939.6444
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "script"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            401,
+            247,
+            46,
+            46
+          ],
+          "destination_center": [
+            146.32000000000002,
+            1026.7072
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "gmail"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            515,
+            473,
+            34,
+            42
+          ],
+          "destination_center": [
+            154.94240000000002,
+            1704.6656
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "followup"
+        },
+        {
+          "layer": "source-mascot",
+          "source_rect": [
+            814,
+            494,
+            42,
+            42
+          ],
+          "destination_center": [
+            691.8516000000001,
+            1745.0220000000002
+          ],
+          "scale": 1.5292000000000001,
+          "source_group": "mockup"
+        }
+      ]
+    },
+    {
+      "output_frame": 50,
+      "source_asset_frame": 54,
+      "original_source_frame": 1439,
+      "pts": 2.0833333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 51,
+      "source_asset_frame": 55,
+      "original_source_frame": 1440,
+      "pts": 2.125,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 52,
+      "source_asset_frame": 56,
+      "original_source_frame": 1441,
+      "pts": 2.1666666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 53,
+      "source_asset_frame": 57,
+      "original_source_frame": 1442,
+      "pts": 2.2083333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 54,
+      "source_asset_frame": 58,
+      "original_source_frame": 1443,
+      "pts": 2.25,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 55,
+      "source_asset_frame": 59,
+      "original_source_frame": 1444,
+      "pts": 2.2916666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 56,
+      "source_asset_frame": 60,
+      "original_source_frame": 1445,
+      "pts": 2.3333333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 57,
+      "source_asset_frame": 61,
+      "original_source_frame": 1446,
+      "pts": 2.375,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 58,
+      "source_asset_frame": 62,
+      "original_source_frame": 1447,
+      "pts": 2.4166666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 59,
+      "source_asset_frame": 63,
+      "original_source_frame": 1448,
+      "pts": 2.4583333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 60,
+      "source_asset_frame": 64,
+      "original_source_frame": 1449,
+      "pts": 2.5,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 61,
+      "source_asset_frame": 65,
+      "original_source_frame": 1450,
+      "pts": 2.5416666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 62,
+      "source_asset_frame": 66,
+      "original_source_frame": 1451,
+      "pts": 2.5833333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 63,
+      "source_asset_frame": 67,
+      "original_source_frame": 1452,
+      "pts": 2.625,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 64,
+      "source_asset_frame": 68,
+      "original_source_frame": 1453,
+      "pts": 2.6666666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 65,
+      "source_asset_frame": 69,
+      "original_source_frame": 1454,
+      "pts": 2.7083333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 66,
+      "source_asset_frame": 70,
+      "original_source_frame": 1455,
+      "pts": 2.75,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 67,
+      "source_asset_frame": 71,
+      "original_source_frame": 1456,
+      "pts": 2.7916666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 68,
+      "source_asset_frame": 72,
+      "original_source_frame": 1457,
+      "pts": 2.8333333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 69,
+      "source_asset_frame": 73,
+      "original_source_frame": 1458,
+      "pts": 2.875,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 70,
+      "source_asset_frame": 74,
+      "original_source_frame": 1459,
+      "pts": 2.9166666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 71,
+      "source_asset_frame": 75,
+      "original_source_frame": 1460,
+      "pts": 2.9583333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 72,
+      "source_asset_frame": 76,
+      "original_source_frame": 1461,
+      "pts": 3.0,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 73,
+      "source_asset_frame": 77,
+      "original_source_frame": 1462,
+      "pts": 3.0416666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 74,
+      "source_asset_frame": 78,
+      "original_source_frame": 1463,
+      "pts": 3.0833333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 75,
+      "source_asset_frame": 79,
+      "original_source_frame": 1464,
+      "pts": 3.125,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 76,
+      "source_asset_frame": 80,
+      "original_source_frame": 1465,
+      "pts": 3.1666666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 77,
+      "source_asset_frame": 81,
+      "original_source_frame": 1466,
+      "pts": 3.2083333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 78,
+      "source_asset_frame": 82,
+      "original_source_frame": 1467,
+      "pts": 3.25,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 79,
+      "source_asset_frame": 83,
+      "original_source_frame": 1468,
+      "pts": 3.2916666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 80,
+      "source_asset_frame": 84,
+      "original_source_frame": 1469,
+      "pts": 3.3333333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 81,
+      "source_asset_frame": 85,
+      "original_source_frame": 1470,
+      "pts": 3.375,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 82,
+      "source_asset_frame": 86,
+      "original_source_frame": 1471,
+      "pts": 3.4166666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 83,
+      "source_asset_frame": 87,
+      "original_source_frame": 1472,
+      "pts": 3.4583333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 84,
+      "source_asset_frame": 88,
+      "original_source_frame": 1473,
+      "pts": 3.5,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 85,
+      "source_asset_frame": 89,
+      "original_source_frame": 1474,
+      "pts": 3.5416666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 86,
+      "source_asset_frame": 90,
+      "original_source_frame": 1475,
+      "pts": 3.5833333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 87,
+      "source_asset_frame": 91,
+      "original_source_frame": 1476,
+      "pts": 3.625,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 88,
+      "source_asset_frame": 92,
+      "original_source_frame": 1477,
+      "pts": 3.6666666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 89,
+      "source_asset_frame": 93,
+      "original_source_frame": 1478,
+      "pts": 3.7083333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 90,
+      "source_asset_frame": 94,
+      "original_source_frame": 1479,
+      "pts": 3.75,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 91,
+      "source_asset_frame": 95,
+      "original_source_frame": 1480,
+      "pts": 3.7916666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 92,
+      "source_asset_frame": 96,
+      "original_source_frame": 1481,
+      "pts": 3.8333333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 93,
+      "source_asset_frame": 97,
+      "original_source_frame": 1482,
+      "pts": 3.875,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 94,
+      "source_asset_frame": 98,
+      "original_source_frame": 1483,
+      "pts": 3.9166666666666665,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 95,
+      "source_asset_frame": 99,
+      "original_source_frame": 1484,
+      "pts": 3.9583333333333335,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 96,
+      "source_asset_frame": 100,
+      "original_source_frame": 1485,
+      "pts": 4.0,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 97,
+      "source_asset_frame": 101,
+      "original_source_frame": 1486,
+      "pts": 4.041666666666667,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 98,
+      "source_asset_frame": 102,
+      "original_source_frame": 1487,
+      "pts": 4.083333333333333,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": false
+        }
+      ]
+    },
+    {
+      "output_frame": 99,
+      "source_asset_frame": 102,
+      "original_source_frame": 1487,
+      "pts": 4.125,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": true
+        }
+      ]
+    },
+    {
+      "output_frame": 100,
+      "source_asset_frame": 102,
+      "original_source_frame": 1487,
+      "pts": 4.166666666666667,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": true
+        }
+      ]
+    },
+    {
+      "output_frame": 101,
+      "source_asset_frame": 102,
+      "original_source_frame": 1487,
+      "pts": 4.208333333333333,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": true
+        }
+      ]
+    },
+    {
+      "output_frame": 102,
+      "source_asset_frame": 102,
+      "original_source_frame": 1487,
+      "pts": 4.25,
+      "layers": [
+        {
+          "layer": "intact-source-morph-and-lockup",
+          "source_center": [
+            480,
+            270
+          ],
+          "output_center": [
+            540,
+            960
+          ],
+          "uniform_scale": 2.126829268292683,
+          "extra_hold": true
+        }
+      ]
+    }
+  ],
+  "sha256": "1d406a2ceb59b6c556cb9428e3978b562dd51f5e9384953f0be7ae7dcfd48168",
+  "checks": [
+    {
+      "frame": 24,
+      "peak_to_peak": 7.0,
+      "minimum": 243.0,
+      "original_min": 52.0,
+      "std": 0.8213422212831577
+    },
+    {
+      "frame": 25,
+      "peak_to_peak": 6.0,
+      "minimum": 243.0,
+      "original_min": 52.0,
+      "std": 0.8220717572221249
+    },
+    {
+      "frame": 26,
+      "peak_to_peak": 7.0,
+      "minimum": 243.0,
+      "original_min": 52.0,
+      "std": 0.8258642039551264
+    },
+    {
+      "frame": 27,
+      "peak_to_peak": 5.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.8252807716674508
+    },
+    {
+      "frame": 28,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 29,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 30,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 31,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 32,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 33,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 34,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 35,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 36,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 37,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 38,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 39,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 40,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 41,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 42,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 43,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 44,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 45,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 46,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 47,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    },
+    {
+      "frame": 48,
+      "peak_to_peak": 2.0,
+      "minimum": 245.0,
+      "original_min": 52.0,
+      "std": 0.816496580927726
+    }
+  ]
+}

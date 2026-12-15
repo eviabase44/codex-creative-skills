@@ -1,0 +1,6 @@
+interface:
+  display_name: "FilmGrab"
+  short_description: "Choose one of ten looks, then build film-based direction"
+  default_prompt: "Use $filmgrab: first ask me to choose one of 10 distinct visual styles and wait for my selection, then create a coherent treatment for this still-image or video task using inspected references, specific framing and lighting, and shot-by-shot direction."
+policy:
+  allow_implicit_invocation: true
