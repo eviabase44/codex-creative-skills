@@ -1,0 +1,22 @@
+{
+  "skill_name": "seedance-2-5-maxxing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "new 15s Meta ad for Superagent, 4:5. Hana runs a flower shop, a wedding order just doubled for Saturday and she's mid-delivery on her bike. she tells the superagent to sort it. same series as the other Meta day videos. seedance 2.5, write the prompt and the build sheet",
+      "expected_output": "Two files: a plain-text house-format prompt (header with 4:5, English, no title card; STORY; WHAT IS IN FRAME with dark phone screen; VOICES with the second character's line hoisted from frame 1; PEOPLE with Hana written positively with one physical mark, East Asian casting locked; LOOK with the anti-slop lines; 2 timecoded shots 0:00 to 0:08 and 0:08 to 0:15 per the Meta day v4 format with the voice note, buzz at 12.5 and a warm aside; DELIVERY; SOUND with no music; short DO NOT) and a build sheet with image-bible direction D, a Continuity Bible, a Cut Map with Eyecandy names, joins, an acting table with a state card for the voice note, GIF references, composite plan for the notification bubbles that never cover the face, render plan with the Reference model id and quoted cost, what to check. Lint passes with 0 errors.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "another barrie. he's at a self-serve car wash holding the foam brush, asks superagent to move his dentist, the attendant tells him his time is up, superagent already moved it, pun at the end. 15 sec",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "this take is ai slop and the second line dropped again. here's my prompt, fix it. (pasted: a 300-word prose prompt for a 10s clip: 'A cozy pub at golden hour, warm amber lamps and a fireplace, Kofi and three friends laugh over pints, the host says we're full, Kofi asks his assistant on his phone to find another table nearby, the phone screen shows the booking confirmed, they toast. Cinematic, shallow depth of field, 8k.')",
+      "expected_output": "A diagnosis in beat → what the viewer perceives → fix form (pretty set dressing produced a stock tableau; the host's line dropped because it was not hoisted and the host was not in frame with a visible mouth; the lit screen invites garbled text; a toast ending is a state, not an action; four people will drop to three; prose durations ignored), then a rewritten plain-text house-format prompt at 15s with 3 timecoded shots, the host in the doorway speaking the line, all four friends counted and seated, the phone dark and never touched, the ending as an arrival into the second pub, anti-slop lines, cinematic-realism register with motivated practicals named by position, and a short build sheet. Lint passes with 0 errors.",
+      "files": []
+    }
+  ]
+}

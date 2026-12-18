@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## Seedance 2.5 Maxxing addition
+
+The portable edition preserves the shot-by-shot prompt workflow, build-sheet examples, linter and evals. Account-specific presets, historical costs, workstation paths and private brand libraries stay external. Use the provider and cleared references available to the operator.
+
 ## External inputs
 
 - App Design Library accepts the reader’s own inspected composition. Frame Atlas ships with its original indexing, search and extraction tools. Build or supply a catalog separately.

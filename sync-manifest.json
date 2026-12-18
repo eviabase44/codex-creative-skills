@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-15",
+  "synced_on": "2026-12-18",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "33 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "34 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -353,6 +353,20 @@
         "file_count": 7,
         "bytes": 39178,
         "sha256": "c356afa6893ebfff7c70fe33407d1a0ac148ad5af43a816d0a7a3e020ee88fce"
+      }
+    },
+    {
+      "name": "seedance-2-5-maxxing",
+      "change": "added",
+      "installed_source": {
+        "file_count": 13,
+        "bytes": 124146,
+        "sha256": "de6a4ed9d3a872e94eef9045ba07fd3a927d397e40985e996833ebd470640850"
+      },
+      "public_package": {
+        "file_count": 13,
+        "bytes": 107789,
+        "sha256": "1220ac01681b2805159058df99aa3eb7bb5dee557b017c4dd942b5affd28bd86"
       }
     },
     {
