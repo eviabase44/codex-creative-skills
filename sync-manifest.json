@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-18",
+  "synced_on": "2026-12-19",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "34 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "35 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "app-design-library",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 4,
         "bytes": 18766,
@@ -35,7 +35,7 @@
     },
     {
       "name": "average-joe",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 1,
         "bytes": 12419,
@@ -45,6 +45,20 @@
         "file_count": 1,
         "bytes": 12703,
         "sha256": "6100cfe6b563966136506256aa47d7cdf4e6d14d83cb862abc7ba54d2e94d242"
+      }
+    },
+    {
+      "name": "blocking-lab",
+      "change": "added",
+      "installed_source": {
+        "file_count": 1,
+        "bytes": 904,
+        "sha256": "cfcc4983334a07caf503137152afb0a95ef40f826d48d8368d1b52b28c3153a6"
+      },
+      "public_package": {
+        "file_count": 1,
+        "bytes": 2253,
+        "sha256": "f846168aeb6be0783368287e2659c751ae46fabd000b32dfd7427fca01b97b2b"
       }
     },
     {
@@ -147,7 +161,7 @@
     },
     {
       "name": "copycatv3",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 437,
         "bytes": 143553436,
@@ -161,7 +175,7 @@
     },
     {
       "name": "enterprise-usecases",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 5,
         "bytes": 894865,
@@ -189,7 +203,7 @@
     },
     {
       "name": "filmgrab",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 10,
         "bytes": 1707471,
@@ -203,7 +217,7 @@
     },
     {
       "name": "frame-atlas",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 10,
         "bytes": 3933608,
@@ -245,7 +259,7 @@
     },
     {
       "name": "image-bible",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 916,
         "bytes": 39758985,
@@ -329,7 +343,7 @@
     },
     {
       "name": "promptcapture",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 64,
         "bytes": 4966480,
@@ -343,7 +357,7 @@
     },
     {
       "name": "realistic-image-craft",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 7,
         "bytes": 39212,
@@ -357,7 +371,7 @@
     },
     {
       "name": "seedance-2-5-maxxing",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 13,
         "bytes": 124146,
@@ -413,7 +427,7 @@
     },
     {
       "name": "superagent-capture",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 103,
         "bytes": 16738754,
@@ -427,7 +441,7 @@
     },
     {
       "name": "superagent-promptcapture",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 2,
         "bytes": 740,
@@ -441,7 +455,7 @@
     },
     {
       "name": "ugc-engine",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 29,
         "bytes": 989796,
