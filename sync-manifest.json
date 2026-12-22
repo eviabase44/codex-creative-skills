@@ -427,16 +427,16 @@
     },
     {
       "name": "storytelling",
-      "change": "added",
+      "change": "updated",
       "installed_source": {
         "file_count": 3,
-        "bytes": 7506,
-        "sha256": "c729de2df7fad1c9c3e4dc53499d2f7e690f0f3bb38f81cc3e07cd388f20db91"
+        "bytes": 8528,
+        "sha256": "6507e2342431f048bca8bab572a48383c5f249e985906d4f7b4361235d118dcf"
       },
       "public_package": {
         "file_count": 3,
-        "bytes": 7174,
-        "sha256": "e320a0ea61949b336b1fcb6139cae8bd57496bccea20bd3535ae486998eaea0d"
+        "bytes": 8216,
+        "sha256": "207609c7ea607076c9b62c1da4d389d413abe5769e84a939134c5be50b425869"
       }
     },
     {

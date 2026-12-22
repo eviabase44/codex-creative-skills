@@ -14,21 +14,17 @@ At the first roundabout, Dad pressed his foot hard into the passenger-side floor
 
 “Passenger-side” tells us Dad is braking without a pedal. Peeling the orange tells us he now feels safe enough to take his eyes off the road. Adding his thoughts or a line about trust would explain the same thing twice.
 
-### When the speaker has the wrong expectation
+### When someone is telling a friend
 
 **Recap**\
 I thought Mum would need help with the booking app I built for her salon, but she’d already figured it out.
 
-**Scene**\
-I’m at the front desk in Mum’s salon, about to show her how to book a client with the app I built. *Please let this work.*
+**Spoken version**\
+I feel a bit bad now because I’d allowed a whole afternoon to show Mum how to use that booking app I made for the salon. And when I got there she’d already put a few people in for Tuesday, including me, which is how I found out I’m getting my hair cut tomorrow.
 
-I tap Tuesday. There’s my name at nine thirty.
+I did ask her if we could do it a bit later because she’s got me in at half nine and I’m supposed to be at work. She said I should be able to move it myself.
 
-“Mum, I didn’t book a haircut.”
-
-She lifts my fringe out of my eyes. “I did.”
-
-The speaker expects to teach. The appointment is the first clue that Mum has beaten them to it. Her gesture explains why she picked this particular customer. End on her answer.
+The speaker can admit to underestimating Mum because they’re telling a friend. The appointment matters to them for a mundane reason. Mum’s reply works in indirect speech. Let other stories find their own rhythm and stopping point.
 
 ### When the account is factual and thin
 
@@ -40,7 +36,7 @@ By the time I was due to show Mum how to book a client in the app I’d built fo
 **Useful follow-up**\
 How did you find out she’d already booked someone?
 
-The sequence is enough for a short anecdote. The answer may recover a real scene. The dialogue, appointment time, and haircut from the fictional version would all be inventions here.
+The sequence is enough for a short anecdote. The answer may recover a real scene. The request to reschedule, the appointment time and the haircut from the fictional version would all be inventions here.
 
 ## What to study in the source
 

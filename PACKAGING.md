@@ -4,7 +4,7 @@ The 2026-12-15 sync covers every non-system skill directory with a top-level `SK
 
 ## Storytelling addition
 
-The 2026-12-22 release adds [Storytelling](skills/storytelling/SKILL.md), bringing the public catalog to 36 packages. It includes fictional examples and links to public lessons. Supply your own notes or draft for a factual story.
+The 2026-12-22 release adds [Storytelling](skills/storytelling/SKILL.md), bringing the public catalog to 36 packages. It includes guidance on spoken delivery, a fictional story told to a friend and links to public lessons. Supply your own notes or draft for a factual story.
 
 ## Blocking Lab addition
 

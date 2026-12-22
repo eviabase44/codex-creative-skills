@@ -34,7 +34,7 @@
 | [Standup](skills/standup/SKILL.md) | Write and direct stand-up performance with coherent stage and audience behavior. |
 | [Story Prototype Library](skills/story-prototype-library/SKILL.md) | Retrieve and adapt the 15-build story library; requires the separate asset archive. |
 | [Storyboard Samurai](skills/storyboard-samurai/SKILL.md) | Develop visual storyboards and production handoffs. |
-| [Storytelling](skills/storytelling/SKILL.md) | Turn notes or a recap into a vivid scene while preserving the speaker’s voice and verified facts. |
+| [Storytelling](skills/storytelling/SKILL.md) | Turn notes into a vivid scene or spoken anecdote while preserving the teller’s voice and verified facts. |
 | [Superagent Capture](skills/superagent-capture/SKILL.md) | Compose verified product flows, mobile openings and endings from supplied media. |
 | [Superagent PromptCapture](skills/superagent-promptcapture/SKILL.md) | Route the legacy name to Superagent Capture. |
 | [UGC Engine](skills/ugc-engine/SKILL.md) | Coordinate app-story production, real app recordings, timing, captions and finishing. |
@@ -94,7 +94,7 @@ For an update, back up your existing skill folders, especially Image Bible's `lo
 
 ```text
 Use $storytelling to rewrite these notes as a one-minute anecdote in my voice.
-Keep the facts intact and flag anything you need me to confirm.
+Tell it as if I’m talking to a friend. Keep the facts intact and flag anything you need me to confirm.
 ```
 
 ```text
