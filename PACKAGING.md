@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## Storytelling addition
+
+The 2026-12-22 release adds [Storytelling](skills/storytelling/SKILL.md), bringing the public catalog to 36 packages. It includes fictional examples and links to public lessons. Supply your own notes or draft for a factual story.
+
 ## Blocking Lab addition
 
 The 2026-12-19 release adds Blocking Lab and retains Seedance 2.5 Maxxing for a total of 35 public packages. Blocking Lab looks up directing skills in the installed catalog. The private helper script, input packets and project folders stay local. Supply your own brief and an image tool for photographic panels.

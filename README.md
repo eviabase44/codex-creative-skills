@@ -1,6 +1,6 @@
 # Creative skills for Codex
 
-35 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-19**. System skills and third-party plugin packages are outside this repository's scope.
+36 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-22**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
@@ -34,6 +34,7 @@
 | [Standup](skills/standup/SKILL.md) | Write and direct stand-up performance with coherent stage and audience behavior. |
 | [Story Prototype Library](skills/story-prototype-library/SKILL.md) | Retrieve and adapt the 15-build story library; requires the separate asset archive. |
 | [Storyboard Samurai](skills/storyboard-samurai/SKILL.md) | Develop visual storyboards and production handoffs. |
+| [Storytelling](skills/storytelling/SKILL.md) | Turn notes or a recap into a vivid scene while preserving the speaker’s voice and verified facts. |
 | [Superagent Capture](skills/superagent-capture/SKILL.md) | Compose verified product flows, mobile openings and endings from supplied media. |
 | [Superagent PromptCapture](skills/superagent-promptcapture/SKILL.md) | Route the legacy name to Superagent Capture. |
 | [UGC Engine](skills/ugc-engine/SKILL.md) | Coordinate app-story production, real app recordings, timing, captions and finishing. |
@@ -47,7 +48,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 35 skill folders listed in README.md
+Use $skill-installer to install all 36 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -74,7 +75,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 35 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 36 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.
@@ -90,6 +91,11 @@ python3 install.py --dest /path/to/your/skills
 For an update, back up your existing skill folders, especially Image Bible's `locations/library/review-state.json`, then deliberately move the old folders out of the install directory before installing the new version. Do not overwrite personal review decisions without reviewing them.
 
 ## Use the skills
+
+```text
+Use $storytelling to rewrite these notes as a one-minute anecdote in my voice.
+Keep the facts intact and flag anything you need me to confirm.
+```
 
 ```text
 Use $image-bible to create a warm editorial photograph of a woman running

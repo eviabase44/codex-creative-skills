@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-19",
+  "synced_on": "2026-12-22",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "35 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "36 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "name": "blocking-lab",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 1,
         "bytes": 904,
@@ -423,6 +423,20 @@
         "file_count": 8,
         "bytes": 44334,
         "sha256": "33482262189494d289eab440cc38e33e87cf6e9e20258ddb6be01af75a1fb00d"
+      }
+    },
+    {
+      "name": "storytelling",
+      "change": "added",
+      "installed_source": {
+        "file_count": 3,
+        "bytes": 7506,
+        "sha256": "c729de2df7fad1c9c3e4dc53499d2f7e690f0f3bb38f81cc3e07cd388f20db91"
+      },
+      "public_package": {
+        "file_count": 3,
+        "bytes": 7174,
+        "sha256": "e320a0ea61949b336b1fcb6139cae8bd57496bccea20bd3535ae486998eaea0d"
       }
     },
     {
