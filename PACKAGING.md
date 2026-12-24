@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## 10/10 Asset Review addition
+
+The 2026-12-24 addition of [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) brings the public catalog to 38 packages. It includes a blank review card, inspection guidance, a local calculator and fictional regression tests. Keep completed cards, ledgers and source assets in a private project folder. The calculator uses `fcntl` for file locking and never submits jobs. A retry decision still requires authorization and available budget.
+
 ## Film Scoring addition
 
 The 2026-12-24 release adds [Film Scoring](skills/film-scoring/SKILL.md), bringing the public catalog to 37 packages. Its [fictional train ticket scene](skills/film-scoring/references/one-scene.md) compares two ways to score the same moment and links to public lessons. Supply a script or an authorized cut for your own scene. Planning works in text. Rendering an original cue requires a separate audio tool. The package contains no recordings or film clips.

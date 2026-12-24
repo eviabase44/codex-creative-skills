@@ -1,0 +1,4 @@
+interface:
+  display_name: "10/10 Asset Review"
+  short_description: "Inspect, score and select each generated asset"
+  default_prompt: "Use $ten-out-of-ten to review every generated asset against my brief and act on the evidence."

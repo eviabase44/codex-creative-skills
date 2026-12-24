@@ -1,9 +1,10 @@
 # Creative skills for Codex
 
-37 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-24**. System skills and third-party plugin packages are outside this repository's scope.
+38 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-24**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
+| [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) | Check each generated variant against the brief, record evidence and decide whether to accept, inspect, repair, retry or hold it. |
 | [AI Acting Director](skills/ai-acting-director/SKILL.md) | Direct observable performance, gaze, gesture and reactions. |
 | [App Design Library](skills/app-design-library/SKILL.md) | Build a story-specific interactive prototype from an inspected reference you supply. |
 | [Average Joe](skills/average-joe/SKILL.md) | Write a candid conversation between a person on camera and a friend behind it. |
@@ -49,7 +50,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 37 skill folders listed in README.md
+Use $skill-installer to install all 38 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -76,7 +77,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 37 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 38 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.
@@ -92,6 +93,11 @@ python3 install.py --dest /path/to/your/skills
 For an update, back up your existing skill folders, especially Image Bible's `locations/library/review-state.json`, then deliberately move the old folders out of the install directory before installing the new version. Do not overwrite personal review decisions without reviewing them.
 
 ## Use the skills
+
+```text
+Use $ten-out-of-ten to review these three variants against the brief.
+Show the evidence for each score and keep all three files. Do not submit any new jobs.
+```
 
 ```text
 Use $film-scoring to mark the scene in this script where the two friends make up.
@@ -128,6 +134,7 @@ Copycat v3 retains the author's full-library workflow as its default; specify a 
 |---|---|
 | An image generation/editing tool | Creating or adapting raster artwork. The skills do not include an API key or service subscription. |
 | Python 3.10+ | Local helpers and installer. Some media helpers also require Pillow and NumPy. |
+| Python with `fcntl` on macOS or Linux | The 10/10 Asset Review calculator locks a private project ledger. On other systems use the manual review instructions. |
 | FFmpeg and FFprobe on PATH | Video frame extraction, encoding and technical checks. |
 | Figma connection | Copycat v3's editable Figma route or native design editing. |
 | Adobe After Effects and separately licensed fonts | Native evaluation requires a separately supplied matching AEP. See the kit guide. |

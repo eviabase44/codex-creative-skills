@@ -1,0 +1,57 @@
+{
+  "asset_id": "",
+  "slot": "",
+  "kind": "",
+  "goal": "",
+  "checks": {
+    "brief": "unknown",
+    "deliverable": "unknown",
+    "continuity_or_integrity": "unknown",
+    "use_permitted": "unknown"
+  },
+  "criteria": [
+    {
+      "name": "Intent",
+      "score": null,
+      "evidence": ""
+    },
+    {
+      "name": "Clarity",
+      "score": null,
+      "evidence": ""
+    },
+    {
+      "name": "Fidelity",
+      "score": null,
+      "evidence": ""
+    },
+    {
+      "name": "Craft",
+      "score": null,
+      "evidence": ""
+    },
+    {
+      "name": "Fit",
+      "score": null,
+      "evidence": ""
+    }
+  ],
+  "full_review": false,
+  "independent_review": false,
+  "defects": [],
+  "next_change": "",
+  "can_repair": false,
+  "retry_authorized": false,
+  "retries_left": 0,
+  "repeated_failure": false,
+  "independent_evidence": "",
+  "defect_ids": [],
+  "check_evidence": {},
+  "source": {
+    "provider": "",
+    "job_id": "",
+    "version": "",
+    "parent_id": "",
+    "file": ""
+  }
+}
