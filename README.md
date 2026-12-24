@@ -1,6 +1,6 @@
 # Creative skills for Codex
 
-36 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-22**. System skills and third-party plugin packages are outside this repository's scope.
+37 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-24**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
@@ -18,6 +18,7 @@
 | [Copycat](skills/copycat/SKILL.md) | Recreate supplied motion through reference-frame editing and original timing. |
 | [Enterprise Use Cases](skills/enterprise-usecases/SKILL.md) | Search, validate and adapt stories from your own bank. Includes a fictional example. |
 | [Eye Candy](skills/eye-candy/SKILL.md) | Choose story-motivated visual techniques and cuts from an indexed technique library. |
+| [Film Scoring](skills/film-scoring/SKILL.md) | Plan when music enters, changes or stops around dialogue and turning points. Prepare a spotting sheet or composer brief. |
 | [FilmGrab](skills/filmgrab/SKILL.md) | Choose a visual treatment and study the frames behind it using a searchable film index. |
 | [Frame Atlas](skills/frame-atlas/SKILL.md) | Build, search and verify your own local cinematography catalog and image bundles. |
 | [Hybrid Editing](skills/hybrid-editing/SKILL.md) | Plan replacements while preserving source action, timing and camera movement. |
@@ -48,7 +49,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 36 skill folders listed in README.md
+Use $skill-installer to install all 37 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -75,7 +76,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 36 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 37 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.
@@ -91,6 +92,12 @@ python3 install.py --dest /path/to/your/skills
 For an update, back up your existing skill folders, especially Image Bible's `locations/library/review-state.json`, then deliberately move the old folders out of the install directory before installing the new version. Do not overwrite personal review decisions without reviewing them.
 
 ## Use the skills
+
+```text
+Use $film-scoring to mark the scene in this script where the two friends make up.
+Compare bringing music in at the apology with waiting for the reply.
+Give me a spotting sheet anchored to the lines and leave the dialogue clear.
+```
 
 ```text
 Use $storytelling to rewrite these notes as a one-minute anecdote in my voice.

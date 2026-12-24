@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Scoring"
+  short_description: "Plan music and silence around the story’s turning points"
+  default_prompt: "Use $film-scoring to mark where music should enter, change, or stop in this scene and explain what the audience should feel."

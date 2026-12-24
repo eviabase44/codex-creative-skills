@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## Film Scoring addition
+
+The 2026-12-24 release adds [Film Scoring](skills/film-scoring/SKILL.md), bringing the public catalog to 37 packages. Its [fictional train ticket scene](skills/film-scoring/references/one-scene.md) compares two ways to score the same moment and links to public lessons. Supply a script or an authorized cut for your own scene. Planning works in text. Rendering an original cue requires a separate audio tool. The package contains no recordings or film clips.
+
 ## Storytelling addition
 
 The 2026-12-22 release adds [Storytelling](skills/storytelling/SKILL.md), bringing the public catalog to 36 packages. It includes guidance on spoken delivery, a fictional story told to a friend and links to public lessons. Supply your own notes or draft for a factual story.

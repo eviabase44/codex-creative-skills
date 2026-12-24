@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-22",
+  "synced_on": "2026-12-24",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "36 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "37 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -199,6 +199,20 @@
         "file_count": 152,
         "bytes": 4552083,
         "sha256": "e622dac832326234c4c36f3c71b531cbab37458fa1ad0d815bdc602271097361"
+      }
+    },
+    {
+      "name": "film-scoring",
+      "change": "added",
+      "installed_source": {
+        "file_count": 3,
+        "bytes": 11346,
+        "sha256": "bef8e2087fd857500cf656a72c00038d43a0a450c19471acaf24048754dc2270"
+      },
+      "public_package": {
+        "file_count": 3,
+        "bytes": 11485,
+        "sha256": "214e4d2327d4de25632d4ecd62456ce296f97cc2e1bff48fd808555ca8ec9809"
       }
     },
     {
@@ -427,7 +441,7 @@
     },
     {
       "name": "storytelling",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 3,
         "bytes": 8528,
