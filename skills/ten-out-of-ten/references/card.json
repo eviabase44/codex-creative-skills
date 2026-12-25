@@ -46,8 +46,14 @@
   "repeated_failure": false,
   "independent_evidence": "",
   "defect_ids": [],
-  "check_evidence": {},
+  "check_evidence": {
+    "brief": "",
+    "deliverable": "",
+    "continuity_or_integrity": "",
+    "use_permitted": ""
+  },
   "source": {
+    "status": "unknown",
     "provider": "",
     "job_id": "",
     "version": "",

@@ -1,10 +1,10 @@
 # Creative skills for Codex
 
-38 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-24**. System skills and third-party plugin packages are outside this repository's scope.
+38 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-25**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
-| [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) | Check each generated variant against the brief, record evidence and decide whether to accept, inspect, repair, retry or hold it. |
+| [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) | Review each variant against the brief, record evidence for each check and prevent retries once a take is approved for that slot. |
 | [AI Acting Director](skills/ai-acting-director/SKILL.md) | Direct observable performance, gaze, gesture and reactions. |
 | [App Design Library](skills/app-design-library/SKILL.md) | Build a story-specific interactive prototype from an inspected reference you supply. |
 | [Average Joe](skills/average-joe/SKILL.md) | Write a candid conversation between a person on camera and a friend behind it. |

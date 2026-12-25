@@ -16,6 +16,7 @@ FLAGS = ("full_review", "independent_review", "can_repair", "retry_authorized",
 FIELDS = ("asset_id", "slot", "kind", "goal", "checks", "criteria", "defects",
           "next_change", "retries_left") + FLAGS
 GRADES = (0, 0.5, 1, 1.5, 2)
+COMPLETE = {"complete", "completed", "succeeded", "success", "finished", "done", "ready", "local"}
 PLACEHOLDERS = {"", "-", "?", "n/a", "na", "none", "null", "unknown", "tbd",
                 "todo", "ok", "yes", "no", "pass", "passed", "fail", "failed",
                 "good", "great", "perfect", "looks good", "approved", "verified",
@@ -74,6 +75,23 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
     if review.get("full_review") is False:
         missing.append("Full review is incomplete.")
 
+    # Older local reviews have no job or status. An identified provider job
+    # or any explicitly reported state needs positive completion evidence.
+    source = review.get("source", {})
+    require(isinstance(source, dict), "source must be an object.")
+    if "status" in source or source.get("job_id"):
+        status = source.get("status")
+        if not isinstance(status, str) or label(status) not in COMPLETE:
+            missing.append("Verify source completion before acting on this review.")
+
+    observations = review.get("check_evidence", {})
+    require(isinstance(observations, dict), "check_evidence must be an object.")
+    notes = {}
+    for name, note in observations.items():
+        require(isinstance(name, str) and label(name) and label(name) not in notes,
+                "Use distinct, nonempty check_evidence names.")
+        notes[label(name)] = note
+
     checks = review.get("checks", {})
     require(isinstance(checks, dict), "checks must be an object.")
     statuses = {}
@@ -82,6 +100,9 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
                 "Use distinct, nonempty hard-check names.")
         statuses[label(name)] = state
         require(state in ("pass", "fail", "unknown"), f"Invalid status for {name}")
+        note = notes.get(label(name))
+        if state != "unknown" and (not isinstance(note, str) or not note.strip()):
+            missing.append(f"Missing check_evidence for {name}.")
         if state == "unknown":
             missing.append(f"Unchecked: {name}")
         elif state == "fail":
@@ -94,7 +115,7 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
     if "fail" not in statuses.values():
         evidence = review.get("independent_evidence")
         if (not review.get("independent_review") or not isinstance(evidence, str)
-                or not substantive(evidence) or len(evidence.split()) < 2):
+                or not substantive(evidence)):
             missing.append("Provisional score. Independent review with specific evidence required.")
 
     criteria = review.get("criteria", [])
@@ -138,7 +159,10 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
         return result("approve", score, "All checks passed. Both reviews complete, 10/10, no defects.")
     if review["can_repair"]:
         return result("repair", score, *failures, "Repair the existing asset and review again.")
+    ids = review.get("defect_ids", [])
+    paired = len(ids) == len(defects) == len({label(v) for v in ids})
     blockers = [reason for blocked, reason in (
+        (not paired, "Provide one distinct stable defect ID per defect before retrying."),
         (not defects, "Identify a specific defect."),
         (not substantive(review["next_change"]), "Specify a targeted change."),
         (not review["retry_authorized"], "Retry not authorized."),
@@ -181,7 +205,7 @@ def record(stream, review, initial):
     # Caller holds an exclusive lock across read, decision and append.
     stream.seek(0)
     used, ceiling = 0, CAP
-    retried = duplicate = repeated = False
+    approved = retried = duplicate = repeated = False
     defects = defect_keys(review)
     for i, line in enumerate(stream, 1):
         entry = parse(line)
@@ -195,6 +219,7 @@ def record(stream, review, initial):
         if label(old["slot"]) != label(review["slot"]):
             continue
         duplicate |= old == review
+        approved |= entry["decision"] == "approve"
         if entry["decision"] in ("repair", "retry"):
             require("defects" in old, f"Missing defects in ledger row {i}.")
             repeated |= bool(defects & defect_keys(old))
@@ -213,6 +238,9 @@ def record(stream, review, initial):
         return result("hold", initial["score"], "Duplicate submission. Ledger unchanged.",
                       duplicate=True)
     outcome = evaluate(review, used, retried, repeated=repeated, ceiling=ceiling)
+    if approved and outcome["decision"] == "retry":
+        outcome = result("hold", outcome["score"], "This slot already has an approved take.",
+                         *outcome["reasons"])
     stream.seek(0, 2)
     stream.write(json.dumps(dict(review=review, **outcome), sort_keys=True) + "\n")
     stream.flush()

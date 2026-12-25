@@ -23,6 +23,13 @@ def sample(**changes):
     data = dict(asset_id="take-1", slot="Window 01", kind="video",
                 goal="The viewer sees the bird in one continuous approach.",
                 checks=checks(),
+                check_evidence=dict(brief="The viewer crosses to the window in one move.",
+                                    deliverable="Decoded 90 frames at 24 fps.",
+                                    continuity_or_integrity="The bird stays on the sill.",
+                                    use_permitted="User supplied this shot for private review.",
+                                    sync="Latch closes on its click.",
+                                    timing="Approach finishes on frame 90.",
+                                    safety="An unshielded cable crosses the walkway."),
                 criteria=[dict(name=n, score=2, evidence=e) for n, e in [
                     ("Intent", "Frames 30–90 show one approach."),
                     ("Clarity", "Eyes turn at frame 76."),
@@ -41,6 +48,9 @@ def failed(**changes):
     data = sample(checks=checks(continuity_or_integrity="fail"), defects=["Bird disappears at frame 78."],
                   next_change="Keep bird visible through frame 90.", retry_authorized=True,
                   retries_left=2)
+    data["check_evidence"]["continuity_or_integrity"] = "Bird disappears at frame 78."
+    if changes.get("defects", data["defects"]):
+        data["defect_ids"] = ["bird.visibility"]
     data.update(changes)
     return data
 
@@ -148,7 +158,8 @@ class ReviewTests(unittest.TestCase):
                     ("Latch is silent.", "Restore latch sound."),
                 ][i]
                 data = failed(asset_id=f"attempt-{i}", retries_left=99, metadata={"seconds": 8.125},
-                              defects=[defect], next_change=change)
+                              defects=[defect], next_change=change,
+                              defect_ids=[("bird.visibility", "mitten.color", "latch.sound")[i]])
                 data["criteria"][0]["score"] = grade
                 out = submit(data)
                 self.assertEqual((out["score"], out["decision"]), (8 + grade, decision))
@@ -211,10 +222,11 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(duplicate["decision"], "hold")
         self.assertEqual(first, stream.getvalue())
         self.assertEqual(submit(next_change="Extend the tracking shot.")["decision"], "hold")
-        second = submit(asset_id="take-2", defects=["Lamp flickers."], next_change="Lock light.")
+        second = submit(asset_id="take-2", defects=["Lamp flickers."], next_change="Lock light.",
+                        defect_ids=["lamp.exposure"])
         self.assertEqual(second["decision"], "retry")
         third = submit(asset_id="take-3", slot="  WINDOW  01 ", defects=["Boot changes color."],
-                       next_change="Keep both boots black.")
+                       next_change="Keep both boots black.", defect_ids=["boot.color"])
         self.assertEqual(third["decision"], "hold")
         self.assertIn("Slot retry cap reached.", third["reasons"])
         self.assertEqual(submit(asset_id="take-3", slot="Shop 02")["decision"], "retry")
@@ -251,7 +263,8 @@ class ReviewTests(unittest.TestCase):
                 prior = review.record(ledger, first, review.evaluate(first))
                 self.assertEqual(prior["decision"], "repair" if first_repair else "retry")
                 data = failed(asset_id="new", slot=" WINDOW   01 ", can_repair=next_repair,
-                              defects=["New issue.", " Bird... DISAPPEARS at frame-78! "])
+                              defects=["New issue.", " Bird... DISAPPEARS at frame-78! "],
+                              defect_ids=["other", "bird.visibility"])
                 out = review.record(ledger, data, review.evaluate(data))
                 self.assertEqual(out["decision"], "hold")
                 self.assertIn("Repeated defect in this slot.", out["reasons"])
@@ -265,14 +278,16 @@ class ReviewTests(unittest.TestCase):
             first = failed(retries_left=1)
             self.assertEqual(review.record(ledger, first, review.evaluate(first))["decision"], "retry")
             second = failed(asset_id="new", slot=" window    01 ", retries_left=stale,
-                            defects=["Lamp flickers."], next_change="Lock the exposure.")
+                            defects=["Lamp flickers."], next_change="Lock the exposure.",
+                            defect_ids=["lamp.exposure"])
             out = review.record(ledger, second, review.evaluate(second))
             self.assertEqual(out["decision"], "hold")
             self.assertIn("Retry budget exhausted.", out["reasons"])
         ledger = io.StringIO()
         for i, (left, expected) in enumerate([(2, "retry"), (1, "retry"), (1, "hold")]):
             card = failed(asset_id=str(i), retries_left=left,
-                          defects=[["Silent latch.", "Blue bird.", "Missing shop."][i]])
+                          defects=[["Silent latch.", "Blue bird.", "Missing shop."][i]],
+                          defect_ids=[("latch.sound", "bird.color", "shop.visibility")[i]])
             self.assertEqual(review.record(ledger, card, review.evaluate(card))["decision"], expected)
 
     def test_new_evidence_permits_reinspection(self):
@@ -281,6 +296,61 @@ class ReviewTests(unittest.TestCase):
             data = sample(independent_review=flag)
             out = review.record(ledger, data, review.evaluate(data))
             self.assertEqual(out["decision"], decision)
+
+    def test_required_observations_per_check(self):
+        for factory in (sample, failed):
+            card = factory()
+            del card["check_evidence"]
+            self.assertEqual(review.evaluate(card)["decision"], "inspect")
+            for value in (None, "  ", [], 0, False):
+                card = factory()
+                card["check_evidence"]["continuity_or_integrity"] = value
+                self.assertEqual(review.evaluate(card)["decision"], "inspect")
+        card = sample()
+        card["checks"]["Cut timing"] = "pass"
+        self.assertEqual(review.evaluate(card)["decision"], "inspect")
+        card["check_evidence"][" CUT   timing "] = "00:00:03:18"
+        self.assertEqual(review.evaluate(card)["decision"], "approve")
+        card["check_evidence"]["cut timing"] = "00:00:03:18"
+        with self.assertRaises(ValueError):
+            review.evaluate(card)
+
+    def test_unresolved_job_cannot_approve_repair_or_reserve(self):
+        for status in ("pending", "RUNNING", "queued", "unknown", "error", "", None, False):
+            for card in (sample(), failed(), failed(can_repair=True)):
+                card["source"] = {"status":status}
+                self.assertEqual(review.evaluate(card)["decision"], "inspect")
+        self.assertEqual(review.evaluate(sample(source={"job_id":"job-1"}))["decision"], "inspect")
+        for state in ("local", " COMPLETED ", "succeeded"):
+            self.assertEqual(review.evaluate(sample(source={"status":state}))["decision"], "approve")
+        ledger = io.StringIO()
+        for status, expected in (("pending", "inspect"), ("completed", "retry")):
+            card = failed(source={"status":status, "job_id":"job-2"}, retries_left=1)
+            self.assertEqual(review.record(ledger, card, review.evaluate(card))["decision"], expected)
+
+    def test_legacy_approval_blocks_same_slot_retry_only(self):
+        old = sample()
+        del old["check_evidence"]
+        ledger = io.StringIO(json.dumps({"review":old, "decision":"approve"}) + "\n")
+        for card, expected in ((failed(asset_id="alt", slot=" WINDOW  01 "), "hold"),
+                               (sample(asset_id="alt-2"), "approve"),
+                               (failed(asset_id="alt-3", slot="Shop 2"), "retry")):
+            out = review.record(ledger, card, review.evaluate(card))
+            self.assertEqual(out["decision"], expected)
+            if expected == "hold":
+                self.assertTrue(any("approved" in s for s in out["reasons"]))
+        self.assertEqual([json.loads(line)["decision"] for line in ledger.getvalue().splitlines()],
+                         ["approve", "hold", "approve", "retry"])
+
+    def test_retry_requires_distinct_defect_ids(self):
+        missing = failed()
+        del missing["defect_ids"]
+        self.assertEqual(review.evaluate(missing)["decision"], "hold")
+        for ids in ([], ["bird"], ["bird"," BIRD "], ["bird","lamp","other"]):
+            card = failed(defects=["Bird vanishes.", "Lamp flickers."], defect_ids=ids)
+            self.assertEqual(review.evaluate(card)["decision"], "hold")
+        card = failed(defects=["Bird vanishes.", "Lamp flickers."], defect_ids=["bird","lamp"])
+        self.assertEqual(review.evaluate(card)["decision"], "retry")
 
     def test_cli(self):
         for raw, status, expected in [(json.dumps(sample()), 0, "approve"),

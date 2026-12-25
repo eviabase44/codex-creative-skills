@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-24",
+  "synced_on": "2026-12-25",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
   "scope": "38 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
@@ -483,16 +483,16 @@
     },
     {
       "name": "ten-out-of-ten",
-      "change": "added",
+      "change": "updated",
       "installed_source": {
         "file_count": 6,
-        "bytes": 39186,
-        "sha256": "21ad9113a5420304e1f39c972a717bdf33d12a145c86c8e2c7abf164fddaeac9"
+        "bytes": 46029,
+        "sha256": "f6da4af0cdb421e8977e991cf4b18ce3a05da13692f65464ed1de4eee00b434d"
       },
       "public_package": {
         "file_count": 6,
-        "bytes": 39749,
-        "sha256": "e3ccd326a2cdd58530b497ebbfb05658a61d06019ac5eb3ea5f89f3e1176d7c0"
+        "bytes": 46597,
+        "sha256": "61f9f5dd62fa063cf923ad894446fff61685197d9d850a4fe5d2bb86618d50a8"
       }
     },
     {

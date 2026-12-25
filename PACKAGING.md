@@ -2,7 +2,9 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
-## 10/10 Asset Review addition
+## 10/10 Asset Review
+
+The 2026-12-25 update adds check-by-check observations and source status to the [blank review card](skills/ten-out-of-ten/references/card.json). For existing cards, fill in observations for each pass or failure and confirm the status of any provider job before reassessment. The calculator checks for a distinct ID per defect before a retry. It also blocks retries for slots that already have an approval in the same ledger. Reviewers still verify the evidence and the shared budget.
 
 The 2026-12-24 addition of [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) brings the public catalog to 38 packages. It includes a blank review card, inspection guidance, a local calculator and fictional regression tests. Keep completed cards, ledgers and source assets in a private project folder. The calculator uses `fcntl` for file locking and never submits jobs. A retry decision still requires authorization and available budget.
 
