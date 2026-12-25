@@ -4,7 +4,7 @@
 
 | Skill | What it does |
 |---|---|
-| [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) | Review each variant against the brief, record evidence for each check and prevent retries once a take is approved for that slot. |
+| [10/10 Asset Review](skills/ten-out-of-ten/SKILL.md) | Review each variant against the brief, check local files and permissions, and track defects across repairs and retries. |
 | [AI Acting Director](skills/ai-acting-director/SKILL.md) | Direct observable performance, gaze, gesture and reactions. |
 | [App Design Library](skills/app-design-library/SKILL.md) | Build a story-specific interactive prototype from an inspected reference you supply. |
 | [Average Joe](skills/average-joe/SKILL.md) | Write a candid conversation between a person on camera and a friend behind it. |

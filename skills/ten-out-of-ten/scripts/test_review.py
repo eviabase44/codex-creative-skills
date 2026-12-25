@@ -1,4 +1,4 @@
-"""Run python3 -B test_review.py. No media, network or disk fixtures required."""
+"""Run python3 -B test_review.py. Temporary fixtures only. No network or real media."""
 import contextlib
 import io
 import json
@@ -351,6 +351,101 @@ class ReviewTests(unittest.TestCase):
             self.assertEqual(review.evaluate(card)["decision"], "hold")
         card = failed(defects=["Bird vanishes.", "Lamp flickers."], defect_ids=["bird","lamp"])
         self.assertEqual(review.evaluate(card)["decision"], "retry")
+
+    def test_placeholder_evidence_does_not_approve_or_reserve(self):
+        for placeholder in ("x", "?", "OK.", " . ", "X-X", "good", "passed"):
+            for make in (sample, failed):
+                for target in ("check", "criterion", "independent"):
+                    card = make()
+                    if target == "check":
+                        card["check_evidence"]["continuity_or_integrity"] = placeholder
+                    elif target == "criterion":
+                        card["criteria"][0]["evidence"] = placeholder
+                    else:
+                        card["independent_evidence"] = placeholder
+                        card["checks"] = checks()  # subjective reviews need a second opinion
+                    self.assertEqual(review.evaluate(card)["decision"], "inspect",
+                                     (placeholder, target))
+        card = sample()
+        card["check_evidence"]["brief"] = "00:00:03:18"
+        self.assertEqual(review.evaluate(card)["decision"], "approve")
+
+    def test_missing_local_file_blocks_approval_repair_and_reservation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            empty = Path(folder) / "empty.mp4"
+            empty.touch()
+            missing = Path(folder) / "missing.mp4"
+            for path in (str(empty), folder, str(missing), missing.as_uri(), "missing.mp4", 7):
+                for card in (sample(), failed(), failed(can_repair=True)):
+                    card["source"] = {"file": path, "status": "completed"}
+                    initial = review.evaluate(card, card_dir=folder)
+                    self.assertEqual(initial["decision"], "inspect", path)
+                    ledger = io.StringIO()
+                    out = review.record(ledger, card, initial, card_dir=folder)
+                    self.assertEqual(out["decision"], "inspect")
+                    self.assertEqual(json.loads(ledger.getvalue())["decision"], "inspect")
+
+    def test_local_source_relative_to_card_and_legacy_project_path(self):
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder) / "Full"
+            base.mkdir()
+            media = base / "shot 1.txt"
+            media.write_text("One bird on the sill.", encoding="utf-8")
+            card_file = base / "Review.json"
+            ledger = Path(folder) / "ledger.jsonl"
+            for i, path in enumerate((media.name, "Full/" + media.name, str(media),
+                                      media.as_uri(), "missing.mp4")):
+                card = sample(asset_id=str(i), source={"status": "local", "file": path})
+                card_file.write_text(json.dumps(card), encoding="utf-8")
+                run = subprocess.run([sys.executable, "-I", "-B", review.__file__, str(card_file),
+                                      "--log", str(ledger)], cwd=folder, capture_output=True, text=True)
+                self.assertEqual(run.returncode, 0, run.stderr)
+                expected = "inspect" if path == "missing.mp4" else "approve"
+                self.assertEqual(json.loads(run.stdout)["decision"], expected, path)
+                saved = json.loads(ledger.read_text().splitlines()[-1])
+                self.assertEqual(saved["decision"], expected)
+                self.assertEqual(saved["review"]["source"]["file"], path)
+
+    def test_remote_inline_and_legacy_cards_still_work(self):
+        for source in ({}, {"status": "local"}, {"status": "completed", "job_id": "j-1"},
+                       {"file": ""}, {"file": "inline"}, {"file": "inline:result"},
+                       {"file": "libfile_001"}, {"file": "library://project/asset"},
+                       {"file": "https://example.invalid/clip.mp4"}):
+            self.assertEqual(review.evaluate(sample(source=source))["decision"], "approve", source)
+        card = sample(source={"status": "pending", "file": "library://project/asset"})
+        self.assertEqual(review.evaluate(card)["decision"], "inspect")
+
+    def test_explicit_permission_failure_overrides_baseline_pass(self):
+        for key in ("RIGHTS", " Music_Rights ", "usage-permission", "copyright",
+                    "commercial license", "permissions", "performer consent", "use permitted"):
+            for card in (sample(), failed(), failed(can_repair=True)):
+                card["checks"][key] = "fail"
+                card["check_evidence"][key] = "The owner denied permission in writing."
+                out = review.evaluate(card)
+                self.assertEqual(out["decision"], "hold", key)
+                self.assertIn("Use is not permitted.", out["reasons"])
+        card = failed()
+        card["checks"]["right hand"] = "fail"
+        card["check_evidence"]["right hand"] = "Hand obscures the bird on frame 8."
+        self.assertEqual(review.evaluate(card)["decision"], "retry")
+
+    def test_repair_needs_stable_ids_before_a_reworded_repeat(self):
+        for changes in ({"defect_ids": []}, {"defects": [], "defect_ids": []},
+                        {"defects": ["Bird vanishes.", "Lamp blinks."], "defect_ids": ["bird"]},
+                        {"defects": ["Bird vanishes.", "Lamp blinks."], "defect_ids": ["bird", " BIRD "]}):
+            first = failed(can_repair=True, **changes)
+            self.assertEqual(review.evaluate(first)["decision"], "hold")
+        first = failed(can_repair=True)
+        del first["defect_ids"]
+        ledger = io.StringIO()
+        self.assertEqual(review.record(ledger, first, review.evaluate(first))["decision"], "hold")
+        first["defect_ids"] = ["bird.visibility"]
+        self.assertEqual(review.record(ledger, first, review.evaluate(first))["decision"], "repair")
+        repeated = failed(asset_id="replacement", defects=["No bird in the final ten frames."],
+                          defect_ids=["BIRD.Visibility"])
+        out = review.record(ledger, repeated, review.evaluate(repeated))
+        self.assertEqual(out["decision"], "hold")
+        self.assertIn("Repeated defect in this slot.", out["reasons"])
 
     def test_cli(self):
         for raw, status, expected in [(json.dumps(sample()), 0, "approve"),

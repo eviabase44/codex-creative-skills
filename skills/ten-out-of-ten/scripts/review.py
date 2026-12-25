@@ -4,8 +4,11 @@ import argparse
 import fcntl
 import json
 import math
+import os
+import re
 from decimal import Decimal
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 CAP = 2
 RUBRIC = {"intent", "clarity", "fidelity", "craft", "fit"}
@@ -30,7 +33,53 @@ def label(s):
 
 def substantive(s):
     # Filter obvious placeholders. The reviewers must verify factual accuracy.
-    return label(s).strip(".! ") not in PLACEHOLDERS and any(c.isalnum() for c in s)
+    value = label(s).strip(".! ")
+    chars = "".join(c for c in value if c.isalnum())
+    return value not in PLACEHOLDERS and len(chars) >= 2 and chars.strip("x") != ""
+
+
+def permission_check(name):
+    # Recognize explicit rights labels, including music_rights and usage-permission.
+    words = re.findall(r"[^\W_]+", label(name))
+    return words == ["use", "permitted"] or bool(set(words) & {
+        "rights", "copyright", "permission", "permissions", "consent",
+        "license", "licenses", "licence", "licences", "licensing"
+    })
+
+
+def source_issue(source, card_dir):
+    """Check only a declared local file. Never fetch or replay the result."""
+    value = source.get("file")
+    if value is None:
+        return None
+    if not isinstance(value, str):
+        return "Provide a local path or leave source.file blank."
+    value = value.strip()
+    if not value or value.casefold() in {"inline", "embedded"}:
+        return None
+    try:
+        uri = urlsplit(value)
+        if uri.scheme == "file":
+            if uri.netloc.casefold() not in ("", "localhost"):
+                return "Use a local file path for a file URI."
+            value = unquote(uri.path)
+        elif (uri.scheme and value.startswith("://", len(uri.scheme))) or uri.scheme in {
+                "data", "inline", "urn", "library", "blob"} or re.fullmatch(r"libfile_[\w-]+", value):
+            return None
+        path = Path(value).expanduser()
+        if not path.is_absolute():
+            base = Path(card_dir).absolute() if card_dir is not None else Path.cwd()
+            # Older cards such as Full/Review.json record Full/take.mp4.
+            candidate = base / path
+            if path.parts[:1] == (base.name,) and not candidate.exists():
+                candidate = base.parent / path
+            path = candidate
+        if path.is_file() and path.stat().st_size > 0 and os.access(path, os.R_OK):
+            return None
+    except (OSError, RuntimeError, ValueError):
+        pass
+    return "Verify source.file is a readable, nonempty local file."
+
 
 
 def result(decision, score, *reasons, duplicate=False):
@@ -59,7 +108,7 @@ def defect_keys(card):
     return keys
 
 
-def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
+def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP, card_dir=None):
     require(isinstance(review, dict), "Expected a JSON object.")
     missing = [f"Missing {k}" for k in FIELDS if k not in review and k != "independent_review"]
     failures = []
@@ -84,6 +133,10 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
         if not isinstance(status, str) or label(status) not in COMPLETE:
             missing.append("Verify source completion before acting on this review.")
 
+    issue = source_issue(source, card_dir)
+    if issue:
+        missing.append(issue)
+
     observations = review.get("check_evidence", {})
     require(isinstance(observations, dict), "check_evidence must be an object.")
     notes = {}
@@ -101,8 +154,8 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
         statuses[label(name)] = state
         require(state in ("pass", "fail", "unknown"), f"Invalid status for {name}")
         note = notes.get(label(name))
-        if state != "unknown" and (not isinstance(note, str) or not note.strip()):
-            missing.append(f"Missing check_evidence for {name}.")
+        if state != "unknown" and (not isinstance(note, str) or not substantive(note)):
+            missing.append(f"Need specific check_evidence for {name}.")
         if state == "unknown":
             missing.append(f"Unchecked: {name}")
         elif state == "fail":
@@ -148,7 +201,7 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
     if (review.get("defect_ids") and not defects) or any(not substantive(d) for d in defects):
         missing.append("Describe each defect specifically.")
     failures.extend(f"Defect: {d}" for d in defects)
-    if statuses.get("use_permitted") == "fail":
+    if any(state == "fail" and permission_check(name) for name, state in statuses.items()):
         return result("hold", score, "Use is not permitted.", *failures, *missing)
     if missing:
         return result("inspect", score, *missing, *failures)
@@ -157,13 +210,13 @@ def evaluate(review, used=0, retried=False, *, repeated=False, ceiling=CAP):
         return result("hold", score, *failures, reason)
     if not failures:
         return result("approve", score, "All checks passed. Both reviews complete, 10/10, no defects.")
+    ids = review.get("defect_ids", [])
+    if not defects or len(ids) != len(defects) or len({label(v) for v in ids}) != len(ids):
+        return result("hold", score, *failures,
+                      "Describe each defect and provide one distinct stable ID before repair or retry.")
     if review["can_repair"]:
         return result("repair", score, *failures, "Repair the existing asset and review again.")
-    ids = review.get("defect_ids", [])
-    paired = len(ids) == len(defects) == len({label(v) for v in ids})
     blockers = [reason for blocked, reason in (
-        (not paired, "Provide one distinct stable defect ID per defect before retrying."),
-        (not defects, "Identify a specific defect."),
         (not substantive(review["next_change"]), "Specify a targeted change."),
         (not review["retry_authorized"], "Retry not authorized."),
         (left == 0 or used >= ceiling, "Retry budget exhausted."),
@@ -201,7 +254,7 @@ def parse(text):
                               parse_constant=Decimal))
 
 
-def record(stream, review, initial):
+def record(stream, review, initial, *, card_dir=None):
     # Caller holds an exclusive lock across read, decision and append.
     stream.seek(0)
     used, ceiling = 0, CAP
@@ -237,7 +290,7 @@ def record(stream, review, initial):
     if duplicate:
         return result("hold", initial["score"], "Duplicate submission. Ledger unchanged.",
                       duplicate=True)
-    outcome = evaluate(review, used, retried, repeated=repeated, ceiling=ceiling)
+    outcome = evaluate(review, used, retried, repeated=repeated, ceiling=ceiling, card_dir=card_dir)
     if approved and outcome["decision"] == "retry":
         outcome = result("hold", outcome["score"], "This slot already has an approved take.",
                          *outcome["reasons"])
@@ -254,11 +307,11 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         review = parse(args.review.read_text(encoding="utf-8"))
-        outcome = evaluate(review)
+        outcome = evaluate(review, card_dir=args.review.parent)
         if args.log and all(review.get(k, "").strip() for k in ("slot", "asset_id")):
             with args.log.open("a+", encoding="utf-8") as stream:
                 fcntl.flock(stream.fileno(), fcntl.LOCK_EX)
-                outcome = record(stream, review, outcome)
+                outcome = record(stream, review, outcome, card_dir=args.review.parent)
         elif outcome["decision"] == "retry":
             outcome = result("hold", outcome["score"], "A retry requires --log with the project ledger.",
                              *outcome["reasons"])
