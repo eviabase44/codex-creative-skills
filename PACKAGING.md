@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## Confession Collage
+
+The 2026-12-29 addition of [Confession Collage](skills/confession-collage/SKILL.md) brings the catalog to 39 packages. The instructions support planning and reviewing an edit from a script. The Bash launcher requires `CC_HOME` to point to a trusted, compatible local project with its own executable `run`. The renderer, timing measurements, cast, story examples and media stay outside this distribution. Supply your own authorized inputs for rendering.
+
 ## 10/10 Asset Review
 
 The calculator now checks that declared local files are readable and nonempty, rejects common placeholder evidence and puts failed rights checks on hold. Assign a distinct ID to each defect before a repair or retry. Reviewers must still inspect the actual result, including any remote or inline asset.

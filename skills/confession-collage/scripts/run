@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+if [[ ${CC_HOME:-} != /* ]]; then
+    echo 'Set CC_HOME to the absolute directory of a trusted local rendering project.' >&2
+    exit 2
+fi
+runner="$CC_HOME/run"
+if [[ ! -f "$runner" || ! -x "$runner" || "$runner" -ef "$0" ]]; then
+    echo 'The project needs its own executable run file.' >&2
+    exit 2
+fi
+exec "$runner" "$@"

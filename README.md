@@ -1,6 +1,6 @@
 # Creative skills for Codex
 
-38 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-25**. System skills and third-party plugin packages are outside this repository's scope.
+39 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-29**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
@@ -11,6 +11,7 @@
 | [Blocking Lab](skills/blocking-lab/SKILL.md) | Stage a film of up to 30 seconds and deliver a photographic storyboard, shot timings, a Seedance prompt and a build sheet. |
 | [Camera Language](skills/camera-language/SKILL.md) | Plan framing, lenses, movement, light and continuity. |
 | [Captain Hook](skills/captain-hook/SKILL.md) | Generate and curate evidence-led hooks with automated output validation. |
+| [Confession Collage](skills/confession-collage/SKILL.md) | Plan a vertical first-person edit with timed inserts and a final reveal. Rendering requires a separate local project and your own footage. |
 | [Continuity Supervisor](skills/continuity-supervisor/SKILL.md) | Track character, wardrobe, props, geography and action across shots. |
 | [Convo2](skills/convo2/SKILL.md) | Write natural personal stories, Shorts and creator demos; includes the latest November references. |
 | [Convo](skills/convo/SKILL.md) | Write conversational spoken scripts and presenter riffs. |
@@ -50,7 +51,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 38 skill folders listed in README.md
+Use $skill-installer to install all 39 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -77,7 +78,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 38 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 39 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.

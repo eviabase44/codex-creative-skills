@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-25",
+  "synced_on": "2026-12-29",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "38 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "39 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -87,6 +87,20 @@
         "file_count": 11,
         "bytes": 90193,
         "sha256": "5196f2ac3692757d86438df291cb571f3cb62e1bec593affddd5fd389cc056ea"
+      }
+    },
+    {
+      "name": "confession-collage",
+      "change": "added",
+      "installed_source": {
+        "file_count": 3,
+        "bytes": 4596,
+        "sha256": "2fd15717b3bb6578971fbbf4630faa87199dd3e9be662a431f0180ec68157fe8"
+      },
+      "public_package": {
+        "file_count": 3,
+        "bytes": 4991,
+        "sha256": "8ee74d4a8a4a644192028245363ebc1ab7c6682371a561f345c71dbba8e4670a"
       }
     },
     {
@@ -483,7 +497,7 @@
     },
     {
       "name": "ten-out-of-ten",
-      "change": "updated",
+      "change": "retained",
       "installed_source": {
         "file_count": 6,
         "bytes": 55610,

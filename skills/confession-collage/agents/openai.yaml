@@ -1,0 +1,4 @@
+interface:
+  display_name: "Confession Collage"
+  short_description: "Plan and review a vertical first-person video edit"
+  default_prompt: "Use $confession-collage to plan this edit and identify any missing inputs for a review cut."
