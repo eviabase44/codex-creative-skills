@@ -11,7 +11,7 @@
 | [Blocking Lab](skills/blocking-lab/SKILL.md) | Stage a film of up to 30 seconds and deliver a photographic storyboard, shot timings, a Seedance prompt and a build sheet. |
 | [Camera Language](skills/camera-language/SKILL.md) | Plan framing, lenses, movement, light and continuity. |
 | [Captain Hook](skills/captain-hook/SKILL.md) | Generate and curate evidence-led hooks with automated output validation. |
-| [Confession Collage](skills/confession-collage/SKILL.md) | Plan vertical first-person stories with timed inserts and a final reveal. Keep a recurring speaker consistent across episodes. Rendering requires a separate local project and your own footage. |
+| [Confession Collage](skills/confession-collage/SKILL.md) | Plan vertical first-person stories with timed inserts and a final reveal. Match the original speaker’s cadence and the latest episode’s editing rhythm. Rendering requires a separate local project and your own footage. |
 | [Continuity Supervisor](skills/continuity-supervisor/SKILL.md) | Track character, wardrobe, props, geography and action across shots. |
 | [Convo2](skills/convo2/SKILL.md) | Write natural personal stories, Shorts and creator demos; includes the latest November references. |
 | [Convo](skills/convo/SKILL.md) | Write conversational spoken scripts and presenter riffs. |

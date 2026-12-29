@@ -4,7 +4,7 @@ The 2026-12-15 sync covers every non-system skill directory with a top-level `SK
 
 ## Confession Collage
 
-The 2026-12-29 addition of [Confession Collage](skills/confession-collage/SKILL.md) brings the catalog to 39 packages. The instructions cover individual edits and continuity across episodes. For a series, supply your own character references, episode notes and approved takes. The Bash launcher requires `CC_HOME` to point to a trusted, compatible local project with its own executable `run`. The renderer, timing measurements, cast, story examples and media stay outside this distribution. Supply your own authorized inputs for rendering.
+The 2026-12-29 addition of [Confession Collage](skills/confession-collage/SKILL.md) brings the catalog to 39 packages. The instructions cover individual edits and continuity across episodes. For a series, supply your own character references, episode notes, original performance and current approved edits. The Bash launcher requires `CC_HOME` to point to a trusted, compatible local project with its own executable `run`. The renderer, timing measurements, cast, story examples and media stay outside this distribution. Supply your own authorized inputs for rendering.
 
 ## 10/10 Asset Review
 

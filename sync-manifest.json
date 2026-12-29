@@ -94,13 +94,13 @@
       "change": "updated",
       "installed_source": {
         "file_count": 3,
-        "bytes": 5312,
-        "sha256": "c1eae99b1592fd2634a4daf9e6ee6283cb4e3f010c5856a6ed5d8b660053a410"
+        "bytes": 5351,
+        "sha256": "8041b1bfefae30c9d259b0fecb4e5a632874e56337fe7f333ff7684d1e356e16"
       },
       "public_package": {
         "file_count": 3,
-        "bytes": 5885,
-        "sha256": "19510016b259569dca45c81f1ef3090b9da1c3e08a6c3f2c60ac2432527d77ef"
+        "bytes": 5999,
+        "sha256": "752a1402029476988dfbd2c94ee92115242c2e677d61a9bf1a118a457527f4e9"
       }
     },
     {

@@ -9,9 +9,9 @@ Use this workflow for the requested video edit. For a static collage or an unrel
 
 ## Keep a series consistent
 
-Before writing a new episode, review the supplied series notes, approved character references and previous performances. List the problems, surprises and endings already used.
+Before writing a new episode, review the current series notes and approved character references. Use the original performance to match the speaker’s pace, pauses and emphasis. Use the latest approved edits to time cuts, captions and reveals. List the problems, surprises and endings already used.
 
-- Keep the speaker’s cadence, wardrobe, microphone and one-person delivery consistent. When showing a product, use a real recording of the action and its result.
+- Keep the speaker’s wardrobe, microphone and one-person delivery consistent. When showing a product, use a real recording of the action and its result.
 - Change the setting or relationship and give the speaker a fresh problem from their own experience. Aim for a new development roughly every three seconds. End on a visible consequence.
 - Reuse saved takes when replaying or revising an edit. Export each revision to a fresh folder. If the project combines 24 fps footage with 12 fps mattes, align them by elapsed time. Each matte frame covers two footage frames. Watch the reveal at normal speed and check the caption cues and sound against the action.
 
