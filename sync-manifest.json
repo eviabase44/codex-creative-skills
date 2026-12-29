@@ -91,16 +91,16 @@
     },
     {
       "name": "confession-collage",
-      "change": "added",
+      "change": "updated",
       "installed_source": {
         "file_count": 3,
-        "bytes": 4596,
-        "sha256": "2fd15717b3bb6578971fbbf4630faa87199dd3e9be662a431f0180ec68157fe8"
+        "bytes": 5312,
+        "sha256": "c1eae99b1592fd2634a4daf9e6ee6283cb4e3f010c5856a6ed5d8b660053a410"
       },
       "public_package": {
         "file_count": 3,
-        "bytes": 4991,
-        "sha256": "8ee74d4a8a4a644192028245363ebc1ab7c6682371a561f345c71dbba8e4670a"
+        "bytes": 5885,
+        "sha256": "19510016b259569dca45c81f1ef3090b9da1c3e08a6c3f2c60ac2432527d77ef"
       }
     },
     {
