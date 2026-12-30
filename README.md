@@ -1,6 +1,6 @@
 # Creative skills for Codex
 
-39 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-29**. System skills and third-party plugin packages are outside this repository's scope.
+40 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-30**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
@@ -40,6 +40,7 @@
 | [Storytelling](skills/storytelling/SKILL.md) | Turn notes into a vivid scene or spoken anecdote while preserving the teller’s voice and verified facts. |
 | [Superagent Capture](skills/superagent-capture/SKILL.md) | Compose verified product flows, mobile openings and endings from supplied media. |
 | [Superagent PromptCapture](skills/superagent-promptcapture/SKILL.md) | Route the legacy name to Superagent Capture. |
+| [TRUE UGC](skills/true-ugc/SKILL.md) | Choose a reference for a creator story, document what you observed and keep each performer’s continuity separate. Includes a blank reference sheet. |
 | [UGC Engine](skills/ugc-engine/SKILL.md) | Coordinate app-story production, real app recordings, timing, captions and finishing. |
 | [Video Finishing Handoff](skills/video-finishing-handoff/SKILL.md) | Prepare edit, sound, captions, delivery and finishing checks. |
 | [Video Object Insertion](skills/video-object-insertion/SKILL.md) | Plan object insertion with identity, geometry, lighting and occlusion checks. |
@@ -51,7 +52,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 39 skill folders listed in README.md
+Use $skill-installer to install all 40 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -78,7 +79,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 39 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 40 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.

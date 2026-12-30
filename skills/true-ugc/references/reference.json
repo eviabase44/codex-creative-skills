@@ -1,0 +1,36 @@
+{
+  "brief": "",
+  "performer": "",
+  "problem": "",
+  "viewer_question": "",
+  "visible_consequence": "",
+  "sources": [
+    {
+      "label_or_url": "",
+      "reason": "",
+      "role": "",
+      "observations": [
+        {
+          "frame_or_time_range": "",
+          "framing_and_camera": "",
+          "typography_and_layers": "",
+          "motion_and_cuts": "",
+          "audio": ""
+        }
+      ],
+      "gaps": []
+    }
+  ],
+  "beats": [
+    {
+      "time_range": "",
+      "source_label_or_url": "",
+      "what_changes_from_source": "",
+      "line_or_action": "",
+      "visible_evidence": "",
+      "what_the_viewer_learns": ""
+    }
+  ],
+  "outside_viewer_test": "pending",
+  "review_status": "pending"
+}

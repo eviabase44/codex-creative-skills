@@ -2,6 +2,10 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## TRUE UGC
+
+The 2026-12-30 addition of [TRUE UGC](skills/true-ugc/SKILL.md) brings the catalog to 40 packages. Use your own reference page or saved collection and continuity notes for the selected performer. The [blank reference sheet](skills/true-ugc/references/reference.json) supports manual planning without the original project tools. The private reference library, cast records, scripts, recordings and renderers stay outside the package. Keep completed sheets in your own project.
+
 ## Confession Collage
 
 The 2026-12-29 addition of [Confession Collage](skills/confession-collage/SKILL.md) brings the catalog to 39 packages. The instructions cover individual edits and continuity across episodes. For a series, supply your own character references, episode notes, original performance and current approved edits. The Bash launcher requires `CC_HOME` to point to a trusted, compatible local project with its own executable `run`. The renderer, timing measurements, cast, story examples and media stay outside this distribution. Supply your own authorized inputs for rendering.
