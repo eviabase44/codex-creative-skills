@@ -2,6 +2,12 @@
 
 The 2026-12-15 sync covers every non-system skill directory with a top-level `SKILL.md` in the author's installed custom collection: 33 skill folders including one alias, including 22 additions to this repository. Plugin caches and system-provided skills are excluded. Installed source files are preserved; packaging changes affect only this repository.
 
+## Employee Hub Story
+
+The 2026-12-31 addition of [Employee Hub Story](skills/employee-hub-story/SKILL.md) brings the catalog to 41 packages. Supply reviewed text to the local Node.js builder. The optional discovery step uses your own authorized Slack connection. The builder has no workspace or server integration.
+
+The portable editor uses system fonts, built-in illustrations and local PNG, PDF, GIF and silent MP4 export code. It omits the internal project fallback, bundled font and optional interface effects. The HTML embeds the original input text, even after a browser edit. Keep drafts, source notes and downloads private. The package includes a fictional example and the [gifenc license](skills/employee-hub-story/assets/gifenc.js).
+
 ## TRUE UGC
 
 The 2026-12-30 addition of [TRUE UGC](skills/true-ugc/SKILL.md) brings the catalog to 40 packages. Use your own reference page or saved collection and continuity notes for the selected performer. The [blank reference sheet](skills/true-ugc/references/reference.json) supports manual planning without the original project tools. The private reference library, cast records, scripts, recordings and renderers stay outside the package. Keep completed sheets in your own project.

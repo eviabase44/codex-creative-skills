@@ -7,3 +7,5 @@ Photographic previews, reference artwork, native project assets, logos, fonts an
 Use the reference material to inspect visual construction and create the replacement work required by the skills. A reference's inclusion or historical approval is not approval of a new output. Tool subscriptions, account access and any required asset permissions belong to the person using the skills.
 
 The studios include GSAP, Lenis and Geist with accompanying license information. Native After Effects snapshots, private recordings and licensed sound effects are supplied separately.
+
+Employee Hub Story uses [gifenc v1.0.3](skills/employee-hub-story/assets/gifenc.js) by Matt DesLauriers. Its MIT license and copyright notice are included in the script and carried into each standalone HTML review.

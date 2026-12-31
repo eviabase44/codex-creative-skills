@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "synced_on": "2026-12-30",
+  "synced_on": "2026-12-31",
   "repository": "https://github.com/eviabase44/codex-creative-skills",
-  "scope": "40 personal skill folders including aliases. System and plugin packages excluded.",
+  "scope": "41 personal skill folders including aliases. System and plugin packages excluded.",
   "digest_format": "SHA-256 of sorted UTF-8 relative path + NUL + file SHA-256 hex + newline for each included file. See PACKAGING.md for excluded runtime/backup files and public adaptations.",
   "skills": [
     {
@@ -185,6 +185,20 @@
         "file_count": 434,
         "bytes": 114816870,
         "sha256": "473f3257e7a47187f1da5c19ddf49c5a0e903d5b285d83b9541162cbba35cf73"
+      }
+    },
+    {
+      "name": "employee-hub-story",
+      "change": "added",
+      "installed_source": {
+        "file_count": 4,
+        "bytes": 216071,
+        "sha256": "a3bb9df204b760648a92756e7132c75fd20054dda7e53c4c2c8825751909051a"
+      },
+      "public_package": {
+        "file_count": 9,
+        "bytes": 66866,
+        "sha256": "ae24810338422b3ceee491b5aedb5fa0c215f9972fa384abc7e622be7b94f672"
       }
     },
     {
@@ -511,7 +525,7 @@
     },
     {
       "name": "true-ugc",
-      "change": "added",
+      "change": "retained",
       "installed_source": {
         "file_count": 1,
         "bytes": 3401,

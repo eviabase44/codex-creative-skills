@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'nonce-{{NONCE}}'">
+<title>Employee Hub Story · Private draft</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#1e221e;background:#f7f6f2;font:16px Arial,sans-serif;--edge:#d7d6cf;--green:#205d4b}
+body{margin:0 auto;max-width:1176px;padding:0 32px 36px}
+header,nav,.row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+header{font:700 19px Arial,sans-serif;border-bottom:1px solid var(--edge);padding:22px 0;margin-bottom:34px;letter-spacing:-.03em}
+header span{display:flex;align-items:center;gap:10px}
+header i{background:linear-gradient(#fc5822 55%,transparent 55%,transparent 67%,#fc5822 67%);width:21px;height:21px;border-radius:100%}
+header small{font:14px Arial;color:#60635e;letter-spacing:0}
+main{display:grid;grid-template-columns:1.03fr 1fr;gap:6%;align-items:start}
+article,aside{min-width:0}
+.kicker{font:700 12px Arial,sans-serif;color:var(--green);text-transform:uppercase;letter-spacing:.14em}
+h1{font:normal clamp(40px,4vw,60px)/1.06 Georgia,serif;letter-spacing:-.056em;margin:12px 0 22px}
+button,select,textarea{font:inherit;color:inherit;border:1px solid #cccac2;background:#fff;border-radius:9px;min-height:44px;padding:10px 14px}
+button,select{cursor:pointer;font-size:14px;font-weight:600}
+button:hover:not(:disabled){border-color:#222;background:#f3f2eb}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #117c60;outline-offset:3px}
+label,summary{font-weight:bold;font-size:15px}
+summary{cursor:pointer;padding:9px 0}
+details{margin:6px 0 16px;border-bottom:1px solid var(--edge);padding:4px 0}
+textarea{display:block;width:100%;line-height:1.44;resize:vertical;font-size:16px;margin:10px 0;min-height:112px}
+#story{height:178px}#post{height:211px}
+article p,summary+p{font-size:15px;line-height:1.45;color:#555952;margin:8px 0 12px}
+#reason{min-height:45px;margin:13px 0 3px;color:#34493e}
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px}
+.formats button{padding:11px 3px}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:#fff;background:var(--green);border-color:var(--green)}
+aside{padding:17px;background:white;border:1px solid var(--edge);border-radius:16px}
+canvas{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#fff9ed}
+nav{padding:12px 0}nav button{min-width:47px}nav span{font-size:14px}
+#save,#save:hover:not(:disabled){width:100%;background:#20221f;color:white;padding:15px 6px;font-size:16px}
+#save:hover:not(:disabled){background:#393b37}
+#status{font-size:13px;line-height:1.4;color:#515650;text-align:center;margin:10px 0 0}
+[hidden]{display:none!important}
+#reset,#copy{border:none;color:var(--green);font-size:14px;padding:5px 0;background:transparent;min-height:32px}
+#reset:hover,#copy:hover{text-decoration:underline;background:transparent}
+@media(max-width:800px){body{max-width:560px;padding:0 17px 28px}header{margin:0 0 24px;padding:17px 0;font-size:17px}header small{font-size:12px}main{display:block}aside{margin-top:14px;padding:11px}#story{height:145px}#post{height:168px}.formats button{font-size:13px}h1{margin-bottom:14px}#reason{min-height:0}}
+</style></head>
+<body><header><span><i></i>Employee Hub</span><small>Private draft · Offline</small></header>
+<main><article>
+<div class="kicker">Story visuals</div><h1>Your story, illustrated</h1>
+<section id="suggestion" hidden><div class="row"><label for="post">Suggested post</label><button id="copy">Copy post</button></div>
+<textarea id="post" maxlength="12000" spellcheck="false"></textarea></section>
+<div class="row"><label for="story">Story for the visual</label><button id="reset">Restore original</button></div>
+<textarea id="story" maxlength="12000" spellcheck="false" placeholder="Paste the moment, the decision and what happened next."></textarea>
+<details><summary>How to adjust the artwork</summary>
+<p>Change the text above to redraw the visual. For a sequence, put each moment on its own line. For a comparison, start with a headline and add lines beginning with A. and B. through D. Add an optional final line like “Key: A=First | B=Second” for a reveal.</p>
+<p>The offline editor uses type and a small set of illustrations. Review the excerpts and every page before sharing. The post and artwork can be edited independently.</p></details>
+<div class="row"><label for="platform">Destination</label><select id="platform"><option value="linkedin">LinkedIn</option><option value="x">X</option></select></div>
+<div class="formats" role="group" aria-label="Format"><button data-format="carousel">Carousel</button><button data-format="image">Image</button><button data-format="gif">GIF</button><button data-format="video">Video</button></div>
+<p id="reason" aria-live="polite"></p>
+</article><aside>
+<canvas id="preview" width="1080" height="1350" role="img" aria-label="Preview"></canvas>
+<nav aria-label="Preview controls"><button id="prev" aria-label="Previous page">←</button><span id="counter"></span><button id="play" hidden>Play</button><button id="next" aria-label="Next page">→</button></nav>
+<button id="save" disabled>Preparing preview</button>
+<p id="status" role="status">Use prepare.mjs to build a review with your own text.</p>
+</aside></main>
+<!-- REVIEW -->
+</body></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Employee Hub Story"
+  short_description: "Draft a first-person work story and an offline visual"
+  default_prompt: "Use $employee-hub-story to turn my work notes into a private post draft and editable visual. Keep the source evidence separate."

@@ -1,6 +1,6 @@
 # Creative skills for Codex
 
-40 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-30**. System skills and third-party plugin packages are outside this repository's scope.
+41 skills by [eviabase44](https://github.com/eviabase44) for creative writing, photography, video direction, reference adaptation and production. Updated **2026-12-31**. System skills and third-party plugin packages are outside this repository's scope.
 
 | Skill | What it does |
 |---|---|
@@ -18,6 +18,7 @@
 | [Copycat v3](skills/copycatv3/SKILL.md) | Rebuild reference sequences with editable artwork, measured motion and the Present Flow kit. |
 | [Copycat2](skills/copycat2/SKILL.md) | Adapt reference motion with tested samples and fidelity checks. |
 | [Copycat](skills/copycat/SKILL.md) | Recreate supplied motion through reference-frame editing and original timing. |
+| [Employee Hub Story](skills/employee-hub-story/SKILL.md) | Draft a LinkedIn or X post from your notes or authorized Slack messages and prepare an editable visual for private review. |
 | [Enterprise Use Cases](skills/enterprise-usecases/SKILL.md) | Search, validate and adapt stories from your own bank. Includes a fictional example. |
 | [Eye Candy](skills/eye-candy/SKILL.md) | Choose story-motivated visual techniques and cuts from an indexed technique library. |
 | [Film Scoring](skills/film-scoring/SKILL.md) | Plan when music enters, changes or stops around dialogue and turning points. Prepare a spotting sheet or composer brief. |
@@ -52,7 +53,7 @@ These are instruction and reference packages. Media generation uses the tools co
 Paste this into Codex on the computer where you want the skills installed:
 
 ```text
-Use $skill-installer to install all 40 skill folders listed in README.md
+Use $skill-installer to install all 41 skill folders listed in README.md
 from the public GitHub repository eviabase44/codex-creative-skills, branch main.
 Each folder is under skills/ and has its own SKILL.md entrypoint.
 
@@ -79,7 +80,7 @@ cd codex-creative-skills
 python3 install.py
 ```
 
-On Windows, use `py -3 install.py`. The installer discovers and copies all 40 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
+On Windows, use `py -3 install.py`. The installer discovers and copies all 41 skill folders into `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. It makes no network calls and refuses to overwrite existing skills.
 
 ```sh
 # Preview the destinations without changing files.
@@ -136,6 +137,7 @@ Copycat v3 retains the author's full-library workflow as its default; specify a 
 |---|---|
 | An image generation/editing tool | Creating or adapting raster artwork. The skills do not include an API key or service subscription. |
 | Python 3.10+ | Local helpers and installer. Some media helpers also require Pillow and NumPy. |
+| Node.js and a modern browser | Employee Hub Story builds private HTML reviews offline. Silent MP4 export requires H.264 WebCodecs support. |
 | Python with `fcntl` on macOS or Linux | The 10/10 Asset Review calculator locks a private project ledger. On other systems use the manual review instructions. |
 | FFmpeg and FFprobe on PATH | Video frame extraction, encoding and technical checks. |
 | Figma connection | Copycat v3's editable Figma route or native design editing. |
